@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do Molde à Pintura · Bíblia dos Moldes + Bíblia das Receitas</title>
+<!-- COLE AQUI o pixel UTMify + script de UTMs -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1f3550;--green:#1f5246;--terra:#c8794d;--cream:#f6efe3;--sand:#efe4d2;--ink:#2a2522;--gold:#b8924a;--red:#c0392b}
+*{box-sizing:border-box;margin:0}body{font-family:Montserrat,sans-serif;color:var(--ink);background:#fffaf3;line-height:1.55}
+img{max-width:100%;display:block}.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.12}h2{font-size:clamp(28px,4.5vw,42px);text-align:center;margin-bottom:12px}
+.lead{text-align:center;max-width:640px;margin:0 auto 34px;color:#5b524b}
+section{padding:64px 0}.alt{background:var(--cream)}
+.bar{background:var(--red);color:#fff;text-align:center;font-weight:800;font-size:14px;padding:10px 12px;letter-spacing:.5px;position:sticky;top:0;z-index:5}
+.bar span{background:#fff;color:var(--red);padding:2px 8px;border-radius:6px;margin-left:6px;font-variant-numeric:tabular-nums}
+.btn{display:inline-block;background:#2e9e5b;color:#fff;font-weight:800;font-size:18px;padding:18px 34px;border-radius:12px;text-decoration:none;box-shadow:0 6px 0 #1f7442;text-transform:uppercase;letter-spacing:.5px;transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #1f7442}.center{text-align:center}
+.hero{padding:40px 0 56px;background:linear-gradient(180deg,#fbf3e6,#fffaf3)}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,60px)}.hero h1 em{color:var(--terra);font-style:normal}
+.hero .sub{font-size:20px;font-weight:700;margin:12px 0 18px;color:var(--green)}
+.steps3{display:flex;gap:10px;margin:18px 0 26px;flex-wrap:wrap}.steps3 div{background:#fff;border:1px solid #eadcc6;border-radius:10px;padding:10px 12px;font-weight:700;font-size:14px}
+.steps3 b{color:var(--terra)}
+.trust{font-size:13px;color:#6d645c;margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:#fff;border-radius:14px;padding:22px;border:1px solid #eadcc6}
+.card .n{font-family:'Playfair Display';font-size:34px;color:var(--terra)}.card h3{font-size:20px;margin:4px 0 6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.list li{list-style:none;padding:8px 0 8px 32px;position:relative;font-weight:500}.list li:before{content:"✓";position:absolute;left:0;top:7px;width:22px;height:22px;border-radius:50%;background:#2e9e5b;color:#fff;font-size:13px;display:grid;place-items:center;font-weight:800}
+.inside{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.inside figure{background:#fff;border-radius:12px;padding:10px;border:1px solid #eadcc6}.inside figcaption{font-size:13px;text-align:center;padding-top:8px;font-weight:600}
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{background:var(--navy);color:#f4dc9c;border-radius:12px;padding:18px 12px;text-align:center}.cat b{display:block;font-family:'Playfair Display';font-size:30px}
+.cats.g .cat{background:var(--green)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:13px 12px;border-bottom:1px solid #eee;text-align:center;font-size:15px}th{background:var(--navy);color:#fff}td:first-child{text-align:left;font-weight:600}td.y{color:#2e9e5b;font-weight:800}td.n{color:#b9493a}
+.bonus{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.bonus .b{background:#fff;border:1px dashed var(--gold);border-radius:12px;padding:16px;text-align:center}.bonus .b small{color:#999;text-decoration:line-through}
+.plans{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:stretch;max-width:880px;margin:0 auto}
+.plan{background:#fff;border-radius:18px;padding:28px;border:2px solid #e5d8c4;display:flex;flex-direction:column}
+.plan.p{border:3px solid #2e9e5b;box-shadow:0 18px 40px rgba(46,158,91,.18);position:relative}
+.tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:6px 16px;border-radius:30px;white-space:nowrap}
+.plan h3{font-size:26px;text-align:center}.price{text-align:center;margin:14px 0}.price s{color:#999}.price b{display:block;font-size:48px;font-family:Montserrat;color:#2e9e5b}
+.plan .list{flex:1}.plan li.no{color:#aaa}.plan li.no:before{content:"✕";background:#ccc}
+.plan .btn{text-align:center;margin-top:14px}.plan.b .btn{background:#8a8078;box-shadow:0 6px 0 #625a53;font-size:15px}
+.faq details{background:#fff;border:1px solid #eadcc6;border-radius:12px;padding:16px 18px;margin-bottom:10px}.faq summary{font-weight:700;cursor:pointer}.faq p{margin-top:10px;color:#5b524b}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.rev{background:#fff;border-radius:12px;padding:18px;border:1px solid #eadcc6}.rev .s{color:#e6a700}
+footer{background:var(--navy);color:#cfd6e0;text-align:center;padding:30px 16px;font-size:13px}
+.demos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:820px;margin:0 auto}.demos video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000}
+@media(max-width:820px){.demos{grid-template-columns:1fr 1fr 1fr;gap:8px}.hero .grid,.two,.plans{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.inside,.reviews{grid-template-columns:1fr}.cats,.bonus{grid-template-columns:1fr 1fr}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<div class="bar">BLACK NOVEMBER: 5 BÔNUS GRÁTIS + PREÇO DE LANÇAMENTO · termina em <span id="cd">--:--:--</span></div>
+
+<header class="hero"><div class="wrap grid">
+ <div>
+  <h1>150 moldes de cerâmica + <em>200 receitas</em> de esmalte</h1>
+  <p class="sub">Do molde à pintura. Pare de medir no olho. Comece a criar.</p>
+  <p>Moldes de papel prontos pra imprimir, apoiar na argila e cortar em volta, com a retração já calculada. E as receitas pra você preparar as suas próprias cores em casa.</p>
+  <div class="steps3"><div><b>1.</b> Escolha o molde</div><div><b>2.</b> Imprima e corte</div><div><b>3.</b> Monte e pinte</div></div>
+  <a class="btn" href="#planos">Quero do molde à pintura</a>
+  <p class="trust">🔒 Compra 100% segura · 📩 Acesso imediato no e-mail</p>
+ </div>
+ <img src="combo-do-molde-a-pintura.jpg" alt="Bíblia dos Moldes e Bíblia das Receitas com 5 bônus">
+</div></header>
+
+<section><div class="wrap">
+ <h2>Do clique à peça pronta</h2><p class="lead">Funciona na impressora de casa, em folha A4 comum.</p>
+ <div class="cards">
+  <div class="card"><div class="n">01</div><h3>Baixe</h3><p>Pagou, chegou no seu e-mail. Acesso na hora e para sempre.</p></div>
+  <div class="card"><div class="n">02</div><h3>Escolha</h3><p>Canecas, copos, vasos, pratos, potes, caixinhas, peças de Natal…</p></div>
+  <div class="card"><div class="n">03</div><h3>Imprima</h3><p>Imprima em 100%. Toda folha tem uma régua de 10 cm pra conferir.</p></div>
+  <div class="card"><div class="n">04</div><h3>Monte e pinte</h3><p>Corte em volta, una as peças e escolha a receita do seu esmalte.</p></div>
+ </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <h2>Veja por dentro</h2><p class="lead">Moldes de verdade, com as medidas de verdade.</p>
+ <div class="inside">
+  <figure><img src="pagina-ficha-03.png" alt="Ficha do molde"><figcaption>Ficha de cada peça: técnica, medidas e passo a passo</figcaption></figure>
+  <figure><img src="pagina-molde-04.png" alt="Molde em tamanho real"><figcaption>Molde 1:1 com retração já calculada</figcaption></figure>
+  <figure><img src="pagina-receita-3.png" alt="Ficha de receita de esmalte"><figcaption>Receita completa: fórmula, temperatura e uso na mesa</figcaption></figure>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Veja na prática</h2><p class="lead">Imprime, apoia na argila e corta em volta. Simples assim.</p>
+ <div class="demos"><video src="https://cdn.shopify.com/videos/c/o/v/5953496035914950b0890bd07b515f27.mp4" muted autoplay loop playsinline preload="metadata"></video><video src="https://cdn.shopify.com/videos/c/o/v/5e504cd36bb34406a4ed0545af6f3390.mp4" muted autoplay loop playsinline preload="metadata"></video><video src="https://cdn.shopify.com/videos/c/o/v/83edc32f462e4d7ba467802825b6a3a2.mp4" muted autoplay loop playsinline preload="metadata"></video></div>
+</div></section>
+<section><div class="wrap two">
+ <img src="capa3d-biblia-moldes.jpg" alt="A Bíblia dos Moldes para Cerâmica">
+ <div><h2 style="text-align:left">A Bíblia dos Moldes</h2>
+ <ul class="list"><li>150 moldes de papel em tamanho real (1:1)</li><li>Retração de 12% já calculada em todos</li><li>Medidas em centímetros, impressora de casa, A4</li><li>Tampas e peças que encaixam</li><li>Placa, rolinho e beliscão</li><li>Ficha com passo a passo em cada molde</li></ul></div>
+</div>
+<div class="wrap" style="margin-top:26px"><div class="cats">
+ <div class="cat"><b>60+</b>Cozinha<br><small>canecas, copos, pratos, tigelas</small></div>
+ <div class="cat"><b>30+</b>Casa<br><small>potes, caixinhas, porta-lápis</small></div>
+ <div class="cat"><b>25+</b>Vasos<br><small>cilíndricos, cônicos, garrafas</small></div>
+ <div class="cat"><b>20+</b>Plantas<br><small>cachepôs e suculentas</small></div>
+ <div class="cat"><b>15+</b>Luz<br><small>porta-velas e luminárias</small></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap two">
+ <div><h2 style="text-align:left">A Bíblia das Receitas</h2>
+ <p style="margin-bottom:10px">Prepare suas próprias cores em casa. Você pesa o que a ficha manda, mistura com água, peneira e aplica.</p>
+ <ul class="list"><li>200 receitas de esmaltes, engobes, pigmentos e óxidos</li><li>Baixa, média e alta temperatura, com cone e atmosfera</li><li>Diz se a peça pode ir pra mesa</li><li>Brilhante, fosco, craquelê e reativo</li><li>Você faz só a quantidade que vai usar</li></ul></div>
+ <img src="capa3d-biblia-receitas.jpg" alt="A Bíblia das Receitas de Esmaltes">
+</div></section>
+
+<section><div class="wrap">
+ <h2>Por que é diferente</h2><p class="lead">Comparado com moldes soltos e esmalte pronto de loja.</p>
+ <table><tr><th></th><th>Moldes soltos + esmalte pronto</th><th>Do Molde à Pintura</th></tr>
+ <tr><td>Quantidade de moldes</td><td class="n">10 a 40</td><td class="y">150</td></tr>
+ <tr><td>Retração da argila</td><td class="n">você calcula</td><td class="y">já calculada</td></tr>
+ <tr><td>Régua de conferência</td><td class="n">quase nunca</td><td class="y">em toda folha</td></tr>
+ <tr><td>Tampas que encaixam</td><td class="n">não</td><td class="y">sim</td></tr>
+ <tr><td>Cor do esmalte</td><td class="n">frasco acaba em 2 peças</td><td class="y">200 receitas</td></tr>
+ <tr><td>Pode ir pra mesa?</td><td class="n">não diz</td><td class="y">escrito em cada ficha</td></tr>
+ </table>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <h2>+5 bônus grátis no Premium</h2><p class="lead">Só hoje, junto com os dois livros.</p>
+ <div class="bonus">
+  <div class="b"><img src="capa3d-bonus1-natal.jpg" alt="Moldes de Natal" style="width:100%;border-radius:8px;margin-bottom:8px"><h3>Moldes de Natal</h3><p>Porta-velas, enfeites e pratinhos pra vender em dezembro.</p><small>R$ 37</small></div>
+  <div class="b"><img src="capa3d-bonus2-queima.jpg" alt="Manual de Queima" style="width:100%;border-radius:8px;margin-bottom:8px"><h3>Manual de Queima</h3><p>Curva de queima, cones e como evitar rachaduras.</p><small>R$ 27</small></div>
+  <div class="b"><img src="capa3d-bonus3-tecnicas.jpg" alt="Técnicas Decorativas" style="width:100%;border-radius:8px;margin-bottom:8px"><h3>Técnicas Decorativas</h3><p>Sgraffito, carimbo, textura, engobe e pincel.</p><small>R$ 27</small></div>
+  <div class="b"><img src="capa3d-bonus4-cores.jpg" alt="Cartela de Cores" style="width:100%;border-radius:8px;margin-bottom:8px"><h3>Cartela de Cores</h3><p>Combinações de esmaltes que ficam lindas juntas.</p><small>R$ 19</small></div>
+  <div class="b"><img src="capa3d-bonus5-venda.jpg" alt="Venda suas Peças" style="width:100%;border-radius:8px;margin-bottom:8px"><h3>Venda suas Peças</h3><p>Calculadora de preço, legendas prontas e datas de venda.</p><small>R$ 29</small></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>O que estão dizendo</h2><p class="lead"><!-- TROCAR por depoimentos reais assim que chegarem --></p>
+ <div class="reviews">
+  <div class="rev"><div class="s">★★★★★</div><p>“Terminei o curso e não sabia o que fazer depois. Agora tenho projeto pra um ano.”</p><b>— Nome, Cidade</b></div>
+  <div class="rev"><div class="s">★★★★★</div><p>“Fiz um jogo de 4 canecas iguais pela primeira vez. A tampa do pote encaixou de primeira.”</p><b>— Nome, Cidade</b></div>
+  <div class="rev"><div class="s">★★★★★</div><p>“Parei de comprar frasco de esmalte. Já fiz o celadon e o azul.”</p><b>— Nome, Cidade</b></div>
+ </div>
+</div></section>
+
+<section class="alt" id="planos"><div class="wrap">
+ <h2>Escolha o seu plano</h2><p class="lead">Pagamento único. Acesso imediato e para sempre.</p>
+ <div class="plans">
+  <div class="plan b"><h3>Básico</h3><div class="price"><s>R$ 47</s><b>R$ 19,90</b></div>
+   <ul class="list"><li>A Bíblia dos Moldes (150 moldes)</li><li class="no">A Bíblia das Receitas (200 receitas)</li><li class="no">Moldes de Natal</li><li class="no">Manual de Queima</li><li class="no">Técnicas Decorativas</li><li class="no">Cartela de Cores</li><li class="no">Venda suas Peças</li></ul>
+   <a class="btn" href="LINK_CAKTO_BASICO">Quero só os moldes</a></div>
+  <div class="plan p"><div class="tag">MAIS ESCOLHIDO</div><h3>Premium: Do Molde à Pintura</h3><div class="price"><s>R$ 297</s><b>R$ 27,90</b></div>
+   <ul class="list"><li><b>A Bíblia dos Moldes (150 moldes)</b></li><li><b>A Bíblia das Receitas (200 receitas)</b></li><li>Bônus: Moldes de Natal</li><li>Bônus: Manual de Queima</li><li>Bônus: Técnicas Decorativas</li><li>Bônus: Cartela de Cores</li><li>Bônus: Venda suas Peças</li></ul>
+   <a class="btn" href="LINK_CAKTO_PREMIUM">Quero o Premium</a></div>
+ </div>
+ <p class="center trust" style="margin-top:18px">🔒 Pagamento seguro · Pix ou cartão · 📩 Chega no seu e-mail na hora</p>
+</div></section>
+
+<section><div class="wrap faq" style="max-width:760px">
+ <h2>Perguntas frequentes</h2>
+ <details><summary>Preciso ter experiência?</summary><p>Não. Tem peças de iniciante e de quem já faz há mais tempo, e cada molde vem com passo a passo.</p></details>
+ <details><summary>Os moldes são em tamanho real?</summary><p>Sim. Imprima em 100% (“tamanho real”) e confira na régua de 10 cm que vem em toda folha. Peças grandes vêm divididas em 2 folhas.</p></details>
+ <details><summary>Preciso de impressora especial?</summary><p>Não. Impressora comum de casa, folha A4.</p></details>
+ <details><summary>Tenho que calcular a retração da argila?</summary><p>Não. Os moldes já vêm 12% maiores. Se a sua argila encolhe diferente, a gente ensina a ajustar na impressão.</p></details>
+ <details><summary>Preciso de forno pra usar as receitas?</summary><p>Para esmalte, sim (forno de cerâmica próprio ou de ateliê). Os moldes você usa com qualquer argila, inclusive argila que seca ao ar.</p></details>
+ <details><summary>As receitas servem pra louça de mesa?</summary><p>Cada ficha diz se a receita é própria para utilitários ou só decorativa.</p></details>
+ <details><summary>Posso vender as peças que eu fizer?</summary><p>Pode! As peças são suas. Só não pode revender ou compartilhar os arquivos.</p></details>
+ <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, chega no seu e-mail um link para baixar tudo em PDF. Pix aprova na hora.</p></details>
+ <p class="center" style="margin-top:26px"><a class="btn" href="#planos">Quero do molde à pintura</a></p>
+</div></section>
+
+<footer>© 2026 Do Molde à Pintura · Todos os direitos reservados<br>Este produto não garante resultados. Cada argila e forno se comportam de forma diferente.</footer>
+<script>
+(function(){var el=document.getElementById('cd');var end=new Date();end.setHours(23,59,59,0);
+function t(){var s=Math.max(0,Math.floor((end-new Date())/1000));var h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),x=String(s%60).padStart(2,'0');el.textContent=h+':'+m+':'+x}t();setInterval(t,1000)})();
+</script>
+</body></html>
