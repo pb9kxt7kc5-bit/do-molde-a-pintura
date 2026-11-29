@@ -175,6 +175,15 @@ section{padding:84px 0}
 .pimg img{max-height:272px;width:auto}
 .plan .checks li{font-size:16px;padding:8px 0 8px 34px}
 @media(max-width:960px){.gal figure{flex-basis:78%}.pimg{height:240px}.pimg img{max-height:212px}}
+.plans{grid-template-columns:.85fr 1.15fr!important}
+.plan.basic{opacity:.92}.plan.basic h3{font-size:22px}
+.plan.basic .btn.ghost{background:#fff;color:var(--brown2);border:2px solid var(--brown2);box-shadow:none}
+.plan.best{transform:scale(1.03);background:linear-gradient(180deg,#fff,#fbf7ef)}
+.save{background:var(--green);color:#fff;text-align:center;font:700 15px Poppins;border-radius:10px;padding:10px;margin:8px 0 16px}
+.checks.val li span{float:right;color:#999;text-decoration:line-through;font-weight:600;margin-left:10px}
+.total{text-align:center;color:var(--muted);margin-top:14px;font:600 16px Poppins}
+.btn.big{font-size:19px;padding:22px}
+@media(max-width:960px){.plans{grid-template-columns:1fr!important}.plan.best{order:-1;transform:none}}
 footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px;font-size:13px}
 .fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;display:none}
 @media(max-width:960px){
@@ -386,30 +395,36 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
  <div class="plans">
   <div class="plan basic">
    <div class="pimg"><img src="capa3d-biblioteca-moldes.jpg" alt="Biblioteca de Moldes"></div>
-   <h3>Básico</h3><div class="desc">Biblioteca de Moldes de Cerâmica</div>
+   <h3>Básico</h3><div class="desc">Só os 150 moldes</div>
    <ul class="checks">
-    <li>150+ moldes em tamanho real (900+ páginas)</li>
-    <li>Retração da argila já calculada</li>
-    <li>5 coleções: cozinha, casa, vasos, cachepôs e luminárias</li>
-    <li>Imprime em casa, em folha A4</li>
+    <li>150 moldes de cerâmica para imprimir</li>
     <li class="off">Biblioteca de Cores (100 receitas de esmalte)</li>
-    <li class="off">5 bônus: queima, técnicas decorativas e mais</li>
+    <li class="off">Modelagem à Mão</li>
+    <li class="off">Manual de Queima + Diário do Forno</li>
+    <li class="off">Técnicas Decorativas</li>
+    <li class="off">Régua e Calculadora de Retração</li>
+    <li class="off">Moldes de Natal</li>
    </ul>
    <div class="price"><span class="now">R$ 19,90</span></div>
-   <a class="btn full" href="LINK_CAKTO_BASICO">Quero só os moldes</a>
+   <a class="btn full ghost" href="LINK_CAKTO_BASICO">Quero só os moldes</a>
   </div>
   <div class="plan best">
+   <div class="save">Por só R$ 8 a mais você leva tudo</div>
    <div class="pimg"><img src="img/hero.jpg" alt="Biblioteca de Moldes, Biblioteca de Cores e 5 bônus"></div>
-   <h3>Premium · Do Molde à Pintura</h3><div class="desc">Moldes + cores + 5 bônus</div>
-   <ul class="checks">
-    <li>Tudo do Básico: 150+ moldes (900+ páginas)</li>
-    <li class="rc"><b>Biblioteca de Cores:</b> 100 receitas de esmalte e engobe</li>
-    <li class="bn"><b>+5 bônus:</b> Modelagem à Mão, Queima + Diário do Forno, Técnicas Decorativas, Régua de Retração e Moldes de Natal</li>
-    <li>Pode vender as peças que fizer</li>
+   <h3>Premium · Do Molde à Pintura</h3><div class="desc">A peça certinha <b>e</b> com a sua cor</div>
+   <ul class="checks val">
+    <li>150 moldes de cerâmica para imprimir<span>R$ 47</span></li>
+    <li class="rc"><b>Biblioteca de Cores:</b> 100 receitas de esmalte e engobe<span>R$ 47</span></li>
+    <li class="bn"><b>Bônus:</b> Modelagem à Mão<span>R$ 27</span></li>
+    <li class="bn"><b>Bônus:</b> Manual de Queima + Diário do Forno<span>R$ 27</span></li>
+    <li class="bn"><b>Bônus:</b> Técnicas Decorativas<span>R$ 19</span></li>
+    <li class="bn"><b>Bônus:</b> Régua e Calculadora de Retração<span>R$ 17</span></li>
+    <li class="bn"><b>Bônus:</b> Moldes de Natal<span>R$ 13</span></li>
    </ul>
-   <div class="price"><span class="now">R$ 27,90</span><s>R$ 197</s></div>
-   <a class="btn full" href="LINK_CAKTO_PREMIUM">Quero o Premium</a>
-   <div class="secure center">🔒 Compra 100% segura · PIX e cartão</div>
+   <div class="total">Tudo isso valeria <s>R$ 197</s></div>
+   <div class="price"><span class="now">R$ 27,90</span></div>
+   <a class="btn full big" href="LINK_CAKTO_PREMIUM">Quero o Premium completo</a>
+   <div class="secure center">🔒 Compra 100% segura · PIX e cartão · acesso na hora</div>
   </div>
  </div>
 </div></section>
