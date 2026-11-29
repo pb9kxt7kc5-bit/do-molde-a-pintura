@@ -9,24 +9,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#151515;--brown:#1e0e09;--brown2:#3d2010;--orange:#c8722a;--orange2:#a85c1d;--red:#c5453f;--cream:#faf5ee;--tint:rgba(200,114,42,.08);--line:#e9dccb;--green:#2e7d4f;--muted:#6b5d52}
+:root{--ink:#14241b;--brown:#163527;--brown2:#24503a;--orange:#b8322a;--orange2:#962620;--red:#b8322a;--cream:#f6f3ea;--tint:rgba(36,80,58,.07);--line:#dfe3d6;--green:#24503a;--muted:#5b6a60}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
 img,video{max-width:100%;display:block}
 h1,h2,h3,.p{font-family:Poppins,sans-serif;line-height:1.15;margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 section{padding:84px 0}
-.eyebrow{font:700 13px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.eyebrow{font:700 13px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
 .h2{font-size:clamp(30px,4.2vw,46px);font-weight:700;letter-spacing:-.02em}
-.h2 em{font-style:normal;color:var(--orange)}
+.h2 em{font-style:normal;color:var(--green)}.dark .h2 em{color:#f2c14e}.dark .eyebrow{color:#f2c14e}
 .lead{font-size:18px;color:var(--muted);max-width:640px;margin:16px 0 0}
 .center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font:700 17px/1 Poppins,sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:20px 34px;border-radius:8px;text-decoration:none;box-shadow:0 10px 24px rgba(200,114,42,.35);transition:.2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font:700 17px/1 Poppins,sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:20px 34px;border-radius:8px;text-decoration:none;box-shadow:0 10px 24px rgba(184,50,42,.3);transition:.2s}
 .btn:hover{background:var(--orange2);transform:translateY(-2px)}
 .btn.full{width:100%}
 .secure{font-size:13px;color:var(--muted);margin-top:12px}
 /* barra */
-.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font:700 13px/1 Poppins,sans-serif;letter-spacing:.08em;padding:11px 0}
+.marquee{background:var(--green);color:#fff;overflow:hidden;white-space:nowrap;font:700 13px/1 Poppins,sans-serif;letter-spacing:.08em;padding:11px 0}
 .marquee div{display:inline-block;animation:mq 30s linear infinite}
 .marquee span{margin:0 28px}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -36,17 +36,17 @@ section{padding:84px 0}
 .hero{padding:56px 0 70px;background:linear-gradient(180deg,#fff, var(--cream))}
 .hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
 .hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:800;letter-spacing:-.03em}
-.hero h1 em{font-style:normal;color:var(--orange)}
+.hero h1 em{font-style:normal;color:var(--green)}
 .hero .sub{font:600 22px/1.3 Poppins,sans-serif;margin:18px 0 10px}
 .hero p{font-size:18px;color:var(--muted);margin:0 0 26px}
 .steps3{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
 .steps3 span{background:#fff;border:1px solid var(--line);border-radius:40px;padding:9px 16px;font:600 14px Poppins,sans-serif}
 .steps3 span b{color:var(--orange)}
-.heroimg{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(30,14,9,.18)}
+.heroimg{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(22,53,39,.18)}
 .stars{color:#f2a33a;font-size:18px;letter-spacing:2px}
 .proof{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--muted)}
 /* oferta */
-.offer{border:1.5px solid var(--brown2);border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:34px;background:#fff;box-shadow:0 20px 50px rgba(30,14,9,.08)}
+.offer{border:1.5px solid var(--brown2);border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:34px;background:#fff;box-shadow:0 20px 50px rgba(22,53,39,.08)}
 .offer h3{font-size:clamp(26px,3vw,36px);font-weight:700;margin:6px 0 18px}
 .checks{list-style:none;padding:0;margin:0}
 .checks li{position:relative;padding:7px 0 7px 34px;font-weight:600;font-size:16px}
@@ -63,9 +63,9 @@ section{padding:84px 0}
 .offer .pics img{border-radius:10px;width:100%}
 /* relatos */
 .dark{background:var(--brown);color:#fff}
-.dark .lead{color:#d9c8b8}
+.dark .lead{color:#c9d8cd}
 .revs{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px}
-.rev{background:#2a160d;border:1px solid #4a2a18;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.rev{background:#1d4231;border:1px solid #2f5a45;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .rev img{aspect-ratio:4/5;object-fit:cover;width:100%}
 .rev div{padding:16px;font-size:15px;flex:1;display:flex;flex-direction:column}
 .rev q{quotes:none;flex:1}
@@ -140,7 +140,7 @@ section{padding:84px 0}
 /* planos */
 .plans{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;margin-top:44px;align-items:stretch}
 .plan{border:1.5px solid var(--line);border-radius:18px;padding:30px;background:#fff;display:flex;flex-direction:column}
-.plan.best{border:2.5px solid var(--orange);box-shadow:0 24px 60px rgba(200,114,42,.22);position:relative}
+.plan.best{border:2.5px solid var(--orange);box-shadow:0 24px 60px rgba(184,50,42,.18);position:relative}
 .plan.best:before{content:"MAIS ESCOLHIDO";position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font:800 12px Poppins;letter-spacing:.12em;padding:8px 16px;border-radius:30px}
 .plan h3{font-size:26px}.plan .desc{color:var(--muted);margin:6px 0 16px}
 .plan .checks{flex:1}
@@ -167,7 +167,7 @@ section{padding:84px 0}
 .mini-revs div{border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px;background:#fff}
 .mini-revs b{display:block;font-family:Poppins;margin-bottom:4px}
 .mini-revs .stars{font-size:13px}
-footer{background:var(--brown);color:#bfae9e;text-align:center;padding:34px 20px;font-size:13px}
+footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px;font-size:13px}
 .fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;display:none}
 @media(max-width:960px){
  section{padding:60px 0}
@@ -272,15 +272,15 @@ footer{background:var(--brown);color:#bfae9e;text-align:center;padding:34px 20px
 <section class="problem" style="background:var(--cream)"><div class="wrap grid">
  <div>
   <div class="eyebrow">O problema que ninguém conta</div>
-  <h2 class="h2">A cor saiu perfeita uma vez… <em>e nunca mais saiu igual.</em></h2>
-  <p class="lead">A peça pode estar certinha, mas é no esmalte que a maioria desiste. E não é falta de talento: é falta de receita.</p>
+  <h2 class="h2">A peça ficou linda. <em>A cor, nem tanto.</em></h2>
+  <p class="lead">Você passa dias modelando e, na hora de pintar, fica na mão do esmalte de loja. O problema não é a sua mão: é não ter a receita.</p>
   <div class="pains">
-   <div class="pain"><div><b>O esmalte pronto acaba em duas peças</b><span>Ele já vem diluído, é caro e às vezes sai de linha bem quando você acertou a cor.</span></div></div>
-   <div class="pain"><div><b>A cor muda de uma queima para a outra</b><span>Sem saber a proporção dos óxidos, você não consegue repetir o tom que deu certo.</span></div></div>
+   <div class="pain"><div><b>O potinho de loja rende pouco e custa caro</b><span>Vem diluído, acaba rápido e às vezes some da prateleira quando você mais precisa.</span></div></div>
+   <div class="pain"><div><b>Cada fornada sai de um tom</b><span>Sem saber quanto vai de cada óxido, você não controla a cor que sai do forno.</span></div></div>
    <div class="pain"><div><b>Escorre, racha ou gruda no forno</b><span>Camada grossa demais ou temperatura errada estragam a peça que levou dias para ficar pronta.</span></div></div>
    <div class="pain"><div><b>Não sabe se pode ir para a mesa</b><span>Esmalte bonito não quer dizer seguro para caneca e prato.</span></div></div>
   </div>
-  <div class="fix"><h3>Prepare as suas cores em casa</h3>A Bíblia das Receitas traz 200 receitas de esmalte e engobe com a proporção exata de cada ingrediente, a temperatura e o cone certos, em qual argila funciona e se pode ir para a mesa. Você pesa, mistura com água, peneira e aplica. E repete a mesma cor quantas vezes quiser.</div>
+  <div class="fix"><h3>Faça o seu próprio esmalte</h3>A Bíblia das Receitas traz 200 receitas de esmalte e engobe com a proporção exata de cada ingrediente, a temperatura e o cone certos, em qual argila funciona e se pode ir para a mesa. Você pesa, mistura com água, peneira e aplica. E faz a mesma cor sempre que quiser.</div>
  </div>
  <div class="colorbox"><img src="img/cores.jpg" alt="Azulejos de teste com cores de esmalte"></div>
 </div></section>
