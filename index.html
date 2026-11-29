@@ -144,9 +144,9 @@ section{padding:84px 0}
 .plan.best:before{content:"MAIS ESCOLHIDO";position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font:800 12px Poppins;letter-spacing:.12em;padding:8px 16px;border-radius:30px}
 .plan h3{font-size:26px}.plan .desc{color:var(--muted);margin:6px 0 16px}
 .plan .checks{flex:1}
-.plan .checks li{font-size:15px;padding:5px 0}
+
 .plan .checks li.off{color:#aaa;font-weight:500;text-decoration:line-through}
-.plan .checks li.off:before{background:#ddd;content:"✕"}
+.plan .checks li.off:before{background:#ddd;color:#888;content:"✕"}
 .plan .price .now{font-size:40px}
 .plan.basic .btn{background:var(--brown2);box-shadow:none}
 /* faq */
@@ -167,6 +167,14 @@ section{padding:84px 0}
 .mini-revs div{border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px;background:#fff}
 .mini-revs b{display:block;font-family:Poppins;margin-bottom:4px}
 .mini-revs .stars{font-size:13px}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:36px;-webkit-overflow-scrolling:touch}
+.gal figure{flex:0 0 340px;scroll-snap-align:start;margin:0;background:#fff;border-radius:14px;padding:12px;border:1px solid var(--line)}
+.gal img{border-radius:8px;width:100%;aspect-ratio:3/4;object-fit:contain;background:#fff}
+.gal figcaption{font:600 15px Poppins;text-align:center;margin-top:10px}
+.pimg{background:var(--cream);border-radius:12px;padding:14px;margin-bottom:18px;display:grid;place-items:center;height:300px}
+.pimg img{max-height:272px;width:auto}
+.plan .checks li{font-size:16px;padding:8px 0 8px 34px}
+@media(max-width:960px){.gal figure{flex-basis:78%}.pimg{height:240px}.pimg img{max-height:212px}}
 footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px;font-size:13px}
 .fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;display:none}
 @media(max-width:960px){
@@ -306,10 +314,10 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
    <ul class="mini"><li>Moldes em tamanho real (1:1) com medidas exatas</li><li>Retração calculada em todos os moldes</li><li>Medidas em centímetros e milímetros</li><li>Peças e tampas que se encaixam</li><li>Para impressora de casa (A4)</li></ul></div></div>
   <div class="card core"><div class="im"><img src="capa3d-biblioteca-cores.jpg" alt="A Biblioteca de Cores"></div><div class="tx"><span class="tag g">Exclusivo do Premium</span><h3>A Biblioteca de Cores</h3><p>100 receitas de esmalte e engobe para preparar as suas próprias cores em casa.</p>
    <ul class="mini"><li>Baixa, média e alta temperatura</li><li>Proporção exata de cada ingrediente e óxido</li><li>Cone, temperatura e argila indicados</li><li>Aviso de quais podem ir para a mesa</li><li>Como pesar, peneirar e aplicar sem escorrer</li></ul></div></div>
-  <div class="card"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Sep_15_2026_12_01_27_PM.png?width=500" alt=""></div><div class="tx"><span class="tag">Bônus #1</span><h3>Manual de Modelagem à Mão</h3><ul class="mini"><li>Placa, rolinho e beliscão explicados de forma simples</li><li>Como riscar, colar, moldar e acabar</li><li>Secagem sem rachar</li></ul></div></div>
+  <div class="card"><div class="im"><img src="capa3d-bonus-modelagem.jpg" alt=""></div><div class="tx"><span class="tag">Bônus #1</span><h3>Manual de Modelagem à Mão</h3><ul class="mini"><li>Placa, rolinho e beliscão explicados de forma simples</li><li>Como riscar, colar, moldar e acabar</li><li>Secagem sem rachar</li></ul></div></div>
   <div class="card"><div class="im"><img src="capa3d-bonus2-queima.jpg" alt=""></div><div class="tx"><span class="tag">Bônus #2</span><h3>Manual de Queima + Diário do Forno</h3><ul class="mini"><li>Biscoito e esmalte passo a passo</li><li>Cones, temperatura, patamar e resfriamento</li><li>Fichas para anotar cada fornada e repetir o que deu certo</li></ul></div></div>
   <div class="card"><div class="im"><img src="capa3d-bonus3-tecnicas.jpg" alt=""></div><div class="tx"><span class="tag">Bônus #3</span><h3>Técnicas Decorativas</h3><ul class="mini"><li>Sgraffito, carimbo e textura</li><li>Engobe, pincel e esponja</li><li>Ideias para deixar cada peça única</li></ul></div></div>
-  <div class="card"><div class="im"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/Pottery_Shrinkage_Ruler_Studio_Mockup.png?width=500" alt=""></div><div class="tx"><span class="tag">Bônus #4</span><h3>Régua e Calculadora de Retração</h3><ul class="mini"><li>Réguas de 10% e 12% para imprimir</li><li>Meça a argila crua, seca e queimada</li><li>Calcule o tamanho inicial para o tamanho final que você quer</li></ul></div></div>
+  <div class="card"><div class="im"><img src="capa3d-bonus-regua.jpg" alt=""></div><div class="tx"><span class="tag">Bônus #4</span><h3>Régua e Calculadora de Retração</h3><ul class="mini"><li>Réguas de 10% e 12% para imprimir</li><li>Meça a argila crua, seca e queimada</li><li>Calcule o tamanho inicial para o tamanho final que você quer</li></ul></div></div>
   <div class="card" style="grid-column:1/-1"><div class="im"><img src="capa3d-bonus1-natal.jpg" alt=""></div><div class="tx"><span class="tag">Bônus #5</span><h3>Moldes de Natal</h3><ul class="mini"><li>Enfeites, arvorezinhas, estrelas e porta-velas</li><li>Peças que vendem muito em dezembro</li></ul></div></div>
  </div>
 </div></section>
@@ -317,11 +325,16 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
 <!-- POR DENTRO -->
 <section style="background:var(--cream)"><div class="wrap">
  <div class="center"><div class="eyebrow">Veja por dentro</div><h2 class="h2">Moldes de verdade. <em>Medidas de verdade.</em></h2>
- <p class="lead">Cada folha traz as medidas, as partes com nome e o material que você vai usar. É isso que abre quando você baixa.</p></div>
- <div class="inside">
-  <figure><img src="pagina-ficha-03.png" alt="Ficha do molde"><figcaption>Ficha da peça com medidas</figcaption></figure>
-  <figure><img src="pagina-molde-04.png" alt="Molde em tamanho real"><figcaption>Molde em tamanho real com régua</figcaption></figure>
-  <figure><img src="pagina-receita-3.png" alt="Receita de esmalte"><figcaption>Receita de esmalte com cone e temperatura</figcaption></figure>
+ <p class="lead">Cada molde vem com cerca de 6 páginas: a visão geral, os materiais, o molde em tamanho real, o passo a passo e o acabamento. Arraste para o lado para ver.</p></div>
+ <div class="gal">
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-bowl-overview.png?width=700" alt="Visão geral da peça" loading="lazy"><figcaption>Visão geral da peça</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-bowl-kit.png?width=700" alt="Materiais e medidas" loading="lazy"><figcaption>Materiais e medidas</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-bowl-cutsheet1.png?width=700" alt="Molde em tamanho real" loading="lazy"><figcaption>Molde em tamanho real</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-bowl-cutsheet2.png?width=700" alt="Folhas para recortar" loading="lazy"><figcaption>Folhas para recortar</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-bowl-build.png?width=700" alt="Passo a passo da montagem" loading="lazy"><figcaption>Passo a passo da montagem</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-bowl-finish.png?width=700" alt="Acabamento e secagem" loading="lazy"><figcaption>Acabamento e secagem</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-phone-overview.png?width=700" alt="Outro projeto: suporte de celular" loading="lazy"><figcaption>Outro projeto: suporte de celular</figcaption></figure>
+  <figure><img src="https://theclayblueprints.com/cdn/shop/files/cb-flip-phone-cutsheet1.png?width=700" alt="Molde do suporte" loading="lazy"><figcaption>Molde do suporte</figcaption></figure>
  </div>
 </div></section>
 
@@ -368,38 +381,31 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
 
 <!-- PLANOS -->
 <section id="planos"><div class="wrap">
- <div class="center"><div class="eyebrow">Escolha o seu plano</div><h2 class="h2">A biblioteca de moldes vem <em>nos dois.</em></h2>
+ <div class="center"><div class="eyebrow">Escolha o seu plano</div><h2 class="h2">Os 150+ moldes vêm <em>nos dois planos.</em></h2>
  <p class="lead">Pagamento único. Acesso imediato e para sempre.</p></div>
  <div class="plans">
   <div class="plan basic">
-   <h3>Básico</h3><div class="desc">Só a biblioteca de moldes</div>
+   <div class="pimg"><img src="capa3d-biblioteca-moldes.jpg" alt="Biblioteca de Moldes"></div>
+   <h3>Básico</h3><div class="desc">Biblioteca de Moldes de Cerâmica</div>
    <ul class="checks">
-    <li>150+ moldes de cerâmica prontos para usar</li>
-    <li>900+ páginas para imprimir</li>
-    <li>Placa (68), rolinho (43) e beliscão (43)</li>
-    <li>Tamanho real 1:1</li>
-    <li>Retração já calculada</li>
-    <li>PDF para impressora de casa (A4)</li>
-    <li>Medidas precisas e linhas de corte</li>
-    <li>5 coleções completas</li>
-    <li class="off">100 receitas de esmalte e engobe</li>
-    <li class="off">5 bônus (queima, técnicas decorativas e mais)</li>
+    <li>150+ moldes em tamanho real (900+ páginas)</li>
+    <li>Retração da argila já calculada</li>
+    <li>5 coleções: cozinha, casa, vasos, cachepôs e luminárias</li>
+    <li>Imprime em casa, em folha A4</li>
+    <li class="off">Biblioteca de Cores (100 receitas de esmalte)</li>
+    <li class="off">5 bônus: queima, técnicas decorativas e mais</li>
    </ul>
    <div class="price"><span class="now">R$ 19,90</span></div>
    <a class="btn full" href="LINK_CAKTO_BASICO">Quero só os moldes</a>
   </div>
   <div class="plan best">
-   <h3>Premium · Do Molde à Pintura</h3><div class="desc">Moldes + receitas de esmalte + 5 bônus</div>
+   <div class="pimg"><img src="img/hero.jpg" alt="Biblioteca de Moldes, Biblioteca de Cores e 5 bônus"></div>
+   <h3>Premium · Do Molde à Pintura</h3><div class="desc">Moldes + cores + 5 bônus</div>
    <ul class="checks">
-    <li>Tudo do Básico: 150+ moldes, 900+ páginas, 1:1, retração calculada</li>
-    <li class="rc"><b>A Biblioteca de Cores:</b> 100 receitas de esmalte e engobe</li>
-    <li class="bn"><b>Bônus #1:</b> Manual de Modelagem à Mão</li>
-    <li class="bn"><b>Bônus #2:</b> Manual de Queima + Diário do Forno</li>
-    <li class="bn"><b>Bônus #3:</b> Técnicas Decorativas</li>
-    <li class="bn"><b>Bônus #4:</b> Régua e Calculadora de Retração</li>
-    <li class="bn"><b>Bônus #5:</b> Moldes de Natal</li>
-    <li>Licença para vender as peças que você fizer</li>
-    <li>Acesso imediato no e-mail</li>
+    <li>Tudo do Básico: 150+ moldes (900+ páginas)</li>
+    <li class="rc"><b>Biblioteca de Cores:</b> 100 receitas de esmalte e engobe</li>
+    <li class="bn"><b>+5 bônus:</b> Modelagem à Mão, Queima + Diário do Forno, Técnicas Decorativas, Régua de Retração e Moldes de Natal</li>
+    <li>Pode vender as peças que fizer</li>
    </ul>
    <div class="price"><span class="now">R$ 27,90</span><s>R$ 197</s></div>
    <a class="btn full" href="LINK_CAKTO_PREMIUM">Quero o Premium</a>
