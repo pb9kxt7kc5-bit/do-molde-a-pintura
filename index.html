@@ -32,6 +32,17 @@ section{padding:84px 0}
 @keyframes mq{to{transform:translateX(-50%)}}
 .timer{background:var(--brown);color:#fff;text-align:center;padding:12px 10px;font:600 14px Poppins,sans-serif;position:sticky;top:0;z-index:20}
 .timer b{display:inline-block;background:#fff;color:var(--brown);border-radius:6px;padding:4px 8px;margin:0 2px;min-width:34px;font-variant-numeric:tabular-nums}
+.hchk{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:0 0 28px;padding:0}
+.hchk li{position:relative;padding-left:26px;font-size:16px}.hchk li:before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:800}
+.ex .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.exbox{position:relative;border-radius:16px;overflow:visible}
+.exbox .ph{border-radius:16px;box-shadow:0 30px 60px rgba(22,53,39,.18);width:100%;display:block}
+.exbox .pg{position:absolute;left:-18px;bottom:-26px;width:42%;transform:rotate(-5deg);border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.25);border:1px solid #e6e2d6}
+.exl{list-style:none;padding:0;margin:22px 0 18px;border-top:1px solid var(--line)}
+.exl li{display:grid;grid-template-columns:36px 1fr;padding:18px 0;border-bottom:1px solid var(--line)}
+.exl b{display:block;font-size:19px;margin-bottom:4px}.exl .n{font:500 30px/1 Poppins,sans-serif;color:var(--red)}
+.exl p{margin:0;color:var(--muted)}
+@media(max-width:960px){.ex .grid{grid-template-columns:1fr}.exbox .pg{left:-6px;width:38%}.hchk{grid-template-columns:1fr}}
 /* hero */
 .hero{padding:56px 0 70px;background:linear-gradient(180deg,#fff, var(--cream))}
 .hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
@@ -214,10 +225,9 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
 <section class="hero"><div class="wrap grid">
  <div>
   <div class="eyebrow">150+ moldes para imprimir · 100 receitas de esmalte</div>
-  <h1>Pare de medir no olho.<br><em>Comece a criar.</em></h1>
-  <div class="sub">Do molde à pintura: a peça sai certinha e com a cor que você quer.</div>
-  <p>Moldes de cerâmica em tamanho real, prontos para imprimir, apoiar na argila e cortar em volta, com a retração já calculada. E receitas de esmalte e engobe para preparar as suas próprias cores em casa.</p>
-  <div class="steps3"><span><b>1.</b> Escolha o molde</span><span><b>2.</b> Imprima e corte</span><span><b>3.</b> Monte e pinte</span></div>
+  <h1>Crie peças de cerâmica lindas, feitas à mão, com <em>150+ moldes para imprimir.</em></h1>
+  <p style="margin-top:18px">Canecas, tigelas, vasos e muito mais, com moldes em tamanho real, passo a passo de montagem e receitas para pintar com a cor que você quer.</p>
+  <ul class="hchk"><li>150+ projetos de cerâmica</li><li>Passo a passo de cada peça</li><li>Retração da argila já calculada</li><li>Folha A4 · medidas em cm</li></ul>
   <a class="btn" href="#planos">Quero a biblioteca completa</a>
   <div class="proof"><span class="stars">★★★★★</span> 4,9 de 5 · avaliado por ceramistas</div>
  </div>
@@ -282,6 +292,21 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
   <div><div class="n">03</div><h3>Imprima</h3><p>Imprima em 100% / tamanho real e confira a régua de 10 cm da folha.</p></div>
   <div><div class="n">04</div><h3>Monte</h3><p>Apoie o molde na argila, corte em volta, junte as partes e acabe a peça.</p></div>
   <div><div class="n">05</div><h3>Pinte</h3><p>Escolha a receita, prepare o seu esmalte e dê a cor que você imaginou.</p></div>
+ </div>
+</div></section>
+
+<!-- EXEMPLO: A CANECA -->
+<section class="ex" style="background:var(--cream)"><div class="wrap grid">
+ <div class="exbox"><img class="ph" src="img/exemplo-caneca.jpg" alt="Caneca de cerâmica feita com o molde"><img class="pg" src="img/exemplo-molde.jpg" alt="Folha do molde da caneca em tamanho real"></div>
+ <div>
+  <div class="eyebrow">Exemplo: a caneca</div>
+  <h2 class="h2">Veja como uma peça <em>sai do papel.</em></h2>
+  <ul class="exl">
+   <li><span class="n">1</span><div><b>Escolha o projeto</b><p>Pegue uma peça da biblioteca ou comece por uma das mais fáceis.</p></div></li>
+   <li><span class="n">2</span><div><b>Imprima e monte</b><p>Imprima em 100%, apoie o molde na placa, corte, junte e dê forma.</p></div></li>
+   <li><span class="n">3</span><div><b>Seque e leve pra queimar</b><p>Seque devagar e por igual. Depois queime no seu forno ou num ateliê que faz queima.</p></div></li>
+  </ul>
+  <p style="color:var(--muted);font-size:15px">Os moldes são para argila de cerâmica. Você vai precisar de um forno ou de um ateliê que faça a queima.</p>
  </div>
 </div></section>
 
