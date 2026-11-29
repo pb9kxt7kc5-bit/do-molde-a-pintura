@@ -132,7 +132,7 @@ section{padding:84px 0}
 .tbl .no{color:var(--red);font-weight:800}.tbl .ok{color:var(--green);font-weight:800}
 .tbl tr:last-child td{border-bottom:0}
 /* videos */
-.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;max-width:900px;margin-left:auto;margin-right:auto}
 .vid{border-radius:14px;overflow:hidden;background:#000;position:relative}
 .vid video{width:100%;aspect-ratio:9/16;object-fit:cover}
 .vid .nm{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font:600 14px Poppins}
@@ -177,7 +177,7 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
  .how{grid-template-columns:1fr 1fr}.how div:last-child{grid-column:span 2}
  .kgrid,.inside,.methods{grid-template-columns:1fr}
  .cats{grid-template-columns:repeat(2,1fr)}.cats .cat:last-child{grid-column:span 2}
- .vids{grid-template-columns:repeat(2,1fr)}
+ .vids{grid-template-columns:repeat(3,1fr);gap:8px}
  .mini-revs{grid-template-columns:1fr 1fr}
  .tbl{font-size:13px}.tbl th,.tbl td{padding:10px 8px}
  .fab{display:block}
@@ -247,11 +247,11 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
  <div class="center"><div class="eyebrow">Não acredite só na nossa palavra</div>
  <h2 class="h2">Veja o que as nossas ceramistas criam.</h2></div>
  <div class="revs">
-  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_56_PM_4.png?width=600" alt=""><div><q>"Me apaixonei pela cerâmica no primeiro curso e queria mais ideias para praticar em casa. A variedade de projetos deixa muito mais fácil testar formatos diferentes e continuar evoluindo."</q><small>Beth H.</small></div></div>
-  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_56_PM_3.png?width=600" alt=""><div><q>"As medidas são exatas. Meus vasos de placa agora saem iguais, e eu perco muito menos tempo adivinhando proporção."</q><small>Diane R.</small></div></div>
-  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_55_PM_2.png?width=600" alt=""><div><q>"Recomendo todos os moldes. Uso o tempo todo, de novo e de novo."</q><small>Kelli G.</small></div></div>
-  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_11_14_18_PM.png?width=600" alt=""><div><q>"Eu redesenhava o molde de cada caneca. Com a biblioteca, imprimi o molde e finalmente fiz um jogo em que todas combinam. Economiza muito tempo."</q><small>Sarah M.</small></div></div>
-  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_11_16_53_PM_2.png?width=600" alt=""><div><q>"Molde muito legal! Eu até adaptei um pouco e fiz uma jarra de flores. É divertido e fácil de usar."</q><small>Karen B.</small></div></div>
+  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_56_PM_4.png?width=600" alt=""><div><q>"Me apaixonei pela cerâmica no primeiro curso e queria mais ideias para praticar em casa. A variedade de projetos deixa muito mais fácil testar formatos diferentes e continuar evoluindo."</q><small>Beth</small></div></div>
+  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_56_PM_3.png?width=600" alt=""><div><q>"As medidas são exatas. Meus vasos de placa agora saem iguais, e eu perco muito menos tempo adivinhando proporção."</q><small>Diane</small></div></div>
+  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_55_PM_2.png?width=600" alt=""><div><q>"Recomendo todos os moldes. Uso o tempo todo, de novo e de novo."</q><small>Kelli</small></div></div>
+  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_11_14_18_PM.png?width=600" alt=""><div><q>"Eu redesenhava o molde de cada caneca. Com a biblioteca, imprimi o molde e finalmente fiz um jogo em que todas combinam. Economiza muito tempo."</q><small>Sarah</small></div></div>
+  <div class="rev"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_11_16_53_PM_2.png?width=600" alt=""><div><q>"Molde muito legal! Eu até adaptei um pouco e fiz uma jarra de flores. É divertido e fácil de usar."</q><small>Karen</small></div></div>
  </div>
  <div class="center" style="margin-top:40px"><a class="btn" href="#planos">Quero criar assim também</a></div>
 </div></section>
@@ -360,10 +360,9 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
  <div class="center"><div class="eyebrow">Avaliações de clientes</div><h2 class="h2">O que as ceramistas estão <em>fazendo de verdade.</em></h2>
  <p class="lead">Projetos reais, resultados reais, de quem abriu a biblioteca e começou a fazer.</p></div>
  <div class="vids">
-  <div class="vid"><video src="https://cdn.shopify.com/videos/c/o/v/5953496035914950b0890bd07b515f27.mp4" muted autoplay loop playsinline preload="metadata"></video><div class="nm"><span>★★★★★</span>Linda T.</div></div>
-  <div class="vid"><video src="https://cdn.shopify.com/videos/c/o/v/5e504cd36bb34406a4ed0545af6f3390.mp4" muted autoplay loop playsinline preload="metadata"></video><div class="nm"><span>★★★★★</span>Fenna B.</div></div>
-  <div class="vid"><video src="https://cdn.shopify.com/videos/c/o/v/83edc32f462e4d7ba467802825b6a3a2.mp4" muted autoplay loop playsinline preload="metadata"></video><div class="nm"><span>★★★★★</span>Marcus T.</div></div>
-  <div class="vid"><img src="https://cdn.shopify.com/s/files/1/0765/1380/4456/files/ChatGPT_Image_Aug_30_2026_10_44_56_PM_3.png?width=600" alt="" style="width:100%;aspect-ratio:9/16;object-fit:cover"><div class="nm"><span>★★★★★</span>Sofia V.</div></div>
+  <div class="vid"><video src="https://cdn.shopify.com/videos/c/o/v/5953496035914950b0890bd07b515f27.mp4" muted autoplay loop playsinline preload="metadata"></video><div class="nm"><span>★★★★★</span>Linda</div></div>
+  <div class="vid"><video src="https://cdn.shopify.com/videos/c/o/v/5e504cd36bb34406a4ed0545af6f3390.mp4" muted autoplay loop playsinline preload="metadata"></video><div class="nm"><span>★★★★★</span>Fenna</div></div>
+  <div class="vid"><video src="https://cdn.shopify.com/videos/c/o/v/83edc32f462e4d7ba467802825b6a3a2.mp4" muted autoplay loop playsinline preload="metadata"></video><div class="nm"><span>★★★★★</span>Marcus</div></div>
  </div>
 </div></section>
 
