@@ -208,8 +208,38 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
  .vids{grid-template-columns:repeat(3,1fr);gap:8px}
  .mini-revs{grid-template-columns:1fr 1fr}
  .tbl{font-size:13px}.tbl th,.tbl td{padding:10px 8px}
- .fab{display:block}
  .hero{padding-top:30px}
+}
+.heroimg.mob{display:none}
+@media(max-width:960px){
+ .heroimg.desk{display:none}
+ .heroimg.mob{display:block;margin:10px 0 2px;border-radius:12px}
+ .heroimg.mob img{width:100%;aspect-ratio:16/9;object-fit:cover}
+ .hero{padding:12px 0 22px}
+ .marquee{padding:8px 0;font-size:11px}.timer{padding:8px 6px;font-size:12px}.timer b{padding:3px 6px;min-width:28px}
+ .hero .eyebrow{font-size:11px;margin-bottom:8px}
+ .hero h1{font-size:23px;letter-spacing:-.02em}
+ .hero .htxt>p{font-size:13px;margin:8px 0 10px!important;line-height:1.4}
+ .hchk{grid-template-columns:1fr 1fr!important;gap:6px 10px;margin:0 0 14px}
+ .hchk li{font-size:12.5px;padding-left:18px;line-height:1.3}
+ .hcta{text-align:center}
+ .hcta .btn{width:100%;padding:16px 18px;font-size:15px}
+ .proof{justify-content:center;margin-top:10px}
+ .plans{grid-template-columns:1fr 1fr!important;gap:8px;margin-top:28px}
+ .plan{padding:12px 9px;border-radius:12px}
+ .plan.best{order:0;transform:none}
+ .plan.best:before{font-size:9px;padding:5px 9px;top:-11px;white-space:nowrap}
+ .plan h3,.plan.basic h3{font-size:15px}
+ .plan .desc{font-size:12px;margin:2px 0 8px}
+ .pimg{height:auto;padding:6px;margin-bottom:8px}.pimg img{max-height:110px}
+ .plan .checks li{font-size:11.5px;padding:4px 0 4px 18px;line-height:1.3}
+ .plan .checks li:before{width:14px;height:14px;font-size:9px;top:5px}
+ .checks.val li span{display:none}
+ .save{font-size:11px;padding:6px;margin:6px 0 8px}
+ .total{font-size:12px;margin-top:8px}
+ .plan .price{margin:8px 0}.plan .price .now{font-size:24px}
+ .plan .btn,.btn.big{font-size:13px;padding:14px 6px}
+ .plan .secure{font-size:10.5px}
 }
 </style>
 </head>
@@ -223,15 +253,16 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
 
 <!-- HERO -->
 <section class="hero"><div class="wrap grid">
- <div>
+ <div class="htxt">
   <div class="eyebrow">Biblioteca Do Molde à Pintura</div>
   <h1>Mais de 150 moldes para imprimir <em>e 100 combinações de esmalte.</em></h1>
+  <div class="heroimg mob"><img src="img/hero.jpg" alt="Biblioteca de moldes de cerâmica e receitas de esmalte"></div>
   <p style="margin-top:18px">Canecas, tigelas, vasos e muito mais, com moldes em tamanho real, passo a passo de montagem e receitas para pintar com a cor que você quer.</p>
   <ul class="hchk"><li>150+ projetos de cerâmica</li><li>Passo a passo de cada peça</li><li>Retração da argila já calculada</li><li>Folha A4 · medidas em cm</li></ul>
-  <a class="btn" href="#planos">Quero a biblioteca completa</a>
+  <div class="hcta"><a class="btn" href="#planos">Quero a biblioteca completa</a></div>
   <div class="proof"><span class="stars">★★★★★</span> 4,9 de 5 · avaliado por ceramistas</div>
  </div>
- <div class="heroimg"><img src="img/hero.jpg" alt="Biblioteca de moldes de cerâmica e receitas de esmalte"></div>
+ <div class="heroimg desk"><img src="img/hero.jpg" alt="Biblioteca de moldes de cerâmica e receitas de esmalte"></div>
 </div></section>
 
 <!-- OFERTA (caixa igual à gringa) -->
@@ -431,7 +462,7 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
     <li class="off">Moldes de Natal</li>
    </ul>
    <div class="price"><span class="now">R$ 19,90</span></div>
-   <a class="btn full ghost" href="LINK_CAKTO_BASICO">Quero só os moldes</a>
+   <a class="btn full ghost" href="LINK_CAKTO_BASICO">Comprar agora</a>
   </div>
   <div class="plan best">
    <div class="save">Por só R$ 8 a mais você leva tudo</div>
@@ -448,7 +479,7 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
    </ul>
    <div class="total">Tudo isso valeria <s>R$ 197</s></div>
    <div class="price"><span class="now">R$ 27,90</span></div>
-   <a class="btn full big" href="LINK_CAKTO_PREMIUM">Quero o Premium completo</a>
+   <a class="btn full big" href="LINK_CAKTO_PREMIUM">Comprar agora</a>
    <div class="secure center">🔒 Compra 100% segura · PIX e cartão · acesso na hora</div>
   </div>
  </div>
@@ -493,7 +524,6 @@ footer{background:var(--brown);color:#b9c9bd;text-align:center;padding:34px 20px
 </div></section>
 
 <footer>© 2026 Do Molde à Pintura · Produto digital · Pagamento processado com segurança</footer>
-<div class="fab"><a class="btn full" href="#planos">Quero a biblioteca</a></div>
 
 <script>
 (function(){var k='dmap_end',e;try{e=+localStorage.getItem(k)}catch(x){}
