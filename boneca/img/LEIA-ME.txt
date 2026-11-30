@@ -1,0 +1,6 @@
+Coloque aqui as imagens geradas no GPT, com estes nomes exatos (aparecem sozinhas na página):
+pagina-molde.jpg   (retrato 3:4) página de molde em tamanho real
+pagina-modelo.jpg  (retrato 3:4) página de modelo com boneca pronta
+pagina-1.jpg, pagina-2.jpg, pagina-3.jpg (retrato 3:4) páginas internas do guia
+capa-bonus1.jpg, capa-bonus2.jpg, capa-bonus3.jpg (retrato 3:4) capas dos bônus
+kit-completo.jpg   (paisagem 16:10) mockup do kit + 3 bônus
