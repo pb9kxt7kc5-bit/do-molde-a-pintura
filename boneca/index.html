@@ -50,6 +50,14 @@ html,body{margin:0;padding:0;background:#FFF6EE}
 .rdk-check p{margin:0;font-size:15px}
 .rdk-btn{display:block;width:100%;max-width:560px;margin:0 auto;background:linear-gradient(#4ADE80,#22C55E);text-decoration:none;text-align:center;font-weight:800;font-size:16px;letter-spacing:.02em;padding:18px 16px;border-radius:50px;box-shadow:0 6px 0 #16803D,0 10px 20px rgba(0,0,0,.2);animation:rdkPulse 2.2s ease-in-out infinite;color:#fff!important}
 .rdk-btn:active{transform:translateY(4px);box-shadow:0 2px 0 #16803D}
+.rdk-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px;text-align:left}
+.rdk-plan{display:flex;flex-direction:column;padding:20px 16px;border:1px solid #a98067;border-radius:16px;background:#513830}
+.rdk-plan-premium{border:2px solid #f2c47e}
+.rdk-plan h3{margin:0;font-size:21px}
+.rdk-plan ul{padding-left:20px;margin:14px 0 22px;flex:1}
+.rdk-plan li+li{margin-top:7px}
+.rdk-plan .rdk-btn:disabled{animation:none;box-shadow:none;border:0;background:#6b5b54;cursor:default}
+@media(max-width:480px){.rdk-plans{grid-template-columns:1fr}}
 .rdk-price .rdk-btn{animation:none}
 .rdk-price .rdk-microcopy{margin-top:22px}
 .rdk-hero .rdk-hero-media{margin:0 0 24px}
@@ -187,8 +195,8 @@ html,body{margin:0;padding:0;background:#FFF6EE}
 <div class="rdk">
 
 <div class="rdk-bar"><div class="rdk-bar-track">
- <div class="rdk-bar-group"><span>⚡ ACESSO DIGITAL IMEDIATO</span><span>🧸 70+ MODELOS DE BONECAS</span><span>✂️ IMPRIMA, CORTE E COSTURE</span><span>🎁 3 BÔNUS INCLUSOS</span><span>✨ PARA INICIANTES</span></div>
- <div class="rdk-bar-group"><span>⚡ ACESSO DIGITAL IMEDIATO</span><span>🧸 70+ MODELOS DE BONECAS</span><span>✂️ IMPRIMA, CORTE E COSTURE</span><span>🎁 3 BÔNUS INCLUSOS</span><span>✨ PARA INICIANTES</span></div>
+ <div class="rdk-bar-group"><span>⚡ ACESSO DIGITAL IMEDIATO</span><span>🧸 70+ MODELOS DE BONECAS</span><span>✂️ IMPRIMA, CORTE E COSTURE</span><span>🎁 3 BÔNUS NO PREMIUM</span><span>✨ PARA INICIANTES</span></div>
+ <div class="rdk-bar-group"><span>⚡ ACESSO DIGITAL IMEDIATO</span><span>🧸 70+ MODELOS DE BONECAS</span><span>✂️ IMPRIMA, CORTE E COSTURE</span><span>🎁 3 BÔNUS NO PREMIUM</span><span>✨ PARA INICIANTES</span></div>
 </div></div>
 
 <section class="rdk-hero"><div class="rdk-inner rdk-center">
@@ -297,37 +305,44 @@ html,body{margin:0;padding:0;background:#FFF6EE}
 
 <section class="rdk-white-bg"><div class="rdk-inner rdk-center">
  <span class="rdk-tag rdk-tag-soft">🎁 E não para por aí</span>
- <h2 class="rdk-h2">Você também recebe <span class="rdk-accent">3 bônus exclusivos</span></h2>
+ <h2 class="rdk-h2">O Plano Premium inclui <span class="rdk-accent">3 guias bônus</span></h2>
  <p class="rdk-lead">Tudo o que você precisa para pentear, vestir e compartilhar suas bonecas.</p>
  <div class="rdk-bonuses">
   <div class="rdk-bonus"><div class="ph" data-img="img/capa-bonus1.jpg"><b>PREVIEW</b>Capa<i>bônus 1</i></div><div class="rdk-bonus-txt"><h3>Bônus 1 · Guia de Cabelos de Lã</h3><p>Oito penteados de lã passo a passo: tranças, cachos, chiquinhas, franjas e mais.</p></div><div class="rdk-bonus-price"><small>Valor R$ 37</small><b>INCLUSO</b></div></div>
   <div class="rdk-bonus"><div class="ph" data-img="img/capa-bonus2.jpg"><b>PREVIEW</b>Capa<i>bônus 2</i></div><div class="rdk-bonus-txt"><h3>Bônus 2 · Guia de Roupinhas para Bonecas</h3><p>Moldes extras de roupinhas em tamanho real para combinar com todas as bonecas.</p></div><div class="rdk-bonus-price"><small>Valor R$ 47</small><b>INCLUSO</b></div></div>
   <div class="rdk-bonus"><div class="ph" data-img="img/capa-bonus3.jpg"><b>PREVIEW</b>Capa<i>bônus 3</i></div><div class="rdk-bonus-txt"><h3>Bônus 3 · Como Precificar e Vender Suas Bonecas</h3><p>Custos, preço, fotos e anúncios, para suas bonecas feitas à mão encontrarem novos lares.</p></div><div class="rdk-bonus-price"><small>Valor R$ 37</small><b>INCLUSO</b></div></div>
  </div>
- <p class="rdk-bonus-total">Valor total dos bônus: R$ 121 — <b>inclusos no seu kit</b></p>
+ <p class="rdk-bonus-total"><b>Os três guias estão inclusos no Plano Premium.</b></p>
 </div></section>
 
 <section id="oferta" class="rdk-dark" style="padding:56px 16px"><div class="rdk-offer">
- <span class="rdk-half">KIT COMPLETO</span>
- <h2 class="rdk-h2 rdk-white">Tudo o que vem no Kit de Moldes de Bonecas de Pano</h2>
- <div class="ph" data-img="img/kit-completo.jpg"><b>PREVIEW</b>Mockup do kit completo + 3 bônus<i>gerar no GPT · img/kit-completo.jpg</i></div>
- <div class="rdk-stack">
-  <div class="rdk-row"><p>✓ Kit de Moldes de Bonecas de Pano: 70+ modelos para imprimir</p></div>
-  <div class="rdk-row"><p>✓ 4 corpos base em 3 tamanhos, em tamanho real</p></div>
-  <div class="rdk-row"><p>✓ Passo a passo com fotos, do primeiro ponto à boneca pronta</p></div>
-  <div class="rdk-row"><p>✓ Bônus 1: Guia de Cabelos de Lã</p></div>
-  <div class="rdk-row"><p>✓ Bônus 2: Guia de Roupinhas para Bonecas</p></div>
-  <div class="rdk-row"><p>✓ Bônus 3: Como Precificar e Vender Suas Bonecas</p></div>
-  <div class="rdk-row"><p>✓ Moldes bônus de coelhinho e ursinho</p></div>
-  <div class="rdk-row rdk-row-last"><p>✓ Acesso vitalício: imprima ou leia no celular, tablet ou computador</p></div>
+ <h2 class="rdk-h2 rdk-white">Escolha seu plano</h2>
+ <p>Kit digital em PDF. Pagamento único.</p>
+ <div class="rdk-plans">
+  <article class="rdk-plan">
+   <h3>Plano Básico</h3>
+   <p class="rdk-price-today">R$ 10,00</p>
+   <ul>
+    <li>70+ modelos de bonecas para imprimir</li>
+    <li>4 corpos base em 3 tamanhos, em escala real</li>
+    <li>Passo a passo com fotos</li>
+    <li>Moldes de coelhinho e ursinho</li>
+   </ul>
+   <button class="rdk-btn" type="button" disabled>QUERO COMPRAR</button>
+  </article>
+  <article class="rdk-plan rdk-plan-premium">
+   <h3>Plano Premium</h3>
+   <p class="rdk-price-today">R$ 17,00</p>
+   <ul>
+    <li>Tudo do Plano Básico</li>
+    <li>Guia de Cabelos de Lã</li>
+    <li>Guia de Roupinhas para Bonecas</li>
+    <li>Guia Como Precificar e Vender Suas Bonecas</li>
+   </ul>
+   <button class="rdk-btn" type="button" disabled>QUERO COMPRAR</button>
+  </article>
  </div>
- <div class="rdk-price">
-  <p class="rdk-price-old">Tudo isso por</p>
-  <p class="rdk-price-today">R$ 18,90</p>
-  <p class="rdk-price-note">Pagamento único. Sem mensalidade.</p>
-  <a class="rdk-btn" href="https://pay.cakto.com.br/dgmdtxv_1397061">QUERO COMPRAR</a>
-  <p class="rdk-microcopy rdk-microcopy-dark">🔒 Compra segura · Pagamento único · Acesso imediato por e-mail</p>
- </div>
+ <p class="rdk-microcopy rdk-microcopy-dark">Os novos checkouts serão disponibilizados em breve.</p>
 </div></section>
 
 <section class="rdk-cream"><div class="rdk-inner">
@@ -339,7 +354,7 @@ html,body{margin:0;padding:0;background:#FFF6EE}
   <div class="rdk-testi"><span class="rdk-week-day">Dias 2 a 4 · Corte e costura</span><p class="rdk-testi-q">Corte as peças, costure o corpo, os braços e as pernas, desvire e encha com carinho seguindo o passo a passo com fotos.</p><p class="rdk-testi-n">Usando: Passo a passo com fotos · Pontos básicos</p></div>
   <div class="rdk-testi"><span class="rdk-week-day">Dias 5 a 7 · Vista e decore</span><p class="rdk-testi-q">Borde o rostinho, coloque o cabelo de lã e costure um vestido ou uma jardineira. Dê um nome a ela e coloque na prateleira.</p><p class="rdk-testi-n">Usando: Guia de Cabelos de Lã · Guia de Roupinhas</p></div>
  </div>
- <a class="rdk-btn" href="https://pay.cakto.com.br/dgmdtxv_1397061">QUERO COMPRAR</a>
+ <a class="rdk-btn" href="#oferta">VER OS PLANOS</a>
 </div></section>
 
 
@@ -349,7 +364,7 @@ html,body{margin:0;padding:0;background:#FFF6EE}
  <div class="rdk-faq">
   <details><summary>Nunca costurei uma boneca. Consigo mesmo?</summary><p>Sim. O kit começa pelos pontos básicos e pelas ferramentas, usa formas simples e mostra cada etapa com fotos. Comece com uma boneca de 30 cm e vá subindo a partir daí.</p></details>
   <details><summary>Preciso de máquina de costura?</summary><p>Não. Dá para costurar tudo à mão, com agulha e linha. A máquina só deixa as costuras longas mais rápidas.</p></details>
-  <details><summary>O que exatamente eu recebo?</summary><p>O Kit de Moldes de Bonecas de Pano (70+ modelos para imprimir, com moldes em tamanho real e passo a passo com fotos) e mais 3 bônus: Guia de Cabelos de Lã, Guia de Roupinhas para Bonecas e Como Precificar e Vender Suas Bonecas.</p></details>
+  <details><summary>Qual é a diferença entre os planos?</summary><p>O Básico inclui o kit de moldes em PDF e o passo a passo com fotos. O Premium inclui todo o conteúdo do Básico e os três guias de cabelos de lã, roupinhas e precificação e venda.</p></details>
   <details><summary>É físico ou digital?</summary><p>É <strong>100% digital</strong> (arquivos em PDF). Nada é enviado pelo correio. Imprima as páginas dos moldes em casa ou numa gráfica, ou leia no celular, tablet ou computador.</p></details>
   <details><summary>Qual o tamanho das bonecas?</summary><p>Os moldes base vêm em três tamanhos: cerca de 30 cm, 40 cm e 50 cm.</p></details>
   <details><summary>Tem videoaulas?</summary><p>Não. O kit é uma biblioteca de moldes para imprimir com passo a passo em fotos, para você seguir no seu ritmo sem precisar pausar vídeo.</p></details>
@@ -362,9 +377,9 @@ html,body{margin:0;padding:0;background:#FFF6EE}
 <section class="rdk-final"><div class="rdk-inner rdk-center">
  <span class="rdk-tag rdk-tag-white">🧸 Imprima. Costure. Vista.</span>
  <h2 class="rdk-h2 rdk-white">Sua primeira boneca feita à mão pode estar na prateleira no próximo fim de semana.</h2>
- <p class="rdk-final-sub">70+ moldes para imprimir, passo a passo com fotos e três bônus para você costurar, pentear e compartilhar bonecas de pano macias e feitas à mão.</p>
- <p class="rdk-final-price">70+ modelos + 3 bônus por <strong>R$ 18,90</strong></p>
- <a class="rdk-btn" href="https://pay.cakto.com.br/dgmdtxv_1397061">QUERO COMPRAR</a>
+ <p class="rdk-final-sub">70+ modelos para imprimir e passo a passo com fotos. O Premium também inclui três guias bônus.</p>
+ <p class="rdk-final-price">Básico <strong>R$ 10,00</strong> · Premium <strong>R$ 17,00</strong></p>
+ <a class="rdk-btn" href="#oferta">VER OS PLANOS</a>
  <p class="rdk-microcopy rdk-microcopy-light">🔒 Pagamento seguro · Acesso imediato · Funciona no celular</p>
  <p class="rdk-digital">Este é um produto digital (moldes e guias em PDF). Nenhum item físico é enviado. As imagens são ilustrativas; seus resultados dependem dos seus materiais e da sua experiência com costura.</p>
 </div></section>
