@@ -38,7 +38,7 @@
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:76px}
 h1,h2,h3{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.02em;line-height:1.1;color:var(--cocoa)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .narrow{max-width:760px;margin:0 auto;padding:0 20px}
@@ -99,9 +99,15 @@ h2{font-size:clamp(1.8rem,5vw,3rem);font-weight:900;text-align:center;margin-bot
 .num b{font-size:1.4rem;color:var(--primary);font-weight:900;white-space:nowrap}
 .note{font-size:.85rem;color:var(--muted);margin-top:14px}
 
-/* livro */
-.book{display:grid;gap:22px;grid-template-columns:1fr}
-@media(min-width:860px){.book{grid-template-columns:repeat(3,1fr)}}
+/* livro: faixa arrastando pro lado */
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:6px 20px 18px;margin:0 -20px;scrollbar-width:thin}
+.strip figure{flex:0 0 74%;max-width:300px;scroll-snap-align:center}
+.strip img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border);box-shadow:var(--sh-el);background:#fff}
+.strip figcaption{font-size:.8rem;color:var(--muted);text-align:center;margin-top:8px}
+.swipe{text-align:center;font-size:.85rem;font-weight:700;color:var(--primary);margin-bottom:10px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:4px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--border)}
+.dots i.on{background:var(--primary)}
 .flavors{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:40px}
 @media(min-width:640px){.flavors{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:960px){.flavors{grid-template-columns:repeat(4,1fr)}}
@@ -287,12 +293,20 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
   <div class="wrap">
     <h2>Por dentro do <span class="pk">livro</span></h2>
     <p class="sub">Páginas reais do e-book que chega no seu e-mail.</p>
-    <div class="book">
-      <div><div class="shot"><img src="img/livro-sumario.jpg" alt="Sumário do livro com as receitas por categoria" loading="lazy" width="900" height="1271"></div><p class="shot-cap">Sumário: 200 sabores organizados por categoria</p></div>
-      <div><div class="shot"><img src="img/livro-receita-001.jpg" alt="Receita completa: Trufa Clássica de Chocolate ao Leite" loading="lazy" width="900" height="635"></div><p class="shot-cap">Cada receita diz quanto rende, quanto tempo leva e como conservar</p>
-        <div class="shot" style="margin-top:18px"><img src="img/livro-trufa-natal.jpg" alt="Receita: Trufa Especial Natal" loading="lazy" width="900" height="553"></div><p class="shot-cap">Tem até Trufa Especial de Natal, com canela e cravo</p></div>
-      <div><div class="shot"><img src="img/tabela-preco-caixas.jpg" alt="Tabela de preço por tamanho e formato" loading="lazy" width="900" height="381"></div><p class="shot-cap">Preço por formato: trufa, trufão, caixas e kit presente (Premium)</p></div>
+    <p class="swipe">👉 Arraste pro lado pra ver as páginas</p>
+    <div class="strip" id="strip">
+      <figure><img src="img/pg-b2.jpg" alt="Sumário: 200 sabores organizados por categoria" loading="lazy" width="640" height="904"><figcaption>Sumário: 200 sabores organizados por categoria</figcaption></figure>
+      <figure><img src="img/pg-b4.jpg" alt="Cada receita: rendimento, tempo, conservação e passo a passo com foto" loading="lazy" width="640" height="904"><figcaption>Cada receita: rendimento, tempo, conservação e passo a passo com foto</figcaption></figure>
+      <figure><img src="img/pg-b9.jpg" alt="Página de receitas do livro" loading="lazy" width="640" height="904"><figcaption>Página de receitas do livro</figcaption></figure>
+      <figure><img src="img/pg-b24.jpg" alt="Trufa Especial de Natal, com canela e cravo" loading="lazy" width="640" height="904"><figcaption>Trufa Especial de Natal, com canela e cravo</figcaption></figure>
+      <figure><img src="img/pg-b37.jpg" alt="Página de receitas do livro" loading="lazy" width="640" height="904"><figcaption>Página de receitas do livro</figcaption></figure>
+      <figure><img src="img/pg-b69.jpg" alt="Página de receitas do livro" loading="lazy" width="640" height="904"><figcaption>Página de receitas do livro</figcaption></figure>
+      <figure><img src="img/pg-b79.jpg" alt="Página de receitas do livro" loading="lazy" width="640" height="904"><figcaption>Página de receitas do livro</figcaption></figure>
+      <figure><img src="img/pg-b101.jpg" alt="Página de receitas do livro" loading="lazy" width="640" height="904"><figcaption>Página de receitas do livro</figcaption></figure>
+      <figure><img src="img/pg-t2.jpg" alt="Tabela de Precificação: custo de cada trufa (Premium)" loading="lazy" width="640" height="904"><figcaption>Tabela de Precificação: custo de cada trufa (Premium)</figcaption></figure>
+      <figure><img src="img/pg-t4.jpg" alt="Tabela de Precificação: preço da trufa, da caixa e do kit (Premium)" loading="lazy" width="640" height="904"><figcaption>Tabela de Precificação: preço da trufa, da caixa e do kit (Premium)</figcaption></figure>
     </div>
+    <div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
     <div class="flavors" id="sabores"></div>
     <p class="c" style="color:var(--muted);margin-top:12px">12 dos 200 sabores do livro.</p>
@@ -479,6 +493,16 @@ document.querySelectorAll('.occ button').forEach(function(b){
     if (!open){ b.setAttribute('aria-expanded','true'); var p = document.getElementById(b.dataset.p); p.classList.add('on'); p.scrollIntoView({behavior:'smooth',block:'nearest'}); }
   });
 });
+
+
+// Faixa do livro: pontinhos acompanham o arraste
+(function(){
+  var s=document.getElementById('strip'), d=document.querySelectorAll('#dots i');
+  function upd(){ var f=s.querySelectorAll('figure'), c=s.scrollLeft+s.clientWidth/2, best=0, bd=1e9;
+    f.forEach(function(x,i){ var m=x.offsetLeft+x.offsetWidth/2-s.offsetLeft; var dd=Math.abs(m-c); if(dd<bd){bd=dd;best=i;} });
+    d.forEach(function(x,i){ x.classList.toggle('on',i===best); }); }
+  s.addEventListener('scroll',upd,{passive:true}); upd();
+})();
 
 // Sabores
 (function(){
