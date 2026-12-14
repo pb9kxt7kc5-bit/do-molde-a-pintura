@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 600" font-family="Inter,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4efe8"/><stop offset="1" stop-color="#e8dfd3"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f4c47"/><stop offset="1" stop-color="#1b6b63"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="10" dy="16" stdDeviation="14" flood-opacity=".28"/></filter>
+  </defs>
+  <g filter="url(#sh)">
+    <path d="M40 30 L60 20 L60 580 L40 590 Z" fill="url(#spine)"/>
+    <rect x="60" y="20" width="350" height="560" rx="6" fill="url(#bg)"/>
+    <!-- faixa vermelha -->
+    <rect x="60" y="70" width="350" height="92" fill="#c8102e"/>
+    <text x="235" y="108" text-anchor="middle" fill="#fff" font-size="30" font-weight="900" letter-spacing="1">LOMBAR SOLTA</text>
+    <text x="235" y="145" text-anchor="middle" fill="#fff" font-size="26" font-weight="800">EM 7 DIAS</text>
+    <!-- faixa verde -->
+    <rect x="60" y="172" width="350" height="54" fill="#1b7a3e"/>
+    <text x="235" y="206" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">10 minutos por dia, em casa</text>
+    <!-- figura: pessoa deitada soltando o quadril -->
+    <g transform="translate(235 360)" stroke="#0f4c47" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="-140" y1="70" x2="140" y2="70" stroke="#c9b8a4" stroke-width="6"/>
+      <circle cx="-105" cy="40" r="20" fill="#0f4c47" stroke="none"/>
+      <path d="M-82 52 L10 58"/>
+      <path d="M10 58 L48 -10 L92 54"/>
+      <path d="M-50 55 L-20 20 L18 6"/>
+    </g>
+    <text x="235" y="470" text-anchor="middle" fill="#0f4c47" font-size="17" font-weight="800">SOLTAR · MOVER · FIRMAR</text>
+    <text x="235" y="500" text-anchor="middle" fill="#5b5048" font-size="14">Rotina guiada + 5 bônus</text>
+    <text x="235" y="555" text-anchor="middle" fill="#8a7d72" font-size="12" letter-spacing="2">GUIA PRÁTICO</text>
+  </g>
+</svg>

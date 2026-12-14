@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lombar Solta em 7 Dias — rotina de 10 minutos em casa</title>
+<meta name="description" content="Rotina guiada de 7 dias, 10 minutos por dia, pra soltar o quadril e sentir a lombar mais leve. Em casa, sem equipamento. R$ 27.">
+<meta property="og:title" content="Lombar Solta em 7 Dias">
+<meta property="og:description" content="10 minutos por dia, em casa, pra soltar o quadril e sentir a lombar mais leve.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap">
+<!-- UTMify: a Ana cola aqui o pixel e o script de UTMs quando criar -->
+<style>
+:root{
+  --bg:#faf7f2;--fg:#2f3b39;--card:#fff;
+  --primary:#c8102e;--secondary:#eef5f3;
+  --muted:#5f6d6a;--border:#e3e8e5;
+  --cocoa:#0f4c47;--gold:#1b7a3e;--cream:#f6f2ec;
+  --success:#1b7a3e;
+  --cta:linear-gradient(135deg,#e0393f 0%,#b80f2a 100%);
+  --sh-soft:0 6px 24px -8px rgba(15,76,71,.14);
+  --sh-gold:0 12px 40px -10px rgba(27,122,62,.3);
+  --sh-el:0 20px 60px -20px rgba(15,76,71,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.02em;line-height:1.1;color:var(--cocoa)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.white{background:#fff}.cream{background:var(--cream)}.sec{background:var(--secondary)}
+.c{text-align:center}
+.pk{color:var(--primary)}
+h2{font-size:clamp(1.8rem,5vw,3rem);font-weight:900;text-align:center;margin-bottom:12px}
+.sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--cta);color:#fff;font-weight:800;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;border-radius:999px;padding:16px 28px;font-size:1rem;transition:transform .2s;text-align:center;max-width:100%;border:0;cursor:pointer;animation:glow 2.4s infinite}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(200,16,46,.45)}50%{box-shadow:0 0 0 12px rgba(200,16,46,0)}}
+@media (prefers-reduced-motion:reduce){.btn{animation:none}html{scroll-behavior:auto}}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:14px;font-size:.78rem;opacity:.8}
+
+/* topo */
+.bar{background:var(--primary);color:var(--cream);text-align:center;font-weight:800;font-size:.85rem;padding:9px 12px}
+.hero{background:#fff;text-align:center;padding:22px 0 40px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--secondary);border:1px solid var(--border);border-radius:999px;padding:4px 12px;font-size:.75rem;margin-bottom:12px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--primary)}
+.hero h1{font-size:clamp(1.75rem,6vw,3.4rem);font-weight:900;max-width:820px;margin:0 auto 12px}
+.hero .lead{font-size:clamp(.95rem,2.4vw,1.15rem);opacity:.9;max-width:600px;margin:0 auto 16px}
+.hero .mock{width:100%;max-width:300px;margin:0 auto 14px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.18))}
+.price small{display:block;font-size:.8rem;opacity:.65}
+.price b{font-size:clamp(2.2rem,7vw,3.6rem);font-weight:900;color:var(--primary);line-height:1}
+.price{margin-bottom:14px}
+
+/* ocasiões */
+.occ{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:760px){.occ{grid-template-columns:repeat(3,1fr)}}
+.occ button{all:unset;cursor:pointer;display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--border);border-radius:14px;padding:18px;transition:border-color .2s}
+.occ button:hover,.occ button[aria-expanded=true]{border-color:var(--primary)}
+.occ .ico{font-size:1.9rem;line-height:1}
+.occ strong{display:block;font-family:"Playfair Display",serif;font-size:1.2rem;color:var(--cocoa);margin-bottom:4px}
+.occ span.s{font-size:.9rem;color:var(--muted)}
+.occ-panel{display:none;background:#fff;border-radius:14px;border:1px solid var(--border);padding:22px;margin-top:14px;box-shadow:var(--sh-soft)}
+.occ-panel.on{display:block}
+.occ-panel h3{font-size:1.5rem;margin-bottom:10px}
+.occ-panel p{color:var(--muted);margin-bottom:16px}
+
+/* dores */
+.grid3{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.pain{background:var(--cream);border:1px solid var(--border);border-radius:16px;padding:18px;display:flex;gap:14px;align-items:flex-start;box-shadow:var(--sh-soft)}
+.pain span{font-size:1.8rem;line-height:1}
+.pain p{font-weight:600;font-style:italic}
+.after-pain{text-align:center;max-width:640px;margin:28px auto 0;font-size:1.05rem}
+
+/* preço */
+.price-wrap{display:grid;gap:24px;align-items:center}
+@media(min-width:860px){.price-wrap{grid-template-columns:1fr 1fr}}
+.price-wrap .shot{max-width:460px;margin:0 auto}
+.shot{border-radius:14px;border:1px solid var(--border);box-shadow:var(--sh-el);background:#fff;overflow:hidden}
+.shot-cap{font-size:.82rem;color:var(--muted);text-align:center;margin-top:8px}
+.nums{display:grid;gap:12px}
+.num{background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.num b{font-size:1.4rem;color:var(--primary);font-weight:900;white-space:nowrap}
+.note{font-size:.85rem;color:var(--muted);margin-top:14px}
+
+/* livro: faixa arrastando pro lado */
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:6px 20px 18px;margin:0 -20px;scrollbar-width:thin}
+.strip figure{flex:0 0 74%;max-width:300px;scroll-snap-align:center}
+.strip img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border);box-shadow:var(--sh-el);background:#fff}
+.strip figcaption{font-size:.8rem;color:var(--muted);text-align:center;margin-top:8px}
+.swipe{text-align:center;font-size:.85rem;font-weight:700;color:var(--primary);margin-bottom:10px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:4px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--border)}
+.dots i.on{background:var(--primary)}
+.flavors{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:40px}
+@media(min-width:640px){.flavors{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.flavors{grid-template-columns:repeat(4,1fr)}}
+.fl{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1;box-shadow:var(--sh-soft);background:#fff}
+.fl img{width:100%;height:100%;object-fit:cover}
+.fl span{position:absolute;inset:auto 0 0 0;padding:10px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-weight:700;font-size:.9rem}
+
+/* benefícios */
+.feat{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px}
+.feat h3{font-size:1.2rem;display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.feat p{font-size:.9rem;color:var(--muted)}
+
+/* bônus */
+.bon{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.bon{grid-template-columns:repeat(2,1fr)}}
+.bcard{background:#fff;border:2px solid rgba(15,76,71,.25);border-radius:22px;overflow:hidden;box-shadow:var(--sh-soft)}
+.bcard .im{aspect-ratio:4/3;background:var(--cream);overflow:hidden}
+.bcard .im img{width:100%;height:100%;object-fit:cover}
+.bcard .im img.contain{object-fit:contain}
+.bcard .tx{padding:18px}
+.tag{font-size:.72rem;font-weight:900;letter-spacing:.08em;color:var(--primary);margin-bottom:6px}
+.bcard h3{font-size:1.25rem}
+.bcard p{font-size:.88rem;color:var(--muted);margin-top:8px}
+.hl{border-color:var(--primary)}
+
+/* contagem */
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:340px;margin:18px auto 0}
+.cd div{background:var(--primary);color:#fff;border-radius:12px;padding:10px 0}
+.cd b{display:block;font-size:1.7rem;font-family:"Playfair Display",serif;font-variant-numeric:tabular-nums}
+.cd small{font-size:.65rem;opacity:.85}
+
+/* planos */
+.plans{display:grid;gap:18px;grid-template-columns:1fr;max-width:860px;margin:0 auto}
+@media(min-width:760px){.plans{grid-template-columns:1.1fr .9fr;align-items:center}}
+.plan{border-radius:24px;padding:26px 22px}
+.plan ul{list-style:none;margin:16px 0;display:grid;gap:8px;font-size:.95rem}
+.plan li{display:flex;gap:8px}
+.plan .pr{border-top:1px solid rgba(255,255,255,.15);padding-top:14px;margin-bottom:14px;text-align:center}
+.plan .pr small{display:block;font-size:.75rem;opacity:.7}
+.plan .pr b{font-size:3rem;font-weight:900;line-height:1.05}
+.plan .btn{width:100%;padding:18px 12px}
+.prem{position:relative;background:var(--cocoa);color:var(--cream);border:2px solid var(--gold);box-shadow:var(--sh-el)}
+.prem h3,.prem .pr b{color:#fff}
+.prem .pr b{color:#ffd2d8}
+.prem .rib{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;padding:4px 14px;border-radius:999px;font-size:.72rem;font-weight:900;letter-spacing:.08em;white-space:nowrap}
+.anchor{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 12px;font-size:.9rem;font-weight:600;text-align:center;margin-top:6px}
+.basic{background:var(--cream);border:1px solid var(--border)}
+.basic .pr{border-top-color:var(--border)}
+.basic .pr b{font-size:2.4rem;color:var(--cocoa)}
+.basic .btn2{display:block;width:100%;text-align:center;background:var(--cocoa);color:var(--cream);font-weight:700;text-decoration:none;border-radius:999px;padding:14px}
+.off{opacity:.55;text-decoration:line-through}
+.small{font-size:.78rem;opacity:.75;text-align:center;margin-top:8px}
+
+/* depoimentos */
+.dep{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px;box-shadow:var(--sh-soft)}
+.dep .st{color:var(--gold);margin-bottom:8px}
+.dep p{font-style:italic;margin-bottom:12px}
+.dep .who{display:flex;gap:10px;align-items:center;font-weight:600;font-size:.9rem}
+.dep .who i{width:36px;height:36px;border-radius:50%;background:var(--cocoa);color:var(--cream);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900}
+
+/* autora */
+.auth{display:grid;gap:24px;align-items:center}
+@media(min-width:760px){.auth{grid-template-columns:auto 1fr}}
+.auth img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);margin:0 auto;box-shadow:var(--sh-gold)}
+.auth h2{text-align:left;margin:6px 0 12px}
+.auth p{opacity:.9;margin-bottom:10px}
+
+/* calendário */
+.cal{list-style:none;border-left:2px solid rgba(15,76,71,.3);margin-left:16px;display:grid;gap:26px}
+.cal li{position:relative;padding-left:30px}
+.cal li b.n{position:absolute;left:-17px;top:0;width:32px;height:32px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.cal h3{font-size:1.2rem;margin-bottom:4px}
+.cal p{color:var(--muted)}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--border);border-radius:16px;margin-bottom:10px;box-shadow:var(--sh-soft)}
+.faq summary{list-style:none;cursor:pointer;padding:18px;font-weight:700;color:var(--cocoa);display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 18px 18px;color:var(--muted);font-size:.92rem}
+
+footer{background:var(--cream);border-top:1px solid var(--border);text-align:center;font-size:.75rem;opacity:.7;padding:28px 20px}
+
+/* barra fixa */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--border);box-shadow:0 -8px 24px -12px rgba(0,0,0,.2);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky .t{font-size:.8rem;line-height:1.25}
+.sticky .t b{color:var(--primary);font-size:1rem}
+.sticky .btn{padding:12px 16px;font-size:.82rem;animation:none;white-space:nowrap}
+@media(min-width:900px){.sticky{max-width:560px;left:50%;transform:translate(-50%,110%);border-radius:16px 16px 0 0}.sticky.show{transform:translate(-50%,0)}}
+
+/* ciclo */
+.cycle{display:grid;gap:10px;grid-template-columns:1fr;max-width:820px;margin:24px auto 0;counter-reset:c}
+@media(min-width:760px){.cycle{grid-template-columns:repeat(5,1fr)}}
+.cycle div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 12px;text-align:center;box-shadow:var(--sh-soft);position:relative}
+.cycle div b{display:block;font-size:1.6rem;margin-bottom:6px}
+.cycle div span{font-weight:700;font-size:.92rem}
+.cycle-back{text-align:center;font-weight:800;color:var(--primary);margin-top:12px}
+.mech{display:grid;gap:14px;grid-template-columns:1fr;margin-top:30px}
+@media(min-width:760px){.mech{grid-template-columns:repeat(3,1fr)}}
+.mech .feat h3 span{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--cocoa);color:#fff;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-size:.9rem}
+/* dias */
+.days{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){.days{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.days{grid-template-columns:repeat(4,1fr)}}
+.day{background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--sh-soft)}
+.day .n{font-size:.72rem;font-weight:900;letter-spacing:.1em;color:var(--primary)}
+.day h3{font-size:1.15rem;margin:4px 0 6px}
+.day p{font-size:.88rem;color:var(--muted)}
+.day.f{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
+.day.f h3,.day.f p{color:#fff}
+.day.f .n{color:#ffd2d8}
+.single{max-width:520px;margin:0 auto}
+.alert{background:#fff7e6;border:1px solid #f1d9a6;border-radius:14px;padding:16px 18px;font-size:.9rem;max-width:760px;margin:26px auto 0}
+.story p{font-size:1.02rem;margin-bottom:12px}
+.story .sig{font-family:"Playfair Display",serif;font-size:1.4rem;color:var(--cocoa);margin-top:8px}
+.avatar{width:180px;height:180px;border-radius:50%;background:var(--cocoa);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-size:3.4rem;margin:0 auto;border:4px solid var(--gold);box-shadow:var(--sh-gold)}
+</style>
+</head>
+<body>
+
+<div class="bar">⚡ Preço de lançamento: R$ 27 · acesso imediato</div>
+
+<!-- 1. TOPO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="badge"><i></i>10 minutos por dia · em casa · sem equipamento</div>
+    <h1 id="headline">Sua lombar trava de novo mesmo depois de remédio, sessão e consulta? <span class="pk">A trava pode estar no quadril.</span></h1>
+    <p class="lead">Uma rotina guiada de 7 dias, de 10 minutos, pra soltar o quadril, mexer a coluna e sentir a lombar mais leve no dia a dia.</p>
+    <img class="mock" src="img/capa.svg" alt="Lombar Solta em 7 Dias — guia em PDF" width="440" height="600">
+    <div class="price"><small>Pagamento único</small><b>R$ 27</b></div>
+    <a class="btn" href="#planos">Quero minha lombar mais solta</a>
+    <div class="trust"><span>🔒 Compra segura</span><span>✅ Garantia 7 dias</span><span>⚡ Acesso imediato no e-mail</span></div>
+  </div>
+</header>
+
+<!-- 2. PERGUNTA (ponte dos vídeos) -->
+<section class="sec" id="quando">
+  <div class="wrap">
+    <h2>Quando a sua lombar mais trava?</h2>
+    <p class="sub">Toca na sua resposta.</p>
+    <div class="occ" role="tablist">
+      <button aria-expanded="false" data-p="p-acordar"><span class="ico">🛏️</span><span><strong>Quando eu acordo</strong><span class="s">Levanto da cama "em pedaços"</span></span></button>
+      <button aria-expanded="false" data-p="p-sentada"><span class="ico">💺</span><span><strong>Depois de horas sentada</strong><span class="s">Trabalho, carro, sofá</span></span></button>
+      <button aria-expanded="false" data-p="p-pe"><span class="ico">🧺</span><span><strong>No fim do dia</strong><span class="s">Depois de casa, filho, trabalho em pé</span></span></button>
+    </div>
+    <div class="occ-panel" id="p-acordar">
+      <h3>Pra quem acorda travada</h3>
+      <p>A noite inteira na mesma posição deixa o quadril e a lombar "duros" de manhã. O guia tem uma rotina de 2 minutos pra fazer ainda deitada, antes de levantar, e um guia de posições pra dormir.</p>
+      <a class="btn" href="#planos">🛏️ Quero acordar mais leve</a>
+    </div>
+    <div class="occ-panel" id="p-sentada">
+      <h3>Pra quem passa o dia sentada</h3>
+      <p>Sentada, o quadril fica dobrado por horas e a lombar compensa. É exatamente isso que o método trabalha: primeiro soltar o quadril, depois mexer a coluna. E tem uma rotina de 3 minutos pra fazer na própria cadeira.</p>
+      <a class="btn" href="#planos">💺 Quero soltar o quadril</a>
+    </div>
+    <div class="occ-panel" id="p-pe">
+      <h3>Pra quem chega no fim do dia sem aguentar</h3>
+      <p>Casa, trabalho, criança no colo: a lombar segura tudo. A rotina de 10 minutos cabe antes de dormir, no tapete da sala ou na cama.</p>
+      <a class="btn" href="#planos">🧺 Quero terminar o dia mais leve</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. DORES -->
+<section class="white">
+  <div class="wrap">
+    <h2>Se você já disse uma dessas frases, <span class="pk">esse guia é pra você</span></h2>
+    <p class="sub">São as frases que mais aparecem em quem vive com a lombar travando.</p>
+    <div class="grid3">
+      <div class="pain"><span>😣</span><p>"Acordo travada e demoro pra conseguir levantar da cama."</p></div>
+      <div class="pain"><span>💊</span><p>"O remédio alivia uns dias e depois volta tudo."</p></div>
+      <div class="pain"><span>💸</span><p>"Já gastei com consulta, sessão, colchão… e nada resolveu de vez."</p></div>
+      <div class="pain"><span>🧘</span><p>"Alongo a lombar todo dia e ela continua dura."</p></div>
+      <div class="pain"><span>⏰</span><p>"Não tenho tempo nem dinheiro pra academia ou pilates."</p></div>
+      <div class="pain"><span>😰</span><p>"Tenho medo de fazer um movimento errado e travar de vez."</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. O CICLO + MECANISMO -->
+<section class="cream" id="ciclo">
+  <div class="wrap">
+    <h2>O ciclo que <span class="pk">sai caro</span> e não resolve</h2>
+    <p class="sub">Quem tem a lombar travando conhece bem esse caminho:</p>
+    <div class="cycle">
+      <div><b>😣</b><span>A lombar trava</span></div>
+      <div><b>💊</b><span>Remédio pra aguentar</span></div>
+      <div><b>😌</b><span>Alivia uns dias</span></div>
+      <div><b>🔁</b><span>Trava de novo</span></div>
+      <div><b>💸</b><span>Outra consulta, outra sessão</span></div>
+    </div>
+    <p class="cycle-back">…e você paga de novo pra voltar pro mesmo lugar.</p>
+    <p class="after-pain" style="margin-top:26px">O alívio não dura porque quase tudo olha só pra onde dói. Só que, pra muita gente, <b>a lombar reclama porque o quadril passa o dia dobrado na cadeira e fica duro</b>. Aí a lombar compensa, e é ela que trava.</p>
+    <div class="mech">
+      <div class="feat"><h3><span>1</span> Soltar</h3><p>Dias 1 a 3: soltar quadril, glúteo e a parte de trás da perna, que puxam a lombar.</p></div>
+      <div class="feat"><h3><span>2</span> Mover</h3><p>Dias 4 e 5: devolver o movimento pra coluna, devagar e sem força.</p></div>
+      <div class="feat"><h3><span>3</span> Firmar</h3><p>Dias 6 e 7: dar base pra lombar não "segurar tudo" sozinha.</p></div>
+    </div>
+    <div class="c" style="margin-top:26px"><a class="btn" href="#planos">Quero sair desse ciclo</a></div>
+  </div>
+</section>
+
+<!-- 5. POR DENTRO: OS 7 DIAS -->
+<section class="white">
+  <div class="wrap">
+    <h2>Como são os <span class="pk">7 dias</span></h2>
+    <p class="sub">Cada dia tem 5 movimentos com desenho, passo a passo em 3 linhas e o tempo certo. Dá pra fazer no tapete ou na cama.</p>
+    <div class="days">
+      <div class="day"><div class="n">DIA 0</div><h3>Seu teste</h3><p>3 movimentos simples pra você anotar como está hoje.</p></div>
+      <div class="day"><div class="n">DIA 1</div><h3>Soltar o quadril</h3><p>Respiração com as pernas apoiadas, joelho ao peito, balanço da pelve.</p></div>
+      <div class="day"><div class="n">DIA 2</div><h3>Soltar o glúteo</h3><p>Figura 4 deitada, ponte curta, rotação do quadril.</p></div>
+      <div class="day"><div class="n">DIA 3</div><h3>Soltar a parte de trás da perna</h3><p>Alongamento com toalha, panturrilha na parede.</p></div>
+      <div class="day"><div class="n">DIA 4</div><h3>Mover a coluna</h3><p>Gato-vaca, "abrir o livro" de lado, joelhos de um lado pro outro.</p></div>
+      <div class="day"><div class="n">DIA 5</div><h3>Mover tudo junto</h3><p>Uma sequência fluida juntando os dias 1 a 4.</p></div>
+      <div class="day"><div class="n">DIA 6</div><h3>Firmar a base</h3><p>Ponte, braço e perna opostos, sentar e levantar devagar.</p></div>
+      <div class="day f"><div class="n">DIA 7</div><h3>Rotina completa + reteste</h3><p>Os 10 minutos completos. Refaz o teste do dia 0 e compara.</p></div>
+    </div>
+    <div class="c" style="margin-top:26px"><a class="btn" href="#planos">Quero começar o dia 1 hoje</a></div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="cream">
+  <div class="wrap">
+    <h2>O que você leva <span class="pk">no guia</span></h2>
+    <div class="grid3" style="margin-top:24px">
+      <div class="feat"><h3>⏱️ 10 minutos por dia</h3><p>Cabe antes do trabalho ou antes de dormir.</p></div>
+      <div class="feat"><h3>🏠 Em casa, sem equipamento</h3><p>Só um tapete (ou a cama) e uma toalha.</p></div>
+      <div class="feat"><h3>✏️ Desenho em cada movimento</h3><p>Você vê a posição certa, não precisa adivinhar.</p></div>
+      <div class="feat"><h3>🐢 Versão mais leve</h3><p>Cada movimento tem um "facilite se…" pra quem está mais travada.</p></div>
+      <div class="feat"><h3>📈 Teste no dia 0 e no dia 7</h3><p>Pra você ver a sua evolução com os seus olhos.</p></div>
+      <div class="feat"><h3>📱 No celular ou impresso</h3><p>PDF que abre em qualquer aparelho e pode imprimir.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section class="white">
+  <div class="wrap">
+    <h2>5 bônus <span class="pk">inclusos</span></h2>
+    <p class="sub">Tudo isso vem junto, sem pagar nada a mais.</p>
+    <div class="bon">
+      <div class="bcard hl"><div class="tx"><div class="tag">🎁 BÔNUS #01</div><h3>Rotina de 3 minutos na cadeira</h3><p>Pra fazer no trabalho, sem levantar e sem ninguém perceber.</p></div></div>
+      <div class="bcard hl"><div class="tx"><div class="tag">🎁 BÔNUS #02</div><h3>Antes de levantar da cama</h3><p>2 minutos, ainda deitada, pra não levantar "em pedaços".</p></div></div>
+      <div class="bcard"><div class="tx"><div class="tag">🎁 BÔNUS #03</div><h3>Como dormir sem acordar travada</h3><p>Posições e o jeito de usar o travesseiro, com desenhos.</p></div></div>
+      <div class="bcard"><div class="tx"><div class="tag">🎁 BÔNUS #04</div><h3>Diário de 7 dias</h3><p>Uma nota de 0 a 10 por dia, pra ver a sua evolução.</p></div></div>
+      <div class="bcard"><div class="tx"><div class="tag">🎁 BÔNUS #05</div><h3>Sinais de alerta</h3><p>Quando é hora de procurar um médico, sem enrolação.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANO -->
+<section class="cream" id="planos">
+  <div class="wrap">
+    <h2>Comece hoje por <span class="pk">menos que uma caixa de remédio</span></h2>
+    <p class="sub">Não é mensalidade nem pacote de sessões. Você paga uma vez e é seu.</p>
+    <div class="single">
+      <div class="plan prem">
+        <div class="rib">⚡ PREÇO DE LANÇAMENTO</div>
+        <h3 style="font-size:1.6rem;margin-top:6px">Lombar Solta em 7 Dias</h3>
+        <p style="opacity:.8;font-size:.9rem">Guia completo + 5 bônus</p>
+        <ul>
+          <li><span>✓</span> Rotina guiada de 7 dias (10 min por dia)</li>
+          <li><span>✓</span> Teste do dia 0 e do dia 7</li>
+          <li><span>🎁</span> Rotina de 3 minutos na cadeira</li>
+          <li><span>🎁</span> Antes de levantar da cama</li>
+          <li><span>🎁</span> Como dormir sem acordar travada</li>
+          <li><span>🎁</span> Diário de 7 dias</li>
+          <li><span>🎁</span> Sinais de alerta</li>
+          <li><span>✓</span> Acesso vitalício, entrega imediata no e-mail</li>
+        </ul>
+        <div class="pr"><small><span class="off">De R$ 97</span> por apenas</small><b>R$ 27</b></div>
+        <a class="btn checkout" href="#planos">Quero minha lombar mais solta</a>
+        <p class="small">🔒 Pagamento seguro · ✅ Garantia 7 dias</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTÓRIA DA AUTORA -->
+<section class="white">
+  <div class="wrap auth">
+    <div class="avatar" aria-hidden="true">AC</div>
+    <div class="story">
+      <span style="font-size:.75rem;letter-spacing:.12em;font-weight:700;color:var(--primary)">POR QUE EU CRIEI ESSE GUIA</span>
+      <h2>Eu travo a coluna desde criança</h2>
+      <p>Minha lombar trava desde que eu era bem pequena. Cresci achando que era normal acordar dura, ter medo de pegar peso e passar dias contando os passos até a dor ir embora.</p>
+      <p>E tudo pra tratar é caro. Consulta, sessão, remédio, colchão. Eu gastei muito, e o alívio sempre durava pouco. Era sempre o mesmo ciclo: melhora, trava, paga de novo.</p>
+      <p>O que mudou pra mim foi entender que eu precisava soltar o quadril antes de mexer na lombar, e fazer isso todo dia, um pouquinho. Juntei o que funciona pra mim numa rotina de 10 minutos, que eu faço em casa.</p>
+      <p>Fiz esse guia porque sei como é não ter dinheiro pra mais um tratamento. Ele não substitui o seu médico. É uma rotina simples e barata pra você ter o que fazer em casa, todos os dias.</p>
+      <p class="sig">Ana Carolina</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="cream faq">
+  <div class="narrow">
+    <h2 style="margin-bottom:28px">Dúvidas frequentes</h2>
+    <details open><summary>Como recebo o guia?</summary><p>Logo depois da confirmação do pagamento, o acesso chega no seu e-mail e você já pode baixar.</p></details>
+    <details><summary>Preciso de algum equipamento?</summary><p>Não. Um tapete (ou a própria cama) e uma toalha.</p></details>
+    <details><summary>Nunca fiz exercício. Consigo fazer?</summary><p>Sim. São movimentos simples e cada um tem uma versão mais leve. Comece pela versão leve e vá no seu ritmo.</p></details>
+    <details><summary>Tenho hérnia ou outro problema na coluna. Posso fazer?</summary><p>Se você tem diagnóstico, cirurgia recente, gravidez ou dor muito forte, mostre o guia pro seu médico ou fisioterapeuta antes de começar. O guia não substitui avaliação profissional.</p></details>
+    <details><summary>Em quanto tempo vou sentir diferença?</summary><p>Cada corpo responde no seu tempo. Por isso o guia tem o teste do dia 0 e do dia 7: você compara e vê a sua evolução.</p></details>
+    <details><summary>E se eu sentir dor durante o exercício?</summary><p>Desconforto leve de alongamento é normal. Dor forte, formigamento ou dor que piora: pare e procure um profissional. Isso está explicado no guia e no bônus Sinais de alerta.</p></details>
+    <details><summary>Posso acessar pelo celular?</summary><p>Sim. O PDF abre no celular, tablet ou computador, e pode ser impresso.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional. Não gostou? Devolvemos 100% do seu dinheiro.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="white c">
+  <div class="narrow">
+    <h2>Saia do ciclo <span class="pk">dor, remédio, dor</span></h2>
+    <p style="font-size:1.05rem;opacity:.9;margin:0 auto 24px;max-width:600px">10 minutos por dia, em casa, por R$ 27. Se não gostar, você tem 7 dias pra pedir o dinheiro de volta.</p>
+    <a class="btn" href="#planos">Quero minha lombar mais solta</a>
+    <div class="trust"><span>🔒 Compra segura</span><span>✅ Garantia 7 dias</span><span>⚡ Acesso imediato</span></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Lombar Solta em 7 Dias. Todos os direitos reservados.</p>
+  <p style="margin-top:6px">Este material é educativo e não substitui consulta, diagnóstico ou tratamento com médico ou fisioterapeuta. Os resultados variam de pessoa para pessoa.</p>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="t">Lombar Solta em 7 Dias + 5 bônus<br><b>R$ 27</b></div>
+  <a class="btn" href="#planos">Quero o guia</a>
+</div>
+
+<script>
+// Link do checkout da Cakto (preencher quando o produto for criado)
+var CHECKOUT = "";
+if (CHECKOUT) document.querySelectorAll('a.checkout').forEach(function(a){ a.href = CHECKOUT; });
+
+// Título do topo por anúncio: ?h=ciclo | quadril | caro | acordar
+(function(){
+  var H = {
+    ciclo: 'Remédio, alívio, trava de novo? <span class="pk">Saia desse ciclo com 10 minutos por dia.</span>',
+    quadril: 'Você alonga a lombar e ela continua travada? <span class="pk">A trava pode estar no quadril.</span>',
+    caro: 'Uma rotina pra lombar <span class="pk">por menos que uma caixa de remédio</span>',
+    acordar: 'Acorda travada todo dia? <span class="pk">Comece com 2 minutos antes de levantar da cama.</span>'
+  };
+  var h = new URLSearchParams(location.search).get('h');
+  if (h && H[h]) document.getElementById('headline').innerHTML = H[h];
+})();
+
+// Perguntas (abre o texto ao tocar)
+document.querySelectorAll('.occ button').forEach(function(b){
+  b.addEventListener('click', function(){
+    var open = b.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('.occ button').forEach(function(x){ x.setAttribute('aria-expanded','false'); });
+    document.querySelectorAll('.occ-panel').forEach(function(p){ p.classList.remove('on'); });
+    if (!open){ b.setAttribute('aria-expanded','true'); var p = document.getElementById(b.dataset.p); p.classList.add('on'); p.scrollIntoView({behavior:'smooth',block:'nearest'}); }
+  });
+});
+
+// Barra fixa: aparece depois do topo e some na seção do plano
+(function(){
+  var st = document.getElementById('sticky'), hero = document.querySelector('.hero'), planos = document.getElementById('planos');
+  function upd(){
+    var past = hero.getBoundingClientRect().bottom < 0;
+    var r = planos.getBoundingClientRect();
+    st.classList.toggle('show', past && !(r.top < innerHeight && r.bottom > 0));
+  }
+  addEventListener('scroll', upd, {passive:true}); upd();
+})();
+</script>
+</body>
+</html>
