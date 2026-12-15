@@ -226,6 +226,34 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
 .tkc p{font-size:.95rem;line-height:1.35}
 .tkc small{display:flex;justify-content:space-between;color:#8a8a8a;font-size:.72rem;margin-top:6px}
 .tkn{font-size:.8rem;color:var(--muted);text-align:center;margin-top:14px}
+
+/* Comparação dos planos: duas colunas em todos os tamanhos */
+.plans{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:18px}
+.plan{min-width:0;display:flex;flex-direction:column}
+.plan h3{font-size:1.6rem!important;margin-top:6px!important;min-height:3.52rem}
+.plan ul{flex:1;grid-template-rows:repeat(8,minmax(48px,auto))}
+.plan .pr b{font-size:3rem}
+.plan .btn,.plan .btn2{display:flex;align-items:center;justify-content:center;min-height:60px;padding:14px 10px;font-size:.9rem}
+.plan .small{min-height:36px}
+.plan li span{flex-shrink:0}
+.plan .off{text-decoration:line-through}
+.bcard .im{padding:16px}
+.hero .mock{max-width:260px}
+@media(max-width:600px){
+#planos .wrap{padding:0 12px}
+.plans{gap:10px}
+.plan{padding:22px 10px 14px;border-radius:16px}
+.plan h3{font-size:1.12rem!important;min-height:2.5rem}
+.plan>p:not(.small){font-size:.75rem!important;min-height:2.25rem}
+.plan ul{font-size:.74rem;gap:8px;line-height:1.4;grid-template-rows:repeat(8,minmax(62px,auto))}
+.plan li{gap:5px}
+.plan .pr b{font-size:2.1rem}
+.plan .pr small{font-size:.66rem;min-height:2em}
+.plan .btn,.plan .btn2{font-size:.7rem;min-height:52px;padding:10px 6px;letter-spacing:0}
+.plan .small{font-size:.63rem}
+.prem .rib{font-size:.56rem;padding:5px 8px;letter-spacing:.02em}
+}
+.hero .mock{max-width:620px;width:100%;height:auto;filter:none;margin:22px auto 18px}.auth .author-photo{width:280px;height:350px;border-radius:24px;object-fit:cover;border:0}.routine-photo{max-width:820px;margin:26px auto 32px}.routine-photo img{width:100%;height:auto;border-radius:22px}.routine-photo figcaption{text-align:center;color:var(--muted);font-size:.85rem;margin-top:10px}@media(max-width:600px){.hero .mock{max-width:100%}.auth .author-photo{width:240px;height:300px}}
 </style>
 </head>
 <body>
@@ -238,7 +266,7 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
     <div class="badge"><i></i>10 minutos por dia · em casa · sem equipamento</div>
     <h1 id="headline">Sua lombar trava de novo mesmo depois de remédio, sessão e consulta? <span class="pk">A trava pode estar no quadril.</span></h1>
     <p class="lead">Uma rotina guiada de 7 dias, de 10 minutos, pra soltar o quadril, mexer a coluna e sentir a lombar mais leve no dia a dia.</p>
-    <img class="mock" src="img/capa.svg" alt="Lombar Solta em 7 Dias — guia em PDF" width="440" height="600">
+    <img class="mock" src="https://i.ibb.co/9H93NySk/header-kit-completo.png" alt="Kit Lombar Solta em 7 Dias com os cinco bônus do Premium" width="1000" height="750">
     <div class="price"><small>Pagamento único · a partir de</small><b>R$ 17</b></div>
     <a class="btn" href="#planos">Quero minha lombar mais solta</a>
     <div class="trust"><span>🔒 Compra segura</span><span>✅ Garantia 7 dias</span><span>⚡ Acesso imediato no e-mail</span></div>
@@ -336,6 +364,7 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
     <h2>Como são os <span class="pk">7 dias</span></h2>
     <p class="sub" style="margin-bottom:10px"><b>Não precisa "estalar" nem fazer posição difícil.</b> Tudo começa deitada, na cama ou no tapete, com uma versão mais leve pra quem está travada.</p>
     <p class="sub">Cada dia tem 5 movimentos com desenho, passo a passo em 3 linhas e o tempo certo. Dá pra fazer no tapete ou na cama.</p>
+    <figure class="routine-photo"><img src="https://i.ibb.co/JwkFBHgL/rotina-em-casa.jpg" alt="Ana Carolina preparando sua rotina em casa com o celular e um tapete" width="1000" height="563" loading="lazy"><figcaption>Seu guia no celular, no seu tempo e no conforto de casa.</figcaption></figure>
     <div class="days">
       <div class="day"><div class="n">DIA 0</div><h3>Seu teste</h3><p>3 movimentos simples pra você anotar como está hoje.</p></div>
       <div class="day"><div class="n">DIA 1</div><h3>Soltar o quadril</h3><p>Respiração com as pernas apoiadas, joelho ao peito, balanço da pelve.</p></div>
@@ -371,11 +400,11 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
     <h2>5 bônus do <span class="pk">Premium</span></h2>
     <p class="sub">Tudo isso vem junto quando você escolhe o Premium.</p>
     <div class="bon">
-      <div class="bcard hl"><div class="im"><img class="contain" src="img/capa-b2.svg" alt="Bônus Antes de levantar da cama" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #01</div><h3>Antes de levantar da cama</h3><p>2 minutos, ainda deitada, pra não levantar "em pedaços" de manhã.</p></div></div>
-      <div class="bcard hl"><div class="im"><img class="contain" src="img/capa-b1.svg" alt="Bônus Rotina de 3 minutos na cadeira" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #02</div><h3>Rotina de 3 minutos na cadeira</h3><p>Pra fazer no trabalho, sem levantar e sem ninguém perceber.</p></div></div>
-      <div class="bcard"><div class="im"><img class="contain" src="img/capa-b3.svg" alt="Bônus Como dormir sem acordar travada" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #03</div><h3>Como dormir sem acordar travada</h3><p>Posições e o jeito certo de usar o travesseiro, com desenhos.</p></div></div>
-      <div class="bcard"><div class="im"><img class="contain" src="img/capa-b4.svg" alt="Bônus Diário de 7 dias" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #04</div><h3>Diário de 7 dias</h3><p>Uma nota de 0 a 10 por dia, pra você ver a sua evolução.</p></div></div>
-      <div class="bcard"><div class="im"><img class="contain" src="img/capa-b5.svg" alt="Bônus Sinais de alerta" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #05</div><h3>Sinais de alerta</h3><p>Quando é hora de procurar um médico, sem enrolação.</p></div></div>
+      <div class="bcard hl"><div class="im"><img class="contain" src="https://i.ibb.co/JjwNGFst/capa-b2.png" alt="Bônus Antes de levantar da cama" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #01</div><h3>Antes de levantar da cama</h3><p>2 minutos, ainda deitada, pra não levantar "em pedaços" de manhã.</p></div></div>
+      <div class="bcard hl"><div class="im"><img class="contain" src="https://i.ibb.co/7tdrnYLk/capa-b1.png" alt="Bônus Rotina de 3 minutos na cadeira" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #02</div><h3>Rotina de 3 minutos na cadeira</h3><p>Pra fazer no trabalho, sem levantar e sem ninguém perceber.</p></div></div>
+      <div class="bcard"><div class="im"><img class="contain" src="https://i.ibb.co/mVD7r7N3/capa-b3.png" alt="Bônus Como dormir sem acordar travada" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #03</div><h3>Como dormir sem acordar travada</h3><p>Posições e o jeito certo de usar o travesseiro, com desenhos.</p></div></div>
+      <div class="bcard"><div class="im"><img class="contain" src="https://i.ibb.co/h1Kc4yLB/capa-b4.png" alt="Bônus Diário de 7 dias" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #04</div><h3>Diário de 7 dias</h3><p>Uma nota de 0 a 10 por dia, pra você ver a sua evolução.</p></div></div>
+      <div class="bcard"><div class="im"><img class="contain" src="https://i.ibb.co/8DQ0wkp1/capa-b5.png" alt="Bônus Sinais de alerta" loading="lazy"></div><div class="tx"><div class="tag">🎁 BÔNUS #05</div><h3>Sinais de alerta</h3><p>Quando é hora de procurar um médico, sem enrolação.</p></div></div>
     </div>
   </div>
 </section>
@@ -386,6 +415,23 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
     <h2>Escolha seu plano</h2>
     <p class="sub">Menos que uma caixa de remédio. Não é mensalidade nem pacote de sessões: você paga uma vez e é seu.</p>
     <div class="plans">
+      <div class="plan basic">
+        <h3 style="font-size:1.3rem">Básico</h3>
+        <p style="color:var(--muted);font-size:.9rem">Só a rotina de 7 dias</p>
+        <ul>
+          <li><span style="color:var(--success)">✓</span> Lombar Solta em 7 Dias (10 min por dia)</li>
+          <li><span style="color:var(--success)">✓</span> Teste do dia 0 e do dia 7</li>
+          <li class="off"><span>✗</span> Antes de levantar da cama</li>
+          <li class="off"><span>✗</span> Rotina de 3 minutos na cadeira</li>
+          <li class="off"><span>✗</span> Como dormir sem acordar travada</li>
+          <li class="off"><span>✗</span> Diário de 7 dias</li>
+          <li class="off"><span>✗</span> Sinais de alerta</li>
+          <li><span style="color:var(--success)">✓</span> Acesso vitalício, entrega imediata no e-mail</li>
+        </ul>
+        <div class="pr"><small>Pagamento único</small><b>R$ 17</b></div>
+        <a class="btn2 checkout-basic" href="#planos">Comprar o Básico</a>
+        <p class="small">🔒 Pagamento seguro · ✅ Garantia 7 dias</p>
+      </div>
       <div class="plan prem">
         <div class="rib">⭐ MAIS ESCOLHIDO</div>
         <h3 style="font-size:1.6rem;margin-top:6px">Premium Completo</h3>
@@ -402,21 +448,7 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
         </ul>
         <div class="pr"><small><span class="off">De R$ 97</span> por apenas</small><b>R$ 27</b></div>
         <a class="btn checkout-prem" href="#planos">Quero o Premium</a>
-        <div class="anchor">Só R$ 10 a mais que o Básico e você leva a rotina antes de levantar, a da cadeira e os outros 3 bônus.</div>
-        <p class="small">🔒 Pagamento seguro · ✅ Garantia 7 dias</p>
-      </div>
-      <div class="plan basic">
-        <h3 style="font-size:1.3rem">Básico</h3>
-        <p style="color:var(--muted);font-size:.9rem">Só a rotina de 7 dias</p>
-        <ul>
-          <li><span style="color:var(--success)">✓</span> Lombar Solta em 7 Dias</li>
-          <li><span style="color:var(--success)">✓</span> Acesso vitalício, entrega imediata</li>
-          <li class="off"><span>✗</span> Antes de levantar da cama</li>
-          <li class="off"><span>✗</span> Rotina de 3 minutos na cadeira</li>
-          <li class="off"><span>✗</span> Como dormir, diário e sinais de alerta</li>
-        </ul>
-        <div class="pr"><small>Pagamento único</small><b>R$ 17</b></div>
-        <a class="btn2 checkout-basic" href="#planos">Comprar o Básico</a>
+        
         <p class="small">🔒 Pagamento seguro · ✅ Garantia 7 dias</p>
       </div>
     </div>
@@ -426,7 +458,7 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
 <!-- HISTÓRIA DA AUTORA -->
 <section class="white">
   <div class="wrap auth">
-    <div class="avatar" aria-hidden="true">AC</div>
+    <img class="author-photo" src="https://i.ibb.co/LDd3qrKD/ana-carolina-autora.jpg" alt="Ana Carolina, autora do guia" width="560" height="700" loading="lazy">
     <div class="story">
       <span style="font-size:.75rem;letter-spacing:.12em;font-weight:700;color:var(--primary)">POR QUE EU CRIEI ESSE GUIA</span>
       <h2>Eu travo a coluna desde criança</h2>
@@ -477,8 +509,8 @@ footer{background:var(--cream);border-top:1px solid var(--border);text-align:cen
 </div>
 
 <script>
-// Link do checkout da Cakto (preencher quando o produto for criado)
-var CHECKOUT_PREMIUM = "", CHECKOUT_BASICO = "";
+// Links do checkout da Cakto
+var CHECKOUT_PREMIUM = "https://pay.cakto.com.br/yp59jef", CHECKOUT_BASICO = "https://pay.cakto.com.br/e42turb";
 if (CHECKOUT_PREMIUM) document.querySelectorAll('a.checkout-prem').forEach(function(a){ a.href = CHECKOUT_PREMIUM; });
 if (CHECKOUT_BASICO) document.querySelectorAll('a.checkout-basic').forEach(function(a){ a.href = CHECKOUT_BASICO; });
 
