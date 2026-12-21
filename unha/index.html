@@ -31,7 +31,7 @@ img{display:block;max-width:100%;height:auto}
 .hero{padding:28px 0 44px;text-align:center}
 .hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;text-align:left}
 .hgrid .badges{justify-content:flex-start}
-.hgrid .h1{font-size:clamp(28px,4vw,44px)}
+.hgrid .h1{font-size:clamp(28px,4vw,44px);margin-bottom:22px}
 .anam{display:none}
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:0 auto}
 .gal img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
@@ -101,7 +101,7 @@ img{display:block;max-width:100%;height:auto}
 .faq p{margin-top:10px;color:var(--dim);font-size:15px}
 .quote{font-style:italic;background:#fff;border-left:4px solid var(--rose);padding:14px 18px;border-radius:8px;color:var(--dim);font-size:15px}
 footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
-@media(max-width:700px){.hgrid{grid-template-columns:1fr;gap:14px;text-align:center}.hero{padding-top:14px}.hgrid .brand{display:none}.hgrid .badges{justify-content:center}.heroimg.ana{display:none}.anam{display:block;width:100%;max-width:420px;height:210px;object-fit:contain;border-radius:18px;margin:0 auto}.h1{font-size:28px}.hsub{font-size:15px;line-height:1.5;margin-bottom:14px}.stk span{display:none}.stk .cta{width:100%}.gal{gap:6px}.split,.plans{grid-template-columns:1fr}.plans .plan.top{order:-1}.gar{flex-direction:column;text-align:center}.sec{padding:44px 0}.hero{padding-top:24px}}
+@media(max-width:700px){.hgrid{grid-template-columns:1fr;gap:14px;text-align:center}.hero{padding-top:14px}.hgrid .brand{display:none}.hgrid .badges{justify-content:center}.heroimg.ana{display:none}.anam{display:block;width:100%;max-width:420px;height:300px;object-fit:contain;border-radius:18px;margin:0 auto}.h1{font-size:28px}.hsub{font-size:15px;line-height:1.5;margin-bottom:14px}.stk span{display:none}.stk .cta{width:100%}.gal{gap:6px}.split,.plans{grid-template-columns:1fr}.plans .plan.top{order:-1}.gar{flex-direction:column;text-align:center}.sec{padding:44px 0}.hero{padding-top:24px}}
 </style>
 </head>
 <body>
@@ -112,12 +112,8 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
  <div class="wrap hgrid">
   <img class="anam" src="img/capa.webp" alt="Curso Unha de Salão em Casa" width="1024" height="1024">
   <div class="htxt">
-   <div class="brand">Unha de Salão em Casa</div>
-   <h1 class="h1" id="h1">Pare de pagar <em>R$150</em> na unha. Faça a sua em casa.</h1>
-   <p class="hsub" id="hsub">Unha de gel com acabamento de salão, do zero, em 7 aulas curtas.</p>
+   <h1 class="h1" id="h1">Faça sua <em>unha de gel em casa</em> e pare de pagar R$150 a cada manutenção</h1>
    <a class="cta" href="#planos">Quero fazer minha unha</a>
-   <span class="ctasub">Acesso imediato · A partir de R$17,90 · Pix ou cartão</span>
-   <div class="badges"><span>7 videoaulas curtas</span><span>Apostila passo a passo</span><span>Garantia de 7 dias</span></div>
   </div>
   <img class="heroimg ana" src="img/capa.webp" alt="Curso Unha de Salão em Casa" width="1024" height="1024">
  </div>
@@ -327,7 +323,7 @@ var H={
  molde:["Alongamento em gel <em>em casa.</em>","Encaixa no molde F1, seca e tira. Do zero."]
 };
 var h=new URLSearchParams(location.search).get("h");
-if(H[h]){document.getElementById("h1").innerHTML=H[h][0];document.getElementById("hsub").textContent=H[h][1];}
+if(H[h]){document.getElementById("h1").innerHTML=H[h][0];}
 
 // Calculadora
 function fmt(v){return "R$ "+Math.round(v).toLocaleString("pt-BR")}
