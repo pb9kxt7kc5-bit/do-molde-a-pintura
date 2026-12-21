@@ -33,6 +33,10 @@ img{display:block;max-width:100%;height:auto}
 .hgrid .badges{justify-content:flex-start}
 .hgrid .h1{font-size:clamp(28px,4vw,44px);margin-bottom:22px}
 .anam{display:none}
+.dentro{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px}
+.dentro figure{flex:0 0 220px;scroll-snap-align:start;margin:0}
+.dentro img{width:100%;border-radius:10px;border:1px solid var(--bd);box-shadow:0 8px 22px rgba(0,0,0,.12);background:#fff}
+.dentro figcaption{font-size:13px;color:var(--dim);text-align:center;margin-top:8px}
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:0 auto}
 .gal img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
 .stk{transform:translateY(110%);transition:transform .25s;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,248,245,.96);backdrop-filter:blur(6px);border-top:1px solid var(--bd);padding:10px 14px;display:flex;align-items:center;justify-content:center;gap:14px}
@@ -225,6 +229,16 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
 
 <section class="sec">
  <div class="wrap">
+  <div class="lbl">Por dentro</div>
+  <h2 class="ttl">Veja <span>o que você recebe</span></h2>
+  <p class="sub">Páginas reais da apostila e dos bônus. Arraste para o lado.</p>
+  <div class="dentro"><figure><img src="img/dentro1.webp" alt="Aula 1: seu kit com até R$150" loading="lazy" width="579" height="819"><figcaption>Aula 1: seu kit com até R$150</figcaption></figure><figure><img src="img/dentro2.webp" alt="Aula 4: molde F1 passo a passo" loading="lazy" width="579" height="819"><figcaption>Aula 4: molde F1 passo a passo</figcaption></figure><figure><img src="img/dentro3.webp" alt="Erros, dicas e vídeos de cada aula" loading="lazy" width="579" height="819"><figcaption>Erros, dicas e vídeos de cada aula</figcaption></figure><figure><img src="img/dentro4.webp" alt="Bônus: 30 decorações fáceis" loading="lazy" width="579" height="819"><figcaption>Bônus: 30 decorações fáceis</figcaption></figure><figure><img src="img/dentro5.webp" alt="Bônus: Deu errado, e agora?" loading="lazy" width="579" height="819"><figcaption>Bônus: Deu errado, e agora?</figcaption></figure><figure><img src="img/dentro6.webp" alt="Bônus: calculadora da economia" loading="lazy" width="579" height="819"><figcaption>Bônus: calculadora da economia</figcaption></figure><figure><img src="img/dentro7.webp" alt="Bônus: lista de compras do kit" loading="lazy" width="579" height="819"><figcaption>Bônus: lista de compras do kit</figcaption></figure></div>
+  <p style="text-align:center;margin-top:24px"><a class="cta" href="#planos">Quero receber tudo</a></p>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
   <div class="lbl">O que as mulheres dizem</div>
   <h2 class="ttl">Você <span>não</span> está sozinha nisso</h2>
   <p class="sub">Comentários reais em vídeos de unha feita em casa:</p>
@@ -254,7 +268,7 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
      <li class="no">30 Decorações Fáceis</li>
      <li class="no">Deu Errado, e Agora?</li>
     </ul>
-    <div class="price"><small>R$</small>17,90</div>
+    <div class="price"><small>R$</small>10,00</div>
     <a class="cta sec2" id="ck-basico" href="#">Quero o Básico</a>
    </div>
    <div class="plan top">
@@ -268,7 +282,7 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
      <li>Deu Errado, e Agora?</li>
     </ul>
     <div class="de">de R$97,00</div>
-    <div class="price"><small>R$</small>27,90</div>
+    <div class="price"><small>R$</small>16,00</div>
     <a class="cta" id="ck-premium" href="#">Quero o Completo</a>
    </div>
   </div>
@@ -303,7 +317,7 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
  </div>
 </section>
 
-<div class="stk"><span>Unha de Salão em Casa · a partir de R$17,90</span><a class="cta" href="#planos">Quero fazer minha unha</a></div>
+<div class="stk"><span>Unha de Salão em Casa · a partir de R$10</span><a class="cta" href="#planos">Quero fazer minha unha</a></div>
 
 <footer><div class="wrap">Unha de Salão em Casa © 2026 · Este produto não garante resultados idênticos para todas as pessoas: o resultado depende de prática e dos materiais usados.</div></footer>
 
