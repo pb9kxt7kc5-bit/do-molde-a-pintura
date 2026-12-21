@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- UTMIFY: colar aqui no <head> o script de UTMs e o do pixel (a Ana faz manualmente) -->
+<title>Unha de Salão em Casa — faça sua unha de gel em casa e pare de pagar manutenção</title>
+<meta name="description" content="Curso em vídeo + apostila: aprenda a fazer sua própria unha de gel em casa, com acabamento de salão, durando semanas. Pare de gastar R$150 a cada manutenção.">
+<meta property="og:image" content="img/capa.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#C2185B;--rose-d:#8E1243;--rose-l:#F48FB1;--blush:#FCE4EC;--cream:#FFF8F5;--green:#3E6B48;--cta:#E91E63;--tx:#2B1A22;--dim:#6E5A63;--bd:#F3C6D6;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--tx);font-family:'DM Sans',sans-serif;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+.sec{padding:56px 0}
+.alt{background:var(--blush)}
+.dark{background:var(--rose-d);color:#fff}
+.lbl{font:700 12px 'Poppins',sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--rose);text-align:center;margin-bottom:10px}
+.dark .lbl{color:var(--rose-l)}
+.ttl{font:800 clamp(26px,5vw,40px)/1.15 'Poppins',sans-serif;text-align:center;margin-bottom:16px}
+.ttl span{color:var(--rose)}
+.dark .ttl span{color:var(--rose-l)}
+.sub{text-align:center;color:var(--dim);font-size:17px;max-width:640px;margin:0 auto 36px}
+.dark .sub{color:#f8d7e3}
+.bar{background:var(--rose-d);color:#fff;text-align:center;padding:10px 14px;font:700 13px 'Poppins',sans-serif;letter-spacing:.5px;position:sticky;top:0;z-index:50}
+.bar b{background:rgba(255,255,255,.18);padding:1px 10px;border-radius:4px;margin-left:6px;font-variant-numeric:tabular-nums}
+.hero{padding:36px 0 48px;text-align:center}
+.brand{font:800 12px 'Poppins',sans-serif;letter-spacing:4px;color:var(--rose);text-transform:uppercase;margin-bottom:14px}
+.h1{font:800 clamp(30px,6vw,52px)/1.08 'Poppins',sans-serif;margin-bottom:14px}
+.h1 em{font-style:normal;color:var(--rose)}
+.hsub{font-size:18px;color:var(--dim);max-width:620px;margin:0 auto 26px}
+.heroimg{max-width:460px;margin:0 auto 26px;border-radius:18px;box-shadow:0 18px 50px rgba(194,24,91,.18)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.cta{display:inline-block;background:linear-gradient(135deg,var(--rose-d),var(--cta));color:#fff;font:800 17px 'Poppins',sans-serif;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:18px 38px;border-radius:999px;box-shadow:0 8px 26px rgba(233,30,99,.35);animation:pulse 2.4s ease-in-out infinite}
+.ctasub{display:block;margin-top:10px;font-size:13px;color:var(--dim)}
+.badges{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--dim)}
+.badges span:before{content:'✓ ';color:var(--green);font-weight:700}
+.calc{background:#fff;border:2px solid var(--bd);border-radius:20px;padding:28px;max-width:620px;margin:0 auto;box-shadow:0 10px 30px rgba(194,24,91,.08)}
+.calc label{display:block;font-weight:700;margin:12px 0 6px}
+.calc input,.calc select{width:100%;padding:13px 14px;border:2px solid var(--bd);border-radius:12px;font:500 17px 'DM Sans',sans-serif;background:var(--cream)}
+.res{margin-top:20px;background:var(--rose-d);color:#fff;border-radius:14px;padding:20px;text-align:center}
+.res .big{font:800 clamp(34px,7vw,48px)/1.1 'Poppins',sans-serif}
+.res small{display:block;opacity:.9;margin-top:6px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:24px}
+.dark .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
+.card .n{font:800 34px 'Poppins',sans-serif;color:var(--rose);line-height:1}
+.dark .card .n{color:var(--rose-l)}
+.card h3{font:700 19px 'Poppins',sans-serif;margin:8px 0 6px}
+.card p{font-size:15px;color:var(--dim)}
+.dark .card p{color:#f8d7e3}
+.aulas{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.aula{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--bd);border-radius:14px;padding:18px 20px}
+.aula b{min-width:44px;height:44px;border-radius:12px;background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;font:800 16px 'Poppins',sans-serif}
+.aula h3{font:700 17px 'Poppins',sans-serif;margin-bottom:2px}
+.aula p{font-size:14.5px;color:var(--dim)}
+.wide{border-radius:18px;box-shadow:0 12px 36px rgba(0,0,0,.1);margin:0 auto}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.split p{font-size:17px;color:var(--dim);margin-bottom:12px}
+.bonus{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--bd);border-radius:14px;padding:20px}
+.bonus .tag{font:800 11px 'Poppins',sans-serif;letter-spacing:1px;background:#F6C343;color:#4a3500;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.bonus h3{font:700 18px 'Poppins',sans-serif;margin:6px 0 4px}
+.bonus p{font-size:14.5px;color:var(--dim)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:780px;margin:0 auto;align-items:stretch}
+.plan{background:#fff;border:2px solid var(--bd);border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;text-align:center}
+.plan.top{border-color:var(--rose);box-shadow:0 14px 40px rgba(194,24,91,.18);position:relative}
+.plan.top:before{content:'MAIS ESCOLHIDO';position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--rose);color:#fff;font:800 11px 'Poppins',sans-serif;letter-spacing:1.5px;padding:5px 14px;border-radius:999px}
+.plan h3{font:800 20px 'Poppins',sans-serif;margin-bottom:12px}
+.plan ul{list-style:none;text-align:left;margin:0 0 18px;flex:1}
+.plan li{padding:6px 0;border-bottom:1px dashed var(--bd);font-size:15px}
+.plan li:before{content:'✓ ';color:var(--green);font-weight:800}
+.plan li.no{color:#b9a8b0}
+.plan li.no:before{content:'✕ ';color:#c9a0b0}
+.de{color:var(--dim);text-decoration:line-through;font-size:15px}
+.price{font:800 44px/1.1 'Poppins',sans-serif;color:var(--rose-d);margin:2px 0 14px}
+.price small{font-size:18px}
+.plan .cta{font-size:15px;padding:16px 18px;animation:none;width:100%}
+.plan .cta.sec2{background:#fff;color:var(--rose-d);border:2px solid var(--rose);box-shadow:none}
+.gar{display:flex;gap:22px;align-items:center;max-width:700px;margin:0 auto;background:#fff;border:2px dashed var(--green);border-radius:18px;padding:24px}
+.gar .seal{min-width:96px;height:96px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 28px/1 'Poppins',sans-serif}
+.gar .seal small{font-size:11px;letter-spacing:1px;margin-top:4px}
+.faq{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.faq details{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:16px 20px}
+.faq summary{font:700 16px 'Poppins',sans-serif;cursor:pointer;list-style:none}
+.faq summary:after{content:'+';float:right;color:var(--rose);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:'–'}
+.faq p{margin-top:10px;color:var(--dim);font-size:15px}
+.quote{font-style:italic;background:#fff;border-left:4px solid var(--rose);padding:14px 18px;border-radius:8px;color:var(--dim);font-size:15px}
+footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
+@media(max-width:700px){.split,.plans{grid-template-columns:1fr}.plans .plan.top{order:-1}.gar{flex-direction:column;text-align:center}.sec{padding:44px 0}.hero{padding-top:24px}}
+</style>
+</head>
+<body>
+
+<div class="bar">🎄 Oferta de fim de ano termina em <b id="timer">15:00</b></div>
+
+<section class="hero">
+ <div class="wrap">
+  <div class="brand">Unha de Salão em Casa</div>
+  <h1 class="h1" id="h1">Faça sua <em>unha de gel em casa</em> e pare de pagar R$150 a cada manutenção</h1>
+  <p class="hsub" id="hsub">Curso em vídeo + apostila, do zero: esmaltação em gel, banho de gel e alongamento no molde F1, com acabamento de salão e durando semanas. Mesmo que você ache que "não tem jeito".</p>
+  <img class="heroimg" src="img/capa.webp" alt="Curso Unha de Salão em Casa: apostila e videoaulas" width="1024" height="1024">
+  <a class="cta" href="#planos">Quero fazer minha unha</a>
+  <span class="ctasub">Acesso imediato pelo celular · Pagamento único</span>
+  <div class="badges"><span>7 videoaulas curtas</span><span>Apostila passo a passo</span><span>Garantia de 7 dias</span></div>
+ </div>
+</section>
+
+<section class="sec alt" id="conta">
+ <div class="wrap">
+  <div class="lbl">Faça a conta</div>
+  <h2 class="ttl">Quanto o salão já <span>levou de você</span> este ano?</h2>
+  <p class="sub">Coloque quanto você paga e de quanto em quanto tempo faz. O resultado assusta.</p>
+  <div class="calc">
+   <label for="valor">Quanto você paga por manutenção (R$)</label>
+   <input id="valor" type="number" inputmode="numeric" value="150" min="0">
+   <label for="freq">De quanto em quanto tempo você faz</label>
+   <select id="freq">
+    <option value="52">Toda semana</option>
+    <option value="26">A cada 15 dias</option>
+    <option value="18" selected>A cada 20 dias</option>
+    <option value="15">A cada 25 dias</option>
+    <option value="12">Uma vez por mês</option>
+   </select>
+   <div class="res">
+    <div>Por ano, você gasta</div>
+    <div class="big" id="ano">R$ 2.700</div>
+    <small id="anos5">Em 5 anos: R$ 13.500</small>
+   </div>
+   <p style="text-align:center;margin-top:16px;color:var(--dim);font-size:15px">Um kit para fazer em casa custa entre R$80 e R$250, <b>uma vez só</b>, e rende várias aplicações.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="lbl">O verdadeiro motivo</div>
+  <h2 class="ttl">Por que a unha de gel feita em casa <span>descola em 3 dias</span></h2>
+  <p class="sub">Não é falta de talento. São 3 erros que quase todo mundo comete, e que ninguém conta nos vídeos de 30 segundos.</p>
+  <div class="grid">
+   <div class="card"><div class="n">1</div><h3>Preparação pela metade</h3><p>Sem tirar o brilho e sem preparar a unha do jeito certo, o gel não tem onde "agarrar". Ele solta pelas bordas em poucos dias.</p></div>
+   <div class="card"><div class="n">2</div><h3>Camada grossa demais</h3><p>Gel grosso não seca por dentro na cabine. Fica bonito por fora e levanta por baixo. O segredo é o contrário: camadas finas.</p></div>
+   <div class="card"><div class="n">3</div><h3>Encostar na cutícula</h3><p>Quando o gel toca a pele, ele vira uma "alavanca" que descola tudo. É o erro nº 1 de quem começa sozinha.</p></div>
+  </div>
+  <p class="sub" style="margin:30px auto 0">No curso você aprende o <b style="color:var(--rose)">Método 3 Camadas Finas</b>: preparar, construir fino e secar no tempo certo. É isso que faz durar semanas.</p>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <div class="lbl">Passo a passo</div>
+  <h2 class="ttl">Você vai ver <span>exatamente</span> o que fazer</h2>
+  <p class="sub">Câmera de cima, só as mãos, devagar. Do jeito que você vai fazer na sua mesa.</p>
+  <img class="wide" src="img/passos.webp" alt="Passo a passo da unha de gel em casa" width="1536" height="1024">
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="lbl">O que você vai aprender</div>
+  <h2 class="ttl">7 aulas curtas, <span>do zero</span></h2>
+  <div class="aulas">
+   <div class="aula"><b>01</b><div><h3>Seu kit com até R$150</h3><p>O que comprar, o que não comprar e onde achar barato. Inclusive se a cabine pequena funciona.</p></div></div>
+   <div class="aula"><b>02</b><div><h3>A preparação que faz durar semanas</h3><p>Lixar, tirar o brilho e limpar do jeito certo, sem motorzinho e sem estragar sua unha.</p></div></div>
+   <div class="aula"><b>03</b><div><h3>Esmaltação em gel e banho de gel</h3><p>Camadas finas, tempo de cabine certo e acabamento liso, sem borrar a pele.</p></div></div>
+   <div class="aula"><b>04</b><div><h3>Alongamento no molde F1</h3><p>A técnica mais fácil de alongar em casa: encaixa, seca e tira. Unha comprida e no formato certo.</p></div></div>
+   <div class="aula"><b>05</b><div><h3>A mão que você "não tem jeito"</h3><p>Truques de apoio e posição para fazer a outra mão sozinha, sem tremer e sem borrar.</p></div></div>
+   <div class="aula"><b>06</b><div><h3>Manutenção em casa</h3><p>Quando refazer, como preencher o crescimento e quanto tempo esperar entre uma e outra.</p></div></div>
+   <div class="aula"><b>07</b><div><h3>Remoção sem estragar a unha</h3><p>Como tirar o gel em casa, do jeito certo, sem arrancar e sem deixar a unha fina.</p></div></div>
+  </div>
+  <p style="text-align:center;margin-top:26px"><a class="cta" href="#planos">Quero aprender</a></p>
+ </div>
+</section>
+
+<section class="sec dark">
+ <div class="wrap split">
+  <img src="img/molde.webp" alt="Alongamento no molde F1 feito em casa" style="border-radius:18px" width="1024" height="1280">
+  <div>
+   <div class="lbl" style="text-align:left">A parte mais satisfatória</div>
+   <h2 class="ttl" style="text-align:left">Unha comprida <span>em 1 molde</span></h2>
+   <p style="color:#f8d7e3">Com o molde F1 você coloca o gel no molde, encaixa na unha, seca na cabine e tira. A unha sai pronta, no formato, sem precisar esculpir.</p>
+   <p style="color:#f8d7e3">É a técnica que as nail designers usam para fazer alongamento em 1 hora. Na aula 4 você faz a sua.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <div class="lbl">Bônus do plano Completo</div>
+  <h2 class="ttl">Tudo o que falta para <span>não errar</span></h2>
+  <img class="wide" src="img/kit.webp" alt="Curso + 4 bônus" style="margin-bottom:26px" width="1536" height="864">
+  <div class="grid">
+   <div class="bonus"><div><span class="tag">BÔNUS 1</span><h3>Calculadora da Economia</h3><p>Veja quanto você economiza por mês e por ano, e em quantas aplicações o kit se paga.</p></div></div>
+   <div class="bonus"><div><span class="tag">BÔNUS 2</span><h3>Lista de Compras do Kit</h3><p>3 kits prontos por faixa de preço (R$80, R$150 e R$250), com o que é essencial e o que pode esperar.</p></div></div>
+   <div class="bonus"><div><span class="tag">BÔNUS 3</span><h3>30 Decorações Fáceis</h3><p>Francesinha, baby boomer, glitter, glazed, Natal e Ano Novo, com o passo a passo de cada uma.</p></div></div>
+   <div class="bonus"><div><span class="tag">BÔNUS 4</span><h3>Deu Errado, e Agora?</h3><p>Descolou, fez bolha, ficou grossa, borrou a pele, ardeu na cabine: a causa e a solução de cada problema.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="lbl">O que as mulheres dizem</div>
+  <h2 class="ttl">Você <span>não</span> está sozinha nisso</h2>
+  <p class="sub">Comentários reais em vídeos de unha feita em casa:</p>
+  <div class="grid">
+   <p class="quote">"Gente parece fácil, mas é um absurdo de tão difícil."</p>
+   <p class="quote">"Pedi uns produtos na internet, mas não sabia que tinha que fazer tudo isso, usar cabine... já me arrependi."</p>
+   <p class="quote">"Desmarcam de um dia para o outro e sempre em épocas festivas te deixam na mão."</p>
+   <p class="quote">"Finalmente alguém que ensina direito."</p>
+  </div>
+  <p class="sub" style="margin:26px auto 0">O problema nunca foi você. Foi aprender por pedaços, em vídeos rápidos. Aqui é o passo a passo inteiro, na ordem certa.</p>
+ </div>
+</section>
+
+<section class="sec alt" id="planos">
+ <div class="wrap">
+  <div class="lbl">Escolha seu acesso</div>
+  <h2 class="ttl">Menos que <span>1 manutenção</span> no salão</h2>
+  <p class="sub">Pagamento único. Acesso liberado no seu e-mail logo após a confirmação.</p>
+  <div class="plans">
+   <div class="plan">
+    <h3>Básico</h3>
+    <ul>
+     <li>7 videoaulas</li>
+     <li>Apostila passo a passo (PDF)</li>
+     <li class="no">Calculadora da Economia</li>
+     <li class="no">Lista de Compras do Kit</li>
+     <li class="no">30 Decorações Fáceis</li>
+     <li class="no">Deu Errado, e Agora?</li>
+    </ul>
+    <div class="price"><small>R$</small>17,90</div>
+    <a class="cta sec2" id="ck-basico" href="#">Quero o Básico</a>
+   </div>
+   <div class="plan top">
+    <h3>Completo</h3>
+    <ul>
+     <li>7 videoaulas</li>
+     <li>Apostila passo a passo (PDF)</li>
+     <li>Calculadora da Economia</li>
+     <li>Lista de Compras do Kit</li>
+     <li>30 Decorações Fáceis</li>
+     <li>Deu Errado, e Agora?</li>
+    </ul>
+    <div class="de">de R$97,00</div>
+    <div class="price"><small>R$</small>27,90</div>
+    <a class="cta" id="ck-premium" href="#">Quero o Completo</a>
+   </div>
+  </div>
+  <p style="text-align:center;margin-top:16px;font-size:13px;color:var(--dim)">🔒 Pagamento seguro · Pix ou cartão</p>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="gar">
+   <div class="seal">7<small>DIAS</small></div>
+   <div><h3 style="font:800 22px 'Poppins',sans-serif;margin-bottom:6px">Garantia de 7 dias</h3><p style="color:var(--dim)">Assista às aulas, faça sua primeira unha. Se não gostar por qualquer motivo, peça o reembolso em até 7 dias e você recebe 100% do valor de volta.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <div class="lbl">Dúvidas</div>
+  <h2 class="ttl">Perguntas <span>frequentes</span></h2>
+  <div class="faq">
+   <details><summary>Nunca fiz unha. Consigo mesmo?</summary><p>Sim. O curso começa do zero e mostra cada movimento de perto. A dica é treinar primeiro em uma unha só, e depois fazer todas.</p></details>
+   <details><summary>Eu não tenho jeito com a outra mão…</summary><p>Ninguém tem no começo. A aula 5 é só sobre isso: como apoiar a mão, a posição do pincel e a ordem dos dedos para não tremer nem borrar.</p></details>
+   <details><summary>Quanto tempo dura a unha feita em casa?</summary><p>Feita com camadas finas e sem encostar na pele, a esmaltação em gel costuma durar de 2 a 3 semanas, como no salão. O que mais faz descolar é a preparação e a camada grossa, e isso você aprende a evitar.</p></details>
+   <details><summary>Preciso de cabine cara ou motorzinho?</summary><p>Não. Uma cabine pequena de LED funciona, e o curso mostra a preparação sem motorzinho. Na lista de compras você vê o kit mais barato que dá resultado.</p></details>
+   <details><summary>Quanto vou gastar no kit?</summary><p>Dá para começar com cerca de R$80 a R$150, e o kit rende várias aplicações. Ele se paga já na primeira manutenção que você deixa de fazer no salão.</p></details>
+   <details><summary>Quanto tempo leva para fazer?</summary><p>A primeira vez leva mais, umas 2 horas. Com a prática, a esmaltação em gel fica em cerca de 40 minutos.</p></details>
+   <details><summary>Como tiro sem estragar a unha?</summary><p>A aula 7 mostra a remoção do jeito certo, sem puxar e sem arrancar o gel.</p></details>
+   <details><summary>Como recebo o acesso?</summary><p>Logo após a confirmação do pagamento, você recebe no e-mail o link com as aulas e os PDFs. Dá para assistir pelo celular, quando e onde quiser.</p></details>
+  </div>
+  <p style="text-align:center;margin-top:30px"><a class="cta" href="#planos">Quero minha unha de salão em casa</a></p>
+ </div>
+</section>
+
+<footer><div class="wrap">Unha de Salão em Casa © 2026 · Este produto não garante resultados idênticos para todas as pessoas: o resultado depende de prática e dos materiais usados.</div></footer>
+
+<script>
+// Links de checkout da Cakto (preencher quando os produtos forem criados)
+var CHECKOUT_BASICO = "";
+var CHECKOUT_PREMIUM = "";
+function withUtm(u){if(!u)return "#planos";var q=location.search.replace(/^\?/,"");return q?u+(u.indexOf("?")>-1?"&":"?")+q:u}
+document.getElementById("ck-basico").href=withUtm(CHECKOUT_BASICO);
+document.getElementById("ck-premium").href=withUtm(CHECKOUT_PREMIUM);
+
+// Títulos por anúncio: ?h=conta | reversao | desmarcou | molde
+var H={
+ conta:["Você gasta <em>R$2.700 por ano</em> na unha. Dá para gastar uma vez só.","Aprenda a fazer sua própria unha de gel em casa, com acabamento de salão, e pare de pagar R$150 a cada manutenção."],
+ reversao:["Não faça este curso se você <em>gosta de pagar</em> R$150 para a manicure","Agora, se você quer fazer sua unha de gel em casa, quando quiser, e durando semanas, continue lendo."],
+ desmarcou:["A manicure desmarcou <em>de novo?</em> Faça a sua em casa.","Curso em vídeo + apostila para você fazer sua unha de gel sozinha, com acabamento de salão, sem depender de agenda."],
+ molde:["Alongamento de gel <em>em casa</em>, no molde F1","Encaixa, seca e tira: aprenda do zero a técnica mais fácil de alongar, e a esmaltação em gel que dura semanas."]
+};
+var h=new URLSearchParams(location.search).get("h");
+if(H[h]){document.getElementById("h1").innerHTML=H[h][0];document.getElementById("hsub").textContent=H[h][1];}
+
+// Calculadora
+function fmt(v){return "R$ "+Math.round(v).toLocaleString("pt-BR")}
+function calc(){var v=parseFloat(document.getElementById("valor").value)||0,f=parseFloat(document.getElementById("freq").value);document.getElementById("ano").textContent=fmt(v*f);document.getElementById("anos5").textContent="Em 5 anos: "+fmt(v*f*5);}
+document.getElementById("valor").addEventListener("input",calc);document.getElementById("freq").addEventListener("change",calc);calc();
+
+// Cronômetro
+(function(){var k="unha_t",e=parseInt(sessionStorage.getItem(k)||"0");if(!e||e<Date.now()){e=Date.now()+15*60*1000;sessionStorage.setItem(k,e)}var el=document.getElementById("timer");function t(){var s=Math.max(0,Math.floor((e-Date.now())/1000));el.textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}t();setInterval(t,1000)})();
+</script>
+</body>
+</html>
