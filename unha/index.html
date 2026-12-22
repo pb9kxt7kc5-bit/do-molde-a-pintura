@@ -109,7 +109,7 @@ video.heroimg{max-width:380px;aspect-ratio:9/16;object-fit:cover;background:#f3e
 .faq p{margin-top:10px;color:var(--dim);font-size:15px}
 .quote{font-style:italic;background:#fff;border-left:4px solid var(--rose);padding:14px 18px;border-radius:8px;color:var(--dim);font-size:15px}
 footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
-@media(max-width:700px){.hgrid{grid-template-columns:1fr;gap:14px;text-align:center}.hero{padding-top:14px}.hgrid .brand{display:none}.hgrid .badges{justify-content:center}.heroimg.ana{display:none}.anam{display:block;width:100%;max-width:420px;height:300px;object-fit:cover;object-position:50% 72%;background:#f3e4ea;border-radius:18px;margin:0 auto}.h1{font-size:28px}.hsub{font-size:15px;line-height:1.5;margin-bottom:14px}.stk span{display:none}.stk .cta{width:100%}.gal{gap:6px}.split,.plans{grid-template-columns:1fr}.plans .plan.top{order:-1}.gar{flex-direction:column;text-align:center}.sec{padding:44px 0}.hero{padding-top:24px}}
+@media(max-width:700px){.hgrid{grid-template-columns:1fr;gap:14px;text-align:center}.hero{padding-top:14px}.hgrid .brand{display:none}.hgrid .badges{justify-content:center}.hgrid{display:flex;flex-direction:column;gap:10px}.htxt{display:contents}.hgrid .h1{order:1;font-size:23px;line-height:1.15;margin:0}.hgrid video.heroimg{order:2;height:min(54svh,430px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;margin:0 auto;border-radius:16px}.hgrid .cta{order:3;font-size:14px;padding:12px 26px;margin:2px auto 0}.h1{font-size:28px}.hsub{font-size:15px;line-height:1.5;margin-bottom:14px}.stk span{display:none}.stk .cta{width:100%}.gal{gap:6px}.split,.plans{grid-template-columns:1fr}.plans .plan.top{order:-1}.gar{flex-direction:column;text-align:center}.sec{padding:44px 0}.hero{padding:12px 0 24px}}
 </style>
 </head>
 <body>
@@ -118,12 +118,11 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
 
 <section class="hero">
  <div class="wrap hgrid">
-  <video class="anam hv" data-src="video/hero.mp4" poster="video/hero.jpg" muted loop playsinline autoplay aria-label="Alongamento no molde F1"></video>
   <div class="htxt">
    <h1 class="h1" id="h1">Faça sua <em>unha de gel em casa</em> e pare de pagar R$150 a cada manutenção</h1>
    <a class="cta" href="#planos">Quero fazer minha unha</a>
   </div>
-  <video class="heroimg ana hv" data-src="video/hero.mp4" poster="video/hero.jpg" muted loop playsinline autoplay aria-label="Alongamento no molde F1"></video>
+  <video class="heroimg hv" id="hvid" src="video/hero.mp4" poster="video/hero.jpg" muted loop playsinline webkit-playsinline autoplay preload="auto" disablepictureinpicture aria-label="Alongamento no molde F1"></video>
  </div>
 </section>
 
@@ -362,6 +361,6 @@ document.getElementById("valor").addEventListener("input",calc);document.getElem
 // Cronômetro
 (function(){var k="unha_t",e=parseInt(sessionStorage.getItem(k)||"0");if(!e||e<Date.now()){e=Date.now()+15*60*1000;sessionStorage.setItem(k,e)}var el=document.getElementById("timer");function t(){var s=Math.max(0,Math.floor((e-Date.now())/1000));el.textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}t();setInterval(t,1000)})();
 </script>
-<script>document.querySelectorAll("video.hv").forEach(function(v){if(v.offsetParent!==null){v.src=v.dataset.src;v.play&&v.play().catch(function(){})}})</script>
+<script>(function(){var v=document.getElementById("hvid");if(!v)return;v.muted=true;function p(){var r=v.play();if(r&&r.catch)r.catch(function(){})}p();v.addEventListener("canplay",p,{once:true});["touchstart","click","scroll"].forEach(function(e){window.addEventListener(e,p,{once:true,passive:true})})})()</script>
 </body>
 </html>
