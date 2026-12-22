@@ -37,8 +37,10 @@ img{display:block;max-width:100%;height:auto}
 .dentro figure{flex:0 0 220px;scroll-snap-align:start;margin:0}
 .dentro img{width:100%;border-radius:10px;border:1px solid var(--bd);box-shadow:0 8px 22px rgba(0,0,0,.12);background:#fff}
 .dentro figcaption{font-size:13px;color:var(--dim);text-align:center;margin-top:8px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:0 auto}
-.gal img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:860px;margin:0 auto}
+.gal figure{margin:0}.gal img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#f3ece8}.gal figcaption{font-size:.85rem;text-align:center;margin-top:4px;font-weight:600}
+.cred{font-size:.7rem;opacity:.6;text-align:center;margin-top:10px}.cred a{color:inherit}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,1fr)}}
 .stk{transform:translateY(110%);transition:transform .25s;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,248,245,.96);backdrop-filter:blur(6px);border-top:1px solid var(--bd);padding:10px 14px;display:flex;align-items:center;justify-content:center;gap:14px}
 .stk.on{transform:none}
 .stk span{font:700 14px 'Poppins',sans-serif;color:var(--rose-d)}
@@ -125,12 +127,10 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
 
 <section class="sec">
  <div class="wrap">
-  <div class="lbl">Feitas em casa</div>
-  <h2 class="ttl">Unhas que <span>você vai fazer</span> sozinha</h2>
-  <div class="gal">
-   <img src="img/d1.webp" alt="Francesinha" loading="lazy" width="360" height="360"><img src="img/d2.webp" alt="Baby boomer" loading="lazy" width="360" height="360"><img src="img/d3.webp" alt="Vermelha com glitter" loading="lazy" width="360" height="360">
-   <img src="img/d4.webp" alt="Corações" loading="lazy" width="360" height="360"><img src="img/d5.webp" alt="Glazed" loading="lazy" width="360" height="360"><img src="img/d6.webp" alt="Listras" loading="lazy" width="360" height="360">
-  </div>
+  <div class="lbl">Referências</div>
+  <h2 class="ttl">Um pouco das unhas <span>que você vai aprender</span></h2>
+  <div class="gal"><figure><img src="https://i.pinimg.com/736x/09/6a/be/096abe76e3a8ed8442ca5a34d5557acd.jpg" alt="Francesinha" loading="lazy" referrerpolicy="no-referrer"><figcaption>Francesinha</figcaption></figure><figure><img src="https://i.pinimg.com/736x/fb/be/79/fbbe795b4cd031624350d8efd8bd1901.jpg" alt="Baby boomer" loading="lazy" referrerpolicy="no-referrer"><figcaption>Baby boomer</figcaption></figure><figure><img src="https://i.pinimg.com/736x/95/cc/ec/95ccec6a5adc4f979e055c1b72dddb28.jpg" alt="Nude amendoada" loading="lazy" referrerpolicy="no-referrer"><figcaption>Nude amendoada</figcaption></figure><figure><img src="https://i.pinimg.com/736x/4c/cf/da/4ccfda10bb85cb2b0281981ffb8f2afd.jpg" alt="Vermelha" loading="lazy" referrerpolicy="no-referrer"><figcaption>Vermelha</figcaption></figure><figure><img src="https://i.pinimg.com/736x/1a/1d/d7/1a1dd7d262f7e9323508cc478e6db1f9.jpg" alt="Florzinhas" loading="lazy" referrerpolicy="no-referrer"><figcaption>Florzinhas</figcaption></figure><figure><img src="https://i.pinimg.com/736x/b8/0e/f8/b80ef83ef24b71e40c36bb19e165500f.jpg" alt="Cromada" loading="lazy" referrerpolicy="no-referrer"><figcaption>Cromada</figcaption></figure><figure><img src="https://i.pinimg.com/736x/3a/68/d7/3a68d7dae0885f3a4eb3a38e5b6c5b50.jpg" alt="Detalhe dourado" loading="lazy" referrerpolicy="no-referrer"><figcaption>Detalhe dourado</figcaption></figure><figure><img src="https://i.pinimg.com/736x/ca/7b/5d/ca7b5d320168859611ef7cef5f2e16cd.jpg" alt="Rosa com flor" loading="lazy" referrerpolicy="no-referrer"><figcaption>Rosa com flor</figcaption></figure></div>
+  <p class="cred">Fotos de referência do Pinterest: <a href="https://br.pinterest.com/pin/205054589280217540/" target="_blank" rel="noopener">Daniela Lazo</a> · <a href="https://br.pinterest.com/pin/571042427771659085/" target="_blank" rel="noopener">Jennifer Diaz</a> · <a href="https://br.pinterest.com/pin/721490802848873575/" target="_blank" rel="noopener">Winkyyyy</a> · <a href="https://br.pinterest.com/pin/621144973623392386/" target="_blank" rel="noopener">Aplashova</a> · <a href="https://br.pinterest.com/pin/356839970500362792/" target="_blank" rel="noopener">creARTive</a> · <a href="https://br.pinterest.com/pin/499195939967813529/" target="_blank" rel="noopener">Daniela Cubas</a> · <a href="https://br.pinterest.com/pin/1151232723536355597/" target="_blank" rel="noopener">Veloura</a> · <a href="https://br.pinterest.com/pin/1008384172868531824/" target="_blank" rel="noopener">Sachi</a></p>
   <p style="text-align:center;margin-top:24px"><a class="cta" href="#planos">Quero aprender</a></p>
  </div>
 </section>
