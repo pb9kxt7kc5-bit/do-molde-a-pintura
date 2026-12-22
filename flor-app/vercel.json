@@ -1,1 +1,1 @@
-{"cleanUrls":true,"rewrites":[{"source":"/completo-r7k2","destination":"/index.html"},{"source":"/basico-m4t9","destination":"/index.html"}],"headers":[{"source":"/(t|f|d|pdf|livros)/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=604800"}]}]}
+{"cleanUrls": true, "rewrites": [{"source": "/completo-r7k2", "destination": "/index.html"}, {"source": "/basico-m4t9", "destination": "/index.html"}], "headers": [{"source": "/(t|f|d|pdf|livros)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}], "git": {"deploymentEnabled": false}}

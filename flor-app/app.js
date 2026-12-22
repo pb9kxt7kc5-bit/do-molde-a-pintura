@@ -1,4 +1,4 @@
-const CHECKOUT_COMPLETO = 'https://pay.cakto.com.br/COMPLETO';
+const CHECKOUT_COMPLETO = 'https://pay.cakto.com.br/5f2hi8b';
 const GRUPOS = { flores: 'Flores', folhas: 'Folhas', flores3d: 'Flores em perspectiva', folhas3d: 'Folhas em perspectiva', composicoes: 'Buquês e guirlandas' };
 const NIVEL = ['', 'Fácil', 'Médio', 'Com calma'];
 const BASICO = ['flores', 'folhas'];
