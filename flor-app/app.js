@@ -1,17 +1,17 @@
 const CHECKOUT_COMPLETO = 'https://pay.cakto.com.br/5f2hi8b';
-const GRUPOS = { flores: 'Flores', folhas: 'Folhas', flores3d: 'Flores em perspectiva', folhas3d: 'Folhas em perspectiva', composicoes: 'Buquês e guirlandas' };
+const GRUPOS = { flores: 'Flores', folhas: 'Folhas', flores3d: 'Flores de lado', folhas3d: 'Folhas com volume', composicoes: 'Buquês e guirlandas' };
 const NIVEL = ['', 'Fácil', 'Médio', 'Com calma'];
 const BASICO = ['flores', 'folhas'];
 const LIVROS = [
-  ['livro-1-flores', 'Livro 1: Flores', '34 flores. 104 páginas.', 'peonia', 1],
-  ['livro-2-folhas', 'Livro 2: Folhas', '31 folhas e ramos. 95 páginas.', 'monstera', 1],
-  ['livro-3-flores-em-perspectiva', 'Livro 3: Flores em perspectiva', '12 flores viradas e de lado. 38 páginas.', 'p_hibisco'],
-  ['livro-4-folhas-em-perspectiva', 'Livro 4: Folhas em perspectiva', '20 folhas curvas e dobradas. 62 páginas.', 'q8'],
-  ['livro-5-buques-e-guirlandas', 'Livro 5: Buquês e guirlandas', '8 composições. 26 páginas.', 'c_guirlanda1'],
-  ['folhas-de-treino', 'Folhas de treino', '30 folhas para soltar a mão.', 'ovalada'],
-  ['cores-sem-erro', 'Cores sem erro', '10 combinações prontas para pintar.', 'c_buque1'],
-  ['10-jeitos-de-usar', '10 jeitos de usar seus desenhos', 'Quadros, cartões, etiquetas e mais.', 'c_vaso'],
-  ['plano-de-30-dias', 'Plano de 30 dias', 'Uma página para colar na geladeira.', 'c_buque3'],
+  ['livro-1-flores', 'Caderno 1: Flores', '34 flores. 104 páginas.', 'cad-flores', 1],
+  ['livro-2-folhas', 'Caderno 2: Folhas e ramos', '31 folhas e ramos. 95 páginas.', 'cad-folhas', 1],
+  ['livro-3-flores-em-perspectiva', 'Caderno 3: Flores de lado', '12 flores viradas e de lado. 38 páginas.', 'cad-lado'],
+  ['livro-4-folhas-em-perspectiva', 'Caderno 4: Folhas com volume', '20 folhas curvas e dobradas. 62 páginas.', 'cad-volume'],
+  ['livro-5-buques-e-guirlandas', 'Caderno 5: Buquês e guirlandas', '8 composições. 26 páginas.', 'cad-buques'],
+  ['folhas-de-treino', 'Folhas de treino', '30 folhas para soltar a mão.', 'cad-treino'],
+  ['cores-sem-erro', 'Cores sem erro', '10 combinações prontas para pintar.', 'cad-cores'],
+  ['10-jeitos-de-usar', '10 jeitos de usar seus desenhos', 'Quadros, cartões, etiquetas e mais.', 'cad-usar'],
+  ['plano-de-30-dias', 'Plano de 30 dias', 'Uma página para colar na geladeira.', 'cad-dias'],
 ];
 const tela = document.getElementById('tela'), abas = document.getElementById('abas'), aviso = document.getElementById('aviso');
 let dados, porChave, filtro = 'todos', grupo = 'todos', timer, vez = 0;
@@ -121,7 +121,7 @@ function ideias() {
 }
 function baixar() {
   const c = plano === 'completo';
-  tela.innerHTML = `<header class="topo"><h1>Baixar e imprimir</h1><p>Livros inteiros em PDF, tamanho A4. Quer só um desenho? Abra ele e toque em “Baixar para imprimir”.</p></header>
+  tela.innerHTML = `<header class="topo"><h1>Seus cadernos</h1><p>Cadernos inteiros em PDF, tamanho A4. Quer só um desenho? Abra ele e toque em “Baixar para imprimir”.</p></header>
   <div class="lista">${LIVROS.map(([a, t, s, k, b]) => `<div class="linha"><img src="/t/${k}.webp" alt=""><div><h3>${t}</h3><p>${s}</p>${c || b ? `<a class="bt forte" href="/livros/${a}.pdf" download>Baixar PDF</a>` : '<a class="bt" href="#/completo">Só no Completo</a>'}</div></div>`).join('')}</div>
   <div class="oferta"><h2>Vai trocar de celular?</h2><p>O que você marcou fica salvo neste aparelho. Copie o link abaixo e abra no outro para levar tudo.</p><button id="levar" class="bt verde">Copiar meu link</button></div>`;
   tela.querySelector('#levar').onclick = async () => {
@@ -131,7 +131,7 @@ function baixar() {
 }
 function completo() {
   tela.innerHTML = `<header class="topo"><h1>Isto faz parte do Completo</h1><p>Mais 40 desenhos e todos os extras.</p></header><img src="/t/c_guirlanda1.webp" alt="Guirlanda de eucalipto" style="width:260px;display:block;margin:auto">
-  <div class="oferta"><h2>O que você ganha</h2><ul style="padding-left:20px"><li>12 flores em perspectiva</li><li>20 folhas em perspectiva</li><li>8 buquês e guirlandas</li><li>30 folhas de treino</li><li>Plano de 30 dias</li><li>Cores sem erro</li><li>10 jeitos de usar seus desenhos</li></ul><a class="bt forte" href="${CHECKOUT_COMPLETO}">Quero o Completo por R$16</a></div><a class="volta" href="#/desenhos">← Voltar aos meus desenhos</a>`;
+  <div class="oferta"><h2>O que você ganha</h2><ul style="padding-left:20px"><li>12 flores de lado</li><li>20 folhas com volume</li><li>8 buquês e guirlandas</li><li>30 folhas de treino</li><li>Plano de 30 dias</li><li>Cores sem erro</li><li>10 jeitos de usar seus desenhos</li></ul><a class="bt forte" href="${CHECKOUT_COMPLETO}">Quero o Completo por R$16</a></div><a class="volta" href="#/desenhos">← Voltar aos meus desenhos</a>`;
 }
 function entrada() {
   tela.innerHTML = `<div class="entrada"><img src="/t/peonia.webp" alt=""><h1>Flor em 6 Passos</h1><p>Para entrar, abra o link que chegou no seu e-mail depois da compra. Você só precisa fazer isso uma vez neste aparelho.</p></div>`;

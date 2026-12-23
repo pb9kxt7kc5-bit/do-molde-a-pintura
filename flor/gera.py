@@ -29,7 +29,8 @@ def img(src, w, h, alt='', c='', lazy=True):
 
 kit = ''.join(f'<li>{img(f"/img/cad-{k}.webp", 460, 611)}<div><span class="mao">{c}</span><h3>{t}</h3><p>{d}</p></div></li>' for k, c, t, d in CAD)
 bonus = ''.join(f'<li>{img(f"/img/cad-{k}.webp", 460, 611)}<h3>{t}</h3><p>{d}</p></li>' for k, t, d in BON)
-gal = ''.join(f'<figure>{img(f"/t/{k}.webp", 360, 360)}<figcaption>{n}</figcaption></figure>' for k, n in GAL)
+FOT = [('girassol', 'Buquê de girassóis'), ('guirlanda', 'Guirlanda'), ('tulipas', 'Tulipas no vaso')]
+gal = ''.join(f'<figure class="ft">{img(f"/img/foto-{k}.webp", 600, 800)}<figcaption>{n}</figcaption></figure>' for k, n in FOT) + ''.join(f'<figure>{img(f"/t/{k}.webp", 360, 360)}<figcaption>{n}</figcaption></figure>' for k, n in GAL)
 faq = ''.join(f'<details><summary>{q}</summary><p>{r}</p></details>' for q, r in FAQ)
 
 H = f'''<!doctype html>
@@ -59,7 +60,7 @@ H = f'''<!doctype html>
 <a class="tira" href="#bonus"><b>4 cadernos bônus inclusos no Completo</b><span>Treino · 30 dias · Cores · Jeitos de usar</span></a>
 
 <section class="noite"><div class="cx"><h2>Da folha em branco para isso aqui</h2>
-<div class="tres">{img('/img/ab-jardim.webp', 560, 744, 'Página de caderno com flores do jardim')}{img('/img/ab-ramos.webp', 560, 744, 'Página de caderno com folhas e ramos')}{img('/img/ab-buque.webp', 560, 744, 'Página de caderno com um buquê')}</div>
+<div class="tres">{img('/img/foto-jardim.webp', 720, 960, 'Página de caderno com flores do jardim')}{img('/img/foto-ramos.webp', 720, 960, 'Página de caderno com folhas e ramos')}{img('/img/foto-buque.webp', 720, 960, 'Página de caderno com um buquê')}</div>
 <p class="cen g">105 flores, folhas e buquês. Todos em 6 passos.</p></div></section>
 
 <section class="demo"><div class="cx duas">
@@ -71,7 +72,7 @@ H = f'''<!doctype html>
 
 <section class="kit"><div class="cx"><h2>Seu kit de cadernos</h2><div class="kitg">
   <ul class="lista">{kit}</ul>
-  <aside>{img('/img/kit.webp', 1200, 1000, 'Os 9 cadernos e o app no celular')}<p class="mao">Kit completo, 9 cadernos</p><p class="pr"><small>R$</small>16</p><p class="mini">Pagamento único. Pix ou cartão.</p><a class="bt ck" href="{CK['c']}">QUERO COMPRAR AGORA</a><p class="mini">Prefere começar menor? <a href="#planos">Veja o Básico por R$10</a></p></aside>
+  <aside>{img('/img/foto-kit.webp', 1266, 950, 'Os 9 cadernos em cima da mesa')}<p class="mao">Kit completo, 9 cadernos</p><p class="pr"><small>R$</small>16</p><p class="mini">Pagamento único. Pix ou cartão.</p><a class="bt ck" href="{CK['c']}">QUERO COMPRAR AGORA</a><p class="mini">Prefere começar menor? <a href="#planos">Veja o Básico por R$10</a></p></aside>
 </div></div></section>
 
 <section class="app"><div class="cx"><h2>Os cadernos ficam num app só seu</h2><p class="g cen">Pagou, o acesso chega no seu <span class="nb">e-mail</span>.</p><div class="fones">
