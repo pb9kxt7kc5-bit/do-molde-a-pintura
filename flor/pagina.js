@@ -1,12 +1,18 @@
 // título conforme o anúncio: ?h=jeito | circulo | calma | quadro
 const TITULOS = {
-  jeito: 'Você leva jeito, sim. Só faltou o passo a passo.',
-  circulo: 'Toda flor começa com um círculo',
-  calma: '20 minutos, um lápis e uma flor no papel',
-  quadro: 'O próximo quadro da sua sala é você que faz',
+  jeito: 'Você leva jeito, sim. Só nunca te mostraram os 6 passos.',
+  circulo: 'Se você faz um círculo, você faz essa flor.',
+  calma: 'Troca 10 minutos de celular por uma flor.',
+  quadro: 'Ninguém vai acreditar que foi você que desenhou.',
 };
 const q = new URLSearchParams(location.search);
 if (TITULOS[q.get('h')]) document.getElementById('titulo').textContent = TITULOS[q.get('h')];
+
+// celular que segura o autoplay: toca no primeiro toque
+const topo = document.getElementById('topo');
+const tocar = () => topo.play().catch(() => {});
+tocar();
+addEventListener('touchstart', tocar, { once: true, passive: true });
 
 // leva os parâmetros do anúncio até o checkout
 document.querySelectorAll('a.ck').forEach(a => {

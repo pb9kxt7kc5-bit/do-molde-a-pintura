@@ -1,73 +1,105 @@
-"""Gera flor/index.html. Rodar: python3 gera.py"""
-CK={'b':'https://pay.cakto.com.br/38f3ozf','c':'https://pay.cakto.com.br/5f2hi8b'}
-IT=[('girassol','Girassol'),('peonia','Peônia'),('papoula','Papoula'),('lavanda','Lavanda'),('orquidea','Orquídea'),('hibisco','Hibisco'),('monstera','Costela-de-adão'),('eucalipto','Eucalipto'),('bordo','Folha de bordo'),('p_lirio','Lírio de perfil'),('c_buque1','Buquê do campo'),('c_vaso','Tulipas no vaso')]
-LV=[('livro-1-flores','34 flores','Margarida, rosa, girassol, peônia, orquídea e mais.'),('livro-2-folhas','31 folhas e ramos','Eucalipto, samambaia, oliveira, costela-de-adão.'),('livro-3-flores-em-perspectiva','12 flores de lado','A mesma flor virada, inclinada e em taça.'),('livro-4-folhas-em-perspectiva','20 folhas com volume','Folhas curvas, dobradas e torcidas.'),('livro-5-buques-e-guirlandas','8 buquês e guirlandas','Para juntar tudo e colocar na moldura.')]
-BO=[('folhas-de-treino','30 folhas de treino','Para a mão tremer menos. 5 minutos por dia.'),('plano-de-30-dias','Plano de 30 dias','Você não precisa pensar no que desenhar. Já está escolhido.'),('cores-sem-erro','Cores sem erro','10 combinações prontas. Dá para usar o lápis de cor que você já tem.'),('10-jeitos-de-usar','10 jeitos de usar','Quadro, cartão, etiqueta, bordado. Nada fica na gaveta.')]
-FAQ=[('Eu nunca desenhei. Vou conseguir?','Cada desenho começa com um círculo ou uma linha. Depois é só acrescentar um pouquinho em cada passo. Se quiser, você imprime a folha clara e passa o lápis por cima até pegar o jeito.'),('Como eu recebo?','Depois do pagamento chega um link no seu e-mail. Você abre e já está dentro do aplicativo, com todos os desenhos para ver e baixar.'),('Preciso instalar alguma coisa?','Não. Abre direto no navegador do celular, tablet ou computador.'),('Preciso ter impressora?','Não. Dá para acompanhar o passo a passo pela tela e desenhar em qualquer papel. Se quiser as folhas para cobrir, imprima em casa ou na papelaria. Tudo é tamanho A4.'),('Que material eu uso?','Lápis, borracha e papel sulfite. Para colorir, o lápis de cor que você já tem em casa.'),('Como funciona o “Já fiz”?','Em cada desenho tem um botão. Você toca quando termina e ele fica marcado, com a data. Assim você vê quais já fez e quais faltam. A marcação fica salva no aparelho que você usa.'),('É mensalidade?','Não. Você paga uma vez só.'),('E se eu não gostar?','Você tem 7 dias. Pede pela Cakto e recebe o dinheiro de volta.')]
-b=lambda t='Quero começar hoje':f'<a class="bt" href="#planos">{t}</a>'
-H=f'''<!doctype html>
+"""Gera flor/index.html. Rodar dentro de flor/: python3 gera.py"""
+CK = {'b': 'https://pay.cakto.com.br/38f3ozf', 'c': 'https://pay.cakto.com.br/5f2hi8b'}
+CAD = [('flores', 'Caderno 1', '34 flores', 'Margarida, rosa, girassol, peônia, orquídea.'),
+       ('folhas', 'Caderno 2', '31 folhas e ramos', 'Eucalipto, samambaia, costela-de-adão.'),
+       ('lado', 'Caderno 3', '12 flores de lado', 'A mesma flor virada, inclinada e em taça.'),
+       ('volume', 'Caderno 4', '20 folhas com volume', 'Curvas, dobradas e torcidas.'),
+       ('buques', 'Caderno 5', '8 buquês e guirlandas', 'Prontos para ir para a moldura.')]
+BON = [('treino', '30 folhas de treino', 'Para a mão parar de tremer.'), ('dias', '30 dias, 30 flores', 'Já está escolhido o que desenhar.'),
+       ('cores', 'Cores sem erro', '10 combinações prontas.'), ('usar', '10 jeitos de usar', 'Quadro, cartão, etiqueta, bordado.')]
+GAL = [('girassol', 'Girassol'), ('peonia', 'Peônia'), ('papoula', 'Papoula'), ('lavanda', 'Lavanda'), ('orquidea', 'Orquídea'), ('hibisco', 'Hibisco'),
+       ('monstera', 'Costela-de-adão'), ('eucalipto', 'Eucalipto'), ('bordo', 'Folha de bordo'), ('p_lirio', 'Lírio de lado'), ('c_buque1', 'Buquê do campo'), ('c_vaso', 'Tulipas no vaso')]
+FAQ = [('Eu nunca desenhei. Vou conseguir?', 'Todo desenho começa com um círculo ou uma linha. Se travar, imprima a folha clara e passe o lápis por cima.'),
+       ('Os cadernos chegam em casa?', 'Não. Os cadernos são digitais e ficam dentro do app. Você abre no celular e imprime as folhas que quiser.'),
+       ('Como eu recebo?', 'Assim que o pagamento é aprovado, chega no seu e-mail o link do app com os cadernos dentro.'),
+       ('Preciso instalar alguma coisa?', 'Não. O app abre no navegador do celular, do tablet ou do computador.'),
+       ('Preciso ter impressora?', 'Não. Dá para seguir os passos pela tela e desenhar em qualquer papel. Se quiser imprimir, tudo é tamanho A4.'),
+       ('Que material eu uso?', 'Lápis, borracha e papel. Para pintar, o lápis de cor que você já tem.'),
+       ('É mensalidade?', 'Não. Você paga uma vez só.'),
+       ('E se eu não gostar?', 'Você tem 7 dias para pedir o dinheiro de volta.')]
+
+
+def bt(t='Quero meus cadernos', c=''):
+    return f'<a class="bt {c}" href="#planos">{t}</a>'
+
+
+def img(src, w, h, alt='', c='', lazy=True):
+    return f'<img src="{src}"{f" class={chr(34)}{c}{chr(34)}" if c else ""} width="{w}" height="{h}"{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""} alt="{alt}">'
+
+
+kit = ''.join(f'<li>{img(f"/img/cad-{k}.webp", 460, 611)}<div><span class="mao">{c}</span><h3>{t}</h3><p>{d}</p></div></li>' for k, c, t, d in CAD)
+bonus = ''.join(f'<li>{img(f"/img/cad-{k}.webp", 460, 611)}<h3>{t}</h3><p>{d}</p></li>' for k, t, d in BON)
+gal = ''.join(f'<figure>{img(f"/t/{k}.webp", 360, 360)}<figcaption>{n}</figcaption></figure>' for k, n in GAL)
+faq = ''.join(f'<details><summary>{q}</summary><p>{r}</p></details>' for q, r in FAQ)
+
+H = f'''<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Flor em 6 Passos: aprenda a desenhar flores e folhas</title>
-<meta name="description" content="105 desenhos de flores e folhas em 6 passos. Veja no aplicativo, imprima em casa e marque os que você já fez.">
-<meta property="og:title" content="Desenhe flores lindas em 6 passos">
-<meta property="og:description" content="105 desenhos para ver no aplicativo, imprimir em casa e marcar o que já fez.">
-<meta property="og:image" content="https://flor-em-6-passos.vercel.app/img/kit.webp">
-<meta name="theme-color" content="#f7e3d3">
+<title>Cadernos Flor em 6 Passos: aprenda a desenhar flores</title>
+<meta name="description" content="Cadernos digitais com 105 flores e folhas em 6 passos. Você abre no app, imprime e desenha.">
+<meta property="og:title" content="Você não é ruim de desenho. Te ensinaram errado.">
+<meta property="og:description" content="105 flores e folhas em 6 passos, em cadernos que ficam no seu celular.">
+<meta property="og:image" content="https://flor-em-6-passos.vercel.app/img/og.jpg">
+<meta name="theme-color" content="#fbe3e3">
 <link rel="icon" href="/icone-192.png">
-<link rel="preload" href="/f/LoraB.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/img/hero.webp" as="image" fetchpriority="high">
+<link rel="preload" href="/f/Sansita.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/topo.jpg" as="image" fetchpriority="high">
 <!-- UTMIFY: colar aqui o script de UTMs e o pixel -->
 <link rel="stylesheet" href="/estilo.css">
 </head>
 <body>
-<p class="faixa">Acesso na hora · Imprime em casa · Paga uma vez só</p>
 <header class="hero"><div class="cx">
-  <div class="tit"><h1 id="titulo">Desenhe flores lindas em 6 passos</h1><p class="sub">Mesmo que você ache que não leva jeito. É só lápis e papel.</p></div>
-  <img class="foto" src="/img/hero.webp" width="1080" height="1180" alt="Ana Carolina com os livros de flores e folhas e o aplicativo no celular">
-  <div class="acao">{b('Quero desenhar minha primeira flor')}<p class="mini">A partir de R$10 · 7 dias de garantia</p></div>
+  <div class="tit"><h1 id="titulo">Você não é ruim de desenho. <em>Te ensinaram errado.</em></h1><p class="sub">Aqui cada flor sai em 6 passos.</p></div>
+  <div class="vid"><video id="topo" src="/img/topo.mp4" poster="/img/topo.jpg" width="640" height="800" muted autoplay loop playsinline preload="auto" aria-label="Mão desenhando uma flor, do lápis até a caneta"></video></div>
+  <div class="acao">{bt()}<p class="mini"><b>A partir de R$10</b> · 7 dias de garantia</p></div>
 </div></header>
+
+<a class="tira" href="#bonus"><b>4 cadernos bônus inclusos no Completo</b><span>Treino · 30 dias · Cores · Jeitos de usar</span></a>
+
+<section class="noite"><div class="cx"><h2>Da folha em branco para isso aqui</h2>
+<div class="tres">{img('/img/ab-jardim.webp', 560, 744, 'Página de caderno com flores do jardim')}{img('/img/ab-ramos.webp', 560, 744, 'Página de caderno com folhas e ramos')}{img('/img/ab-buque.webp', 560, 744, 'Página de caderno com um buquê')}</div>
+<p class="cen g">105 flores, folhas e buquês. Todos em 6 passos.</p></div></section>
 
 <section class="demo"><div class="cx duas">
   <div class="quadro" id="quadro" aria-label="Uma dália sendo desenhada em 6 passos"><svg viewBox="150 30 700 700" aria-hidden="true"></svg><ol id="nums"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></ol></div>
-  <div><h2>Toda flor começa com um círculo</h2><p class="g" id="legenda" aria-live="off">Passo 1. Um círculo bem leve e a linha do cabo.</p><p>No primeiro passo não parece nada. No terceiro você já vê a flor. No sexto alguém pergunta: “foi você que desenhou?”</p>{b()}</div>
+  <div><h2>Se você faz um círculo, você faz essa flor</h2><p class="g" id="legenda" aria-live="off">Passo 1. Um círculo bem leve e a linha do cabo.</p>{bt('Quero fazer a minha')}</div>
 </div></section>
 
-<section class="clara"><div class="cx"><h2>Olha o que você vai desenhar</h2><div class="gal">{''.join(f'<figure><img src="/t/{k}.webp" width="360" height="360" loading="lazy" alt=""><figcaption>{n}</figcaption></figure>' for k,n in IT)}</div><p class="cen g">São 105 desenhos. Todos com o mesmo passo a passo.</p></div></section>
+<!-- RELATOS: entram aqui os prints de quem comprou -->
 
-<section><div class="cx"><h2>Cada desenho vem com 3 folhas</h2><div class="folhas">
-  <figure><img src="/img/pag1.webp" width="774" height="1094" loading="lazy" alt="Folha com os 6 passos da margarida"><figcaption><b>1. Veja</b>Os 6 passos. Em laranja está o que você risca agora.</figcaption></figure>
-  <figure><img src="/img/pag2.webp" width="774" height="1094" loading="lazy" alt="Folha com a margarida em linhas claras"><figcaption><b>2. Cubra</b>Passe o lápis por cima das linhas claras.</figcaption></figure>
-  <figure><img src="/img/pag3.webp" width="774" height="1094" loading="lazy" alt="Folha só com as linhas guia"><figcaption><b>3. Faça sozinha</b>Só as linhas guia. O resto sai da sua mão.</figcaption></figure>
+<section class="kit"><div class="cx"><h2>Seu kit de cadernos</h2><div class="kitg">
+  <ul class="lista">{kit}</ul>
+  <aside>{img('/img/kit.webp', 1200, 1000, 'Os 9 cadernos e o app no celular')}<p class="mao">Kit completo, 9 cadernos</p><p class="pr"><small>R$</small>16</p><p class="mini">Pagamento único. Pix ou cartão.</p><a class="bt ck" href="{CK['c']}">QUERO COMPRAR AGORA</a><p class="mini">Prefere começar menor? <a href="#planos">Veja o Básico por R$10</a></p></aside>
 </div></div></section>
 
-<section class="verde"><div class="cx"><h2>Tudo dentro de um aplicativo</h2><p class="g cen">Nada de perder PDF no celular.</p><div class="fones">
-  <figure><img src="/img/app2.webp" width="585" height="1200" loading="lazy" alt="Tela com o passo a passo da dália"><figcaption>Veja o desenho nascer, passo por passo</figcaption></figure>
-  <figure><img src="/img/app1.webp" width="585" height="1200" loading="lazy" alt="Tela com os desenhos já feitos marcados"><figcaption>Marque os que já fez e veja os que faltam</figcaption></figure>
-  <figure><img src="/img/app3.webp" width="585" height="1200" loading="lazy" alt="Tela do plano de 30 dias"><figcaption>Siga 30 dias, uma flor por dia</figcaption></figure>
-</div><div class="cen">{b()}</div></div></section>
+<section class="app"><div class="cx"><h2>Os cadernos ficam num app só seu</h2><p class="g cen">Pagou, o acesso chega no seu <span class="nb">e-mail</span>.</p><div class="fones">
+  <figure>{img('/img/app2.webp', 585, 1200, 'Tela com o passo a passo da dália')}<figcaption>Veja a flor nascer, passo por passo</figcaption></figure>
+  <figure>{img('/img/app1.webp', 585, 1200, 'Tela com os desenhos já feitos marcados')}<figcaption>Marque o que já fez e o que falta</figcaption></figure>
+  <figure>{img('/img/pag1.webp', 774, 1094, 'Folha A4 com os 6 passos da margarida', 'folha')}<figcaption>Imprima a folha e desenhe em casa</figcaption></figure>
+</div></div></section>
 
-<section><div class="cx"><h2>O que vem dentro</h2><div class="livros">{''.join(f'<article><img src="/img/capa-{k}.webp" width="420" height="594" loading="lazy" alt=""><div><h3>{t}</h3><p>{d}</p></div></article>' for k,t,d in LV)}</div>
-<h2 class="mt">E mais 4 bônus no Completo</h2><div class="livros b4">{''.join(f'<article><img src="/img/capa-{k}.webp" width="420" height="594" loading="lazy" alt=""><div><h3>{t}</h3><p>{d}</p></div></article>' for k,t,d in BO)}</div></div></section>
+<section class="bonus" id="bonus"><div class="cx"><h2>No Completo vão mais 4 cadernos</h2><ul class="bon">{bonus}</ul><div class="cen">{bt('Quero os 9 cadernos')}</div></div></section>
 
-<section class="clara"><div class="cx duas"><div><h2>20 minutos longe do celular</h2><p class="g">Um lápis, uma folha e ninguém te chamando.</p><p>Imprime um desenho, faz um café e senta na mesa. Quando você olhar o relógio, passou meia hora e tem uma flor no papel.</p><p>Depois escolhe onde ela vai ficar: na parede da sala, no cartão de aniversário da sua mãe ou no pote de tempero da cozinha.</p></div><img class="arte" src="/t/c_buque1.webp" width="360" height="360" loading="lazy" alt="Buquê do campo desenhado e colorido"></div></section>
+<section class="mostra"><div class="cx"><h2>Escolha a sua primeira flor</h2></div><div class="gal" tabindex="0" aria-label="Desenhos que vêm nos cadernos">{gal}</div></section>
 
-<section><div class="cx duas sn"><div class="sim"><h2>É para você se</h2><ul><li>Sempre quis desenhar e nunca começou</li><li>Trava quando vê a folha em branco</li><li>Quer um passatempo calmo para fazer em casa</li><li>Pinta, borda ou faz artesanato e quer criar seus próprios desenhos</li></ul></div><div class="nao"><h2>Não é para você se</h2><ul><li>Quer aprender retrato ou desenho de pessoas</li><li>Prefere aula ao vivo com professor</li><li>Quer um livro impresso entregue em casa</li></ul></div></div></section>
+<section class="planos" id="planos"><div class="cx"><h2>Qual você quer?</h2><div class="pl">
+  <article class="p1"><p class="sel">Leva tudo</p><h3>Completo</h3>{img('/img/kit.webp', 1200, 1000, 'Os 9 cadernos e o app')}<p class="pr"><small>R$</small>16</p><p class="mini">Pagamento único. Pix ou cartão.</p><ul><li><b>105 desenhos</b> em 6 passos</li><li>Os 5 cadernos de desenho</li><li>Os 4 cadernos bônus</li><li>Acesso no app</li><li>Tudo pronto para imprimir</li></ul><a class="bt ck" href="{CK['c']}">QUERO COMPRAR AGORA</a></article>
+  <article><h3>Básico</h3>{img('/img/basico.webp', 1200, 1000, 'Os cadernos de flores e de folhas e o app')}<p class="pr"><small>R$</small>10</p><p class="mini">Pagamento único. Pix ou cartão.</p><ul><li><b>65 desenhos</b> em 6 passos</li><li>Caderno 1: Flores</li><li>Caderno 2: Folhas e ramos</li><li>Acesso no app</li><li class="x">Sem os cadernos 3, 4 e 5</li><li class="x">Sem bônus</li></ul><a class="bt ck claro" href="{CK['b']}">QUERO COMPRAR AGORA</a></article>
+</div><div class="gar"><strong>7 dias</strong><p>Abra, imprima e desenhe. Não gostou, é só pedir em até 7 dias e o dinheiro volta para a sua conta.</p></div></div></section>
 
-<section class="planos" id="planos"><div class="cx"><h2>Escolha o seu</h2><div class="pl">
-  <article class="p1"><p class="sel">Leva tudo</p><h3>Completo</h3><img src="/img/kit.webp" width="1080" height="900" loading="lazy" alt="Todos os livros e o aplicativo"><p class="pr"><small>R$</small>16</p><p class="mini">Pagamento único. Pix ou cartão.</p><ul><li><b>105 desenhos</b> em 6 passos</li><li>Aplicativo com “Já fiz”</li><li>Livros 1 a 5 para imprimir</li><li>30 folhas de treino</li><li>Plano de 30 dias</li><li>Cores sem erro</li><li>10 jeitos de usar</li></ul><a class="bt ck" href="{CK['c']}">QUERO COMPRAR AGORA</a><p class="mini">São 371 páginas prontas para imprimir.</p></article>
-  <article><h3>Básico</h3><img src="/img/basico.webp" width="1080" height="900" loading="lazy" alt="Livros de flores e de folhas e o aplicativo"><p class="pr"><small>R$</small>10</p><p class="mini">Pagamento único. Pix ou cartão.</p><ul><li><b>65 desenhos</b> em 6 passos</li><li>Aplicativo com “Já fiz”</li><li>Livro 1: Flores</li><li>Livro 2: Folhas</li><li class="x">Sem perspectiva e buquês</li><li class="x">Sem bônus</li></ul><a class="bt ck claro" href="{CK['b']}">QUERO COMPRAR AGORA</a></article>
-</div><div class="gar"><strong>7 dias</strong><p>Abra, imprima e desenhe. Se não gostar, peça em até 7 dias e o mesmo dinheiro que saiu da sua conta volta para ela.</p></div></div></section>
+<section class="quem"><div class="cx duas">{img('/img/juliana.webp', 900, 983, 'Juliana com os cadernos e o app no celular', 'retrato')}<div><h2>Oi, eu sou a Juliana</h2><p class="g">Fiz esses cadernos para quem sempre achou flor desenhada linda e trava na hora de riscar.</p><p>Nada de copiar a flor pronta. Eu te mostro o primeiro risco, depois o segundo, até o sexto.</p></div></div></section>
 
-<section class="clara"><div class="cx faq"><h2>Perguntas de quem já está quase começando</h2>{''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in FAQ)}</div></section>
+<section class="paraquem"><div class="cx"><h2>É para você?</h2><div class="sn"><div class="sim"><h3>Sim, se você</h3><ul><li>Sempre quis desenhar e nunca começou</li><li>Já tentou e saiu torto</li><li>Quer largar o celular um pouco no fim do dia</li></ul></div><div class="nao"><h3>Não, se você</h3><ul><li>Quer aprender a desenhar pessoas</li><li>Já desenha em nível avançado</li><li>Quer um caderno de papel entregue em casa</li></ul></div></div></div></section>
 
-<section class="fim"><div class="cx cen"><img src="/t/c_guirlanda1.webp" width="360" height="360" loading="lazy" alt=""><h2>A sua primeira flor pode sair hoje</h2><p class="g">Pega um lápis. O resto a gente faz junto, em 6 passos.</p>{b('Quero desenhar minha primeira flor')}</div></section>
-<footer><div class="cx cen"><p>Flor em 6 Passos · Ana Carolina</p><p>Produto digital. Nada é enviado pelos Correios. Dúvidas sobre a compra: responda o e-mail que você recebeu da Cakto.</p></div></footer>
-<div class="fixa" id="fixa" hidden><span><b>105 desenhos</b><br>a partir de R$10</span><a class="bt" href="#planos">Quero começar</a></div>
+<section class="duvidas"><div class="cx faq"><h2>Dúvidas</h2>{faq}</div></section>
+
+<section class="fim"><div class="cx cen"><h2>Sua primeira flor sai hoje</h2><p class="g">Pega um lápis. O resto está nos cadernos.</p>{bt()}</div></section>
+<footer><div class="cx cen"><p>Cadernos Flor em 6 Passos</p><p>Produto digital. Nada é enviado pelos Correios. Dúvidas sobre a compra: responda o e-mail que você recebeu da Cakto.</p><p class="cred">Vídeo do topo: “Drawing a flower time lapse”, de Abuncha Art, licença <a href="https://creativecommons.org/licenses/by/3.0/">CC BY</a>, com cortes e ajuste de cor. <a href="https://www.youtube.com/watch?v=3VKBSYm_5J8">Original</a></p></div></footer>
+<div class="fixa" id="fixa" hidden><span><b>9 cadernos no app</b><br>a partir de R$10</span><a class="bt" href="#planos">Quero os meus</a></div>
 <script src="/pagina.js"></script>
 </body>
 </html>
 '''
-open('index.html','w').write(H)
+open('index.html', 'w').write(H)
