@@ -110,6 +110,12 @@ video.heroimg{max-width:380px;aspect-ratio:9/16;object-fit:cover;background:#f3e
 .quote{font-style:italic;background:#fff;border-left:4px solid var(--rose);padding:14px 18px;border-radius:8px;color:var(--dim);font-size:15px}
 footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
 @media(max-width:700px){.hgrid{grid-template-columns:1fr;gap:14px;text-align:center}.hero{padding-top:14px}.hgrid .brand{display:none}.hgrid .badges{justify-content:center}.hgrid{display:flex;flex-direction:column;gap:10px}.htxt{display:contents}.hgrid .h1{order:1;font-size:23px;line-height:1.15;margin:0}.hgrid video.heroimg{order:2;height:min(54svh,430px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;margin:0 auto;border-radius:16px}.hgrid .cta{order:3;font-size:14px;padding:12px 26px;margin:2px auto 0}.h1{font-size:28px}.hsub{font-size:15px;line-height:1.5;margin-bottom:14px}.stk span{display:none}.stk .cta{width:100%}.gal{gap:6px}.split,.plans{grid-template-columns:1fr}.plans .plan.top{order:-1}.gar{flex-direction:column;text-align:center}.sec{padding:44px 0}.hero{padding:12px 0 24px}}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:900px;margin:0 auto}.stat{background:#fff;border:1px solid #f1dbe3;border-radius:16px;padding:14px 8px;text-align:center}.stat b{display:block;font:800 26px 'Poppins',sans-serif;color:var(--rose-d)}.stat span{font-size:.82rem;font-weight:600;line-height:1.25;display:block}
+.tec{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:900px;margin:0 auto}.tec figure{margin:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(194,24,91,.08)}.tec img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.tec figcaption{padding:10px;font-weight:700;text-align:center;font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:900px;margin:22px auto 0}.chips span{background:#fff;border:1px solid #f1dbe3;border-radius:999px;padding:7px 13px;font-size:.85rem;font-weight:600}
+.mq{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:860px;margin:0 auto}.mq div{background:#fff;border-radius:16px;padding:18px;border-left:5px solid var(--cta)}.mq h3{font:700 17px 'Poppins',sans-serif;margin:0 0 6px}.mq p{margin:0;font-size:.95rem;line-height:1.5}
+.appv{display:flex;justify-content:center}.phone{width:270px;border:12px solid #151515;border-radius:42px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.25);background:#000}.phone video{display:block;width:100%}
+@media(max-width:700px){.stats{grid-template-columns:repeat(3,1fr)}.tec{grid-template-columns:repeat(2,1fr)}.mq{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -126,6 +132,16 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
  </div>
 </section>
 
+<section class="sec" style="padding-top:8px;padding-bottom:20px">
+ <div class="wrap"><div class="stats">
+  <div class="stat"><b>8</b><span>aulas passo a passo</span></div>
+  <div class="stat"><b>30</b><span>modelos de decoração</span></div>
+  <div class="stat"><b>4</b><span>técnicas de gel</span></div>
+  <div class="stat"><b>✓</b><span>certificado de conclusão</span></div>
+  <div class="stat"><b>24h</b><span>acesso no celular</span></div>
+ </div></div>
+</section>
+
 <section class="sec">
  <div class="wrap">
   <div class="lbl">Referências</div>
@@ -133,6 +149,21 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
   <div class="gal"><figure><img src="https://i.pinimg.com/736x/09/6a/be/096abe76e3a8ed8442ca5a34d5557acd.jpg" alt="Francesinha" loading="lazy" referrerpolicy="no-referrer"><figcaption>Francesinha</figcaption></figure><figure><img src="https://i.pinimg.com/736x/fb/be/79/fbbe795b4cd031624350d8efd8bd1901.jpg" alt="Baby boomer" loading="lazy" referrerpolicy="no-referrer"><figcaption>Baby boomer</figcaption></figure><figure><img src="https://i.pinimg.com/736x/95/cc/ec/95ccec6a5adc4f979e055c1b72dddb28.jpg" alt="Nude amendoada" loading="lazy" referrerpolicy="no-referrer"><figcaption>Nude amendoada</figcaption></figure><figure><img src="https://i.pinimg.com/736x/4c/cf/da/4ccfda10bb85cb2b0281981ffb8f2afd.jpg" alt="Vermelha" loading="lazy" referrerpolicy="no-referrer"><figcaption>Vermelha</figcaption></figure><figure><img src="https://i.pinimg.com/736x/1a/1d/d7/1a1dd7d262f7e9323508cc478e6db1f9.jpg" alt="Florzinhas" loading="lazy" referrerpolicy="no-referrer"><figcaption>Florzinhas</figcaption></figure><figure><img src="https://i.pinimg.com/736x/b8/0e/f8/b80ef83ef24b71e40c36bb19e165500f.jpg" alt="Cromada" loading="lazy" referrerpolicy="no-referrer"><figcaption>Cromada</figcaption></figure><figure><img src="https://i.pinimg.com/736x/3a/68/d7/3a68d7dae0885f3a4eb3a38e5b6c5b50.jpg" alt="Detalhe dourado" loading="lazy" referrerpolicy="no-referrer"><figcaption>Detalhe dourado</figcaption></figure><figure><img src="https://i.pinimg.com/736x/ca/7b/5d/ca7b5d320168859611ef7cef5f2e16cd.jpg" alt="Rosa com flor" loading="lazy" referrerpolicy="no-referrer"><figcaption>Rosa com flor</figcaption></figure></div>
   <p class="cred">Fotos de referência do Pinterest: <a href="https://br.pinterest.com/pin/205054589280217540/" target="_blank" rel="noopener">Daniela Lazo</a> · <a href="https://br.pinterest.com/pin/571042427771659085/" target="_blank" rel="noopener">Jennifer Diaz</a> · <a href="https://br.pinterest.com/pin/721490802848873575/" target="_blank" rel="noopener">Winkyyyy</a> · <a href="https://br.pinterest.com/pin/621144973623392386/" target="_blank" rel="noopener">Aplashova</a> · <a href="https://br.pinterest.com/pin/356839970500362792/" target="_blank" rel="noopener">creARTive</a> · <a href="https://br.pinterest.com/pin/499195939967813529/" target="_blank" rel="noopener">Daniela Cubas</a> · <a href="https://br.pinterest.com/pin/1151232723536355597/" target="_blank" rel="noopener">Veloura</a> · <a href="https://br.pinterest.com/pin/1008384172868531824/" target="_blank" rel="noopener">Sachi</a></p>
   <p style="text-align:center;margin-top:24px"><a class="cta" href="#planos">Quero aprender</a></p>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <div class="lbl">Técnicas e modelos</div>
+  <h2 class="ttl">O que você vai <span>fazer em você</span></h2>
+  <div class="tec">
+   <figure><img src="img/t-molde.webp" alt="Alongamento no molde F1" loading="lazy" width="600" height="600"><figcaption>Alongamento no molde F1</figcaption></figure>
+   <figure><img src="img/t-banho.webp" alt="Banho de gel" loading="lazy" width="600" height="600"><figcaption>Banho de gel</figcaption></figure>
+   <figure><img src="img/t-blindagem.webp" alt="Blindagem e esmaltação em gel" loading="lazy" width="600" height="600"><figcaption>Esmaltação em gel</figcaption></figure>
+   <figure><img src="img/t-francesinha.webp" alt="Francesinha e decorações" loading="lazy" width="600" height="600"><figcaption>Francesinha e decorações</figcaption></figure>
+  </div>
+  <div class="chips"><span>Francesinha clássica</span><span>Francesinha em V</span><span>Micro francesinha</span><span>Baby boomer</span><span>Glazed</span><span>Glitter na ponta</span><span>Meia-lua</span><span>Poá</span><span>Coração</span><span>Degradê</span><span>Fosco e brilho</span><span>Olho de gato</span><span>Mármore</span><span>Encapsulada</span><span>Nude com aplique</span><span>Tie-dye</span><span>Floral</span><span>Color block</span><span>Natal</span><span>Ano Novo</span><span>Noiva e madrinha</span></div>
+  <p class="sub" style="margin-top:18px">+ manutenção e remoção em casa, sem estragar a sua unha.</p>
  </div>
 </section>
 
@@ -173,6 +204,19 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
    <div class="card"><div class="n">3</div><h3>Encostar na cutícula</h3><p>Quando o gel toca a pele, ele vira uma "alavanca" que descola tudo. É o erro nº 1 de quem começa sozinha.</p></div>
   </div>
   <p class="sub" style="margin:30px auto 0">No curso você aprende o <b style="color:var(--rose)">Método 3 Camadas Finas</b>: preparar, construir fino e secar no tempo certo. É isso que faz durar semanas.</p>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="lbl">Para você</div>
+  <h2 class="ttl">Esse curso é pra você, <span>mesmo que...</span></h2>
+  <div class="mq">
+   <div><h3>Você nunca fez uma unha</h3><p>Começa do zero, pelo material, e vai uma etapa de cada vez, na ordem certa.</p></div>
+   <div><h3>Você tem pouco dinheiro</h3><p>O kit inteiro custa menos que uma manutenção. A aula 1 mostra o que comprar e o que não comprar.</p></div>
+   <div><h3>Você acha que "não tem jeito"</h3><p>Tem uma aula só pra mão que você não domina: apoio do braço, dedinho de apoio e girar o dedo, não o pincel.</p></div>
+   <div><h3>A sua sempre descolou</h3><p>Quase sempre é preparo, camada grossa ou gel na cutícula. Você aprende a evitar os três.</p></div>
+  </div>
  </div>
 </section>
 
@@ -225,6 +269,15 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
    <div class="bonus"><div><span class="tag">BÔNUS 3</span><h3>30 Decorações Fáceis</h3><p>Francesinha, baby boomer, glitter, glazed, Natal e Ano Novo, com o passo a passo de cada uma.</p></div></div>
    <div class="bonus"><div><span class="tag">BÔNUS 4</span><h3>Deu Errado, e Agora?</h3><p>Descolou, fez bolha, ficou grossa, borrou a pele, ardeu na cabine: a causa e a solução de cada problema.</p></div></div>
   </div>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <div class="lbl">Seu app do curso</div>
+  <h2 class="ttl">Tudo <span>no seu celular</span></h2>
+  <p class="sub">Aulas em ordem, passos para marcar, dúvidas de cada aula e as decorações. Você estuda quando e onde quiser.</p>
+  <div class="appv"><div class="phone"><video src="video/app.mp4" muted loop playsinline autoplay preload="metadata" aria-label="App do curso por dentro"></video></div></div>
  </div>
 </section>
 
@@ -322,6 +375,8 @@ footer{padding:30px 0 90px;text-align:center;font-size:12.5px;color:var(--dim)}
    <details><summary>Quanto vou gastar no kit?</summary><p>Dá para começar com cerca de R$80 a R$150, e o kit rende várias aplicações. Ele se paga já na primeira manutenção que você deixa de fazer no salão.</p></details>
    <details><summary>Quanto tempo leva para fazer?</summary><p>A primeira vez leva mais, umas 2 horas. Com a prática, a esmaltação em gel fica em cerca de 40 minutos.</p></details>
    <details><summary>Como tiro sem estragar a unha?</summary><p>A aula 7 mostra a remoção do jeito certo, sem puxar e sem arrancar o gel.</p></details>
+   <details><summary>Por que é tão barato? Não é enrolação?</summary><p>O curso é todo no app, sem turma e sem sala, por isso o valor é baixo. E você tem 7 dias de garantia: se não gostar, devolvemos o seu dinheiro.</p></details>
+   <details><summary>Já tentei pelo YouTube e não deu certo. Vai ser diferente?</summary><p>No YouTube os vídeos são soltos e cada um ensina de um jeito. Aqui as aulas seguem uma ordem, do kit à remoção, com os erros mais comuns de cada etapa.</p></details>
    <details><summary>Como recebo o acesso?</summary><p>Logo após a confirmação do pagamento, você recebe no e-mail o link do app com todas as aulas. Dá para acompanhar pelo celular, quando e onde quiser.</p></details>
   </div>
   <p style="text-align:center;margin-top:30px"><a class="cta" href="#planos">Quero minha unha de salão em casa</a></p>
