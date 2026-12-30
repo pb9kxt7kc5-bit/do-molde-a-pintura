@@ -38,6 +38,7 @@ function inicio(){
  if(p){h+='<a class="cont" href="#/aula/'+p.n+'"><img src="'+img(p.thumb)+'" alt=""><div class="cx"><small>'+(p.n===0?'Comece por aqui':'Continue de onde parou · '+rotulo(p))+'</small><h2>'+esc(p.titulo)+'</h2><span class="play"><i></i>'+(f===0?'Começar':'Continuar')+'</span><div class="barra"><span style="width:'+pct()+'%"></span></div></div></a>'}
  else{h+='<a class="cont" href="#/certificado"><img src="'+img('hero')+'" alt=""><div class="cx"><small>Parabéns</small><h2>Seu certificado está liberado</h2><span class="play"><i></i>Ver certificado</span></div></a>'}
  D.mods.forEach(function(m){h+='<div class="sec"><div class="sech"><h3>'+m.n+': '+m.t+'</h3><small>'+m.a.filter(function(n){return S.feitas[n]}).length+'/'+m.a.length+'</small></div><div class="fila">'+m.a.map(function(n){return card(A[n])}).join('')+'</div></div>'});
+ h+='<div class="sec pad"><a class="btn" href="#/videos">▶ Ver as '+NV+' vídeo-aulas</a></div>';
  h+='<div class="sec"><div class="sech"><h3>Bônus</h3><small>'+(COMPLETO?'liberados':'no plano Completo')+'</small></div>'+bonus()+'</div>';
  h+='<div class="sec pad" style="margin-bottom:20px"><a class="btn sec2" href="#/duvidas">Tem uma dúvida? Veja as respostas</a></div>';
  return h}
@@ -72,6 +73,12 @@ function aula(n){
  }
  h+='</div><div class="fim">'+(S.feitas[n]?'<a class="btn verde" href="'+(A[n+1]?'#/aula/'+(n+1):'#/certificado')+'">✓ Concluída · '+(A[n+1]?'Próxima aula':'Ver certificado')+'</a>':'<button class="btn" data-concluir="'+n+'">Concluir aula</button>')+'</div>';
  return h}
+
+var NV=(D.videoaulas||[]).reduce(function(t,c){return t+c.v.length},0);
+function videos(){
+ var h='<div class="tit"><h1>Vídeo-aulas</h1><p>'+NV+' vídeos passo a passo, separados por técnica. Toque para assistir aqui mesmo.</p></div><p class="nota pad">Vídeos selecionados do YouTube, de outras criadoras, com os créditos de cada uma.</p>';
+ D.videoaulas.forEach(function(c){h+='<div class="sec"><div class="sech"><h3>'+esc(c.t)+'</h3><small>'+c.v.length+' vídeos</small></div><div class="vgrid">'+c.v.map(function(v){return '<div class="va"><button class="vth" data-yt="'+v[2]+'" aria-label="Assistir '+esc(v[0])+'"><img src="https://i.ytimg.com/vi/'+v[2]+'/hqdefault.jpg" alt="" loading="lazy" onerror="this.style.opacity=0"><span class="yt"><i></i></span></button><b>'+esc(v[0])+'</b><small>'+esc(v[1])+' · <a href="https://www.youtube.com/watch?v='+v[2]+'" target="_blank" rel="noopener">abrir no YouTube</a></small></div>'}).join('')+'</div></div>'});
+ return h+'<div style="height:24px"></div>'}
 
 function duvidas(){
  var h='<div class="tit"><h1>Dúvidas</h1><p>Respostas rápidas para o que mais perguntam.</p></div><div class="busca"><input id="q" placeholder="Buscar: cabine, descolou, molde..." aria-label="Buscar dúvida"></div><div class="pad" id="lista">';
@@ -114,6 +121,7 @@ function rota(){
  if(r==='aula')html=aula(+h[1]);
  else if(r==='aulas')html=aulas();
  else if(r==='duvidas')html=duvidas();
+ else if(r==='videos')html=videos();
  else if(r==='decoracoes')html=decoracoes();
  else if(r==='deu-errado')html=deuErrado();
  else if(r==='calculadora')html=calculadora();
@@ -128,6 +136,7 @@ function rota(){
 function render(keep){var y=window.scrollY;rota();if(keep)window.scrollTo(0,y);else window.scrollTo(0,0)}
 window.addEventListener('hashchange',function(){if(location.hash==='#/bonus'){location.hash='#/';setTimeout(function(){var b=document.querySelector('.bgrid');b&&b.scrollIntoView({behavior:'smooth',block:'center'})},50);return}render()});
 document.addEventListener('click',function(e){
+ var y=e.target.closest('[data-yt]');if(y){y.outerHTML='<div class="vfr"><iframe src="https://www.youtube-nocookie.com/embed/'+y.dataset.yt+'?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Vídeo"></iframe></div>';return}
  var t=e.target.closest('[data-aba],[data-passo],[data-concluir],[data-dec],[data-kit],[data-item],.modal');
  if(!t)return;
  var n=+location.hash.split('/')[2];
